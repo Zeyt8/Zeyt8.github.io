@@ -28,7 +28,11 @@
 .bsImageRootRot{
     background: url('../images/Root Rot/header.png');
 }
-.bgimageHandbook, .bgimagePrivacy, .bgimageTechtonic, .bgimageModuleWreck, .bgimageNEETRush, .bgimageAttackOnBastille, .bgImageJoculCuUrsi, .bgImageChesspp, .bsImageSnailz, .bsImageRootRot {
+.bgImageSipOfLife{
+    background: url('../images/The Sip of Life/header.PNG');
+}
+.bgimageHandbook, .bgimagePrivacy, .bgimageTechtonic, .bgimageModuleWreck, .bgimageNEETRush,
+.bgimageAttackOnBastille, .bgImageJoculCuUrsi, .bgImageChesspp, .bsImageSnailz, .bsImageRootRot, .bgImageSipOfLife {
     height: 60vh;
     width: 100%;
     background-size: cover;
