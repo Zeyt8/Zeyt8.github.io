@@ -70,7 +70,7 @@
 
                 <div class="col-lg-8">
                     <p>
-                        My name is Bogdan Foca. I am a 20 year old computer science student at the Polytechnic University of Bucharest and a passionate programmer and game developer in my free time.
+                        My name is Bogdan Foca. I am a 3rd year computer science student at the Polytechnic University of Bucharest and a passionate programmer and game developer in my free time.
                     </p>
                     <p>
                         I had my first taste of programming when I was in 7th grade when a friend came to me and proposed we learned how to make our own games. We both liked games a lot since we were little so we began learning.
@@ -87,15 +87,13 @@
                         <div class="col-md-6">
                             <ul>
                                 <li>Unity and Unreal Engine</li>
-                                <li>C#, C++, C, Java</li>
-                                <li>Algorithm analisys and design in C and C++</li>
+                                <li>C#, C++, C, Java, Python</li>
                             </ul>
                         </div>
                         <div class="col-md-6">
                             <ul>
-                                <li>Intel x86 assembly</li>
                                 <li>Networking</li>
-                                <li>Functional languages</li>
+                                <li>Git, Docker, AWS S3</li>
                             </ul>
                         </div>
                     </div>
@@ -123,12 +121,13 @@
                         Multiplayer roguelike. In development.
                     </p>
                 </div>
-            </div>
-            <div class="row mt-4 pt-4 d-flex align-items-center">
+            </div>-->
+            <!--the handbook-->
+            <div class="row mt-4 pt-4 d-flex align-items-center" style="background-color:rgba(148, 148, 148, 0.5)">
                 <div class="col-lg-7">
                     <h1 class="text-lg-start" style="font-size: 2rem; padding-bottom: 5px;">The Handbook</h1>
                     <p>
-                        A medieval fantasy RPG set on an island under peculiar circumstances. You find a magical book on the ground and it falls upon you to save the small city.
+                        A medieval fantasy RPG set on an island under peculiar circumstances. You find a magical book on the ground and it falls upon you to save the small town.
                     </p>
                     <p>
                         A game that focuses on exploration, giving you ample rewards for finding characters and completing their quests.
@@ -136,12 +135,15 @@
                     <p>
                         You follow the narrative arc to uncover more of the misteries of the island, while constantly fighting enemies in the world by wielding an arsenal of spells.
                     </p>
-                    <div class="text-center">
-                        <a href="subpages/thehandbook.html" class="btn btn-success">Read More</a>
-                    </div>
+                    <iframe src="https://store.steampowered.com/widget/1637520/" frameborder="0" width="700" height="190"></iframe>
                 </div>
                 <div class="col-lg-5">
-                    <img class="card-img-top" src="images/thehandbook.png" alt="Card image" style="width:100%">
+                    <a href="subpages/thehandbook.html" style="color: inherit; text-decoration: inherit;">
+                        <img class="card-img-top" src="images/thehandbook.png" alt="Card image" style="width:100%">
+                    </a>
+                    <div class="text-center" style="padding-bottom: 5px; padding-top: 20px;">
+                        <a class="btn btn-success btn-lg" href="subpages/thehandbook.html">Read More</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -168,65 +170,185 @@
         </div>
     </section>
 
-    <!--projects section-->
-    <section id="projects">
-        <div class="container mt-4 pt-3">
-            <h1 class="text-center">Projects</h1>
-            <!--small games accordion categories-->
-            <section id="Accordion">
-                <div class="container mt-4 pt-3">
-                    <div class="accordion accordion-flush" id="mainAccordion">
-                        <div class="row">
-                            <div class="col-lg-4 mt-4 pt-4">
-                                <div class="accordion-item" id="jamsHeader">
-                                    <div class="accordion-card" data-bs-toggle="collapse" href="#JamsCollapse" aria-expanded="true" aria-controls="JamsCollapse" style="color: inherit; text-decoration: inherit;">
-                                        <div class="card">
-                                            <img class="card-img" src="images/global_game_jam.jpeg" alt="Card image" style="height:100%;">
-                                            <div class="card-img-overlay d-flex flex-column">
-                                                <h4 class="card-title-over mb-auto p-2">Game Jams</h4>
-                                                <p class="card-text-over p-0" style="text-align: center;">
-                                                    Collection of my Game Jam projects.
-                                                </p>
-                                                <div class="text-center p-0">
-                                                    <button class="btn btn-success" type="button">Expand</button>
-                                                </div>
-                                            </div>
+    <div class="container pt-3" id="games">
+        <!--game jams section-->
+        <section id="jams">
+        <div class="accordion-collapse collapse show" id="JamsCollapse" aria-labelledby="jamsHeader" data-bs-parent="#games">
+            <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-lg-4 mt-4">
+                            <a href="subpages/rootrot.html" style="color: inherit; text-decoration: inherit;">
+                                <div class="card">
+                                    <div class="card-image position-relative spectre-iso">
+                                        <img class="card-img-top" src="images/Root Rot/1.PNG" alt="Card image" style="width:100%; display: flex;">
+                                        <small class="label label-rounded label-primary" style="position: absolute; bottom: 5px; left: 5px;">
+                                            Unity Engine
+                                        </small>
+                                    </div>
+                                    <div class="card-body">
+                                        <h4 class="card-title">Root Rot<br>-Global Game Jam 2023-</h4>
+                                        <p class="card-text" style="text-align: justify;">
+                                            Grow your roots and swing, shoot and slam enemies in a fast-paced action game similar to a hack-and-slash.
+                                        </p>
+                                        <div class="text-center pt-3">
+                                            <a href="subpages/rootrot.html" class="btn btn-success">Read more</a>
                                         </div>
                                     </div>
                                 </div>
-                            </div>
-                            <div class="col-lg-4 mt-4 pt-4">
-                                <div class="accordion-item" id="teamGamesHeader">
-                                    <div class="accordion-card" data-bs-toggle="collapse" href="#teamGamesCollapse" aria-expanded="false" aria-controls="teamGamesCollapse" style="color: inherit; text-decoration: inherit;">
-                                        <div class="card">
-                                            <img class="card-img-top" src="images/Techtonic/9.png" alt="Card image" style="height:100%;">
-                                            <div class="card-img-overlay d-flex flex-column">
-                                                <h4 class="card-title-over mb-auto p-2">Team Projects</h4>
-                                                <p class="card-text-over p-0" style="text-align: center;">
-                                                    Collection of small games I have done with my team.
-                                                </p>
-                                                <div class="text-center p-0">
-                                                    <button class="btn btn-success" type="button">Expand</button>
-                                                </div>
-                                            </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-4 mt-4">
+                            <a href="subpages/snailsinperil.html" style="color: inherit; text-decoration: inherit;">
+                                <div class="card">
+                                    <div class="card-image position-relative spectre-iso">
+                                        <img class="card-img-top" src="images/Snailz/8.png" alt="Card image" style="width:100%; display: flex;">
+                                        <small class="label label-rounded label-error" style="position: absolute; bottom: 5px; left: 5px;">
+                                            Unreal Engine
+                                        </small>
+                                    </div>
+                                    <div class="card-body">
+                                        <h4 class="card-title">Snails in Peril<br>-Week Sauce (Apr 2022)-</h4>
+                                        <p class="card-text" style="text-align: justify;">
+                                            Stealth, puzzle game where you play as 2 snails that must find a way out of the dangerous part of the forest.
+                                        </p>
+                                        <div class="text-center pt-3">
+                                            <a href="subpages/snailsinperil.html" class="btn btn-success">Read more</a>
                                         </div>
                                     </div>
                                 </div>
-                            </div>
-                            <div class="col-lg-4 mt-4 pt-4">
-                                <div class="accordion-item" id="soloProjectsHeader">
-                                    <div class="accordion-card" data-bs-toggle="collapse" href="#soloProjectsCollapse" aria-expanded="false" aria-controls="soloProjectsCollapse" style="color: inherit; text-decoration: inherit;">
-                                        <div class="card">
-                                            <img class="card-img-top" src="images/background.jpg" alt="Card image" style="height:100%;">
-                                            <div class="card-img-overlay d-flex flex-column">
-                                                <h4 class="card-title-over mb-auto p-2">Solo Projects</h4>
-                                                <p class="card-text-over p-0" style="text-align: center;">
-                                                    Collection of my own solo game projects.
-                                                </p>
-                                                <div class="text-center p-0">
-                                                    <button class="btn btn-success" type="button">Expand</button>
-                                                </div>
-                                            </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-4 mt-4">
+                            <a href="subpages/privacy.html" style="color: inherit; text-decoration: inherit;">
+                                <div class="card">
+                                    <div class="card-image position-relative spectre-iso">
+                                        <img class="card-img-top" src="images/Privacy/1.png" alt="Card image" style="width:100%;">
+                                        <small class="label label-rounded label-primary" style="position: absolute; bottom: 5px; left: 5px;">
+                                            Unity Engine
+                                        </small>
+                                    </div>
+                                    <div class="card-body">
+                                        <h4 class="card-title">Privacy<br>-Jam de casă 2020-</h4>
+                                        <p class="card-text" style="text-align: justify;">
+                                            Hack your way in a computer to retreive precious information. You only have a limited time, so be careful.
+                                        </p>
+                                        <div class="text-center pt-3">
+                                            <a href="subpages/privacy.html" class="btn btn-success">Read more</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-4 mt-4">
+                            <a href="subpages/module wreck.html" style="color: inherit; text-decoration: inherit;">
+                                <div class="card">
+                                    <div class="card-image position-relative spectre-iso">
+                                        <img class="card-img-top" src="images/Module Wreck/1.png" alt="Card image" style="width:100%;">
+                                        <small class="label label-rounded label-primary" style="position: absolute; bottom: 5px; left: 5px;">
+                                            Unity Engine
+                                        </small>
+                                    </div>
+                                    <div class="card-body">
+                                        <h4 class="card-title">Module Wreck<br>-Global Game Jam 2020-</h4>
+                                        <p class="card-text" style="text-align: justify;">
+                                            Local co-op space adventure. Repair your ship while fighting enemies and manuvering through an asteroid cluster.
+                                        </p>
+                                        <div class="text-center pt-3">
+                                            <a href="subpages/module wreck.html" class="btn btn-success">Read more</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-4 mt-4">
+                            <a href="subpages/joculcuursi.html" style="color: inherit; text-decoration: inherit;">
+                                <div class="card">
+                                    <div class="card-image position-relative spectre-iso">
+                                        <img class="card-img-top" src="images/Jocul cu Ursi/1.png" alt="Card image" style="width:100%">
+                                        <small class="label label-rounded label-primary" style="position: absolute; bottom: 5px; left: 5px;">
+                                            Unity Engine
+                                        </small>
+                                    </div>
+                                    <div class="card-body">
+                                        <h4 class="card-title">Jocul cu Ursi<br>-Global Game Jam Next 2019-</h4>
+                                        <p class="card-text" style="text-align: justify;">
+                                            A comically bad game. What happens when you combine inconvenient superpowers with a world full of bears.
+                                        </p>
+                                        <div class="text-center pt-3">
+                                            <a href="subpages/joculcuursi.html" class="btn btn-success">Read more</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-4 mt-4">
+                            <a href="subpages/neet rush.html" style="color: inherit; text-decoration: inherit;">
+                                <div class="card">
+                                    <div class="card-image position-relative spectre-iso">
+                                        <img class="card-img-top" src="images/NEET Rush/1.png" alt="Card image" style="width:100%">
+                                        <small class="label label-rounded label-primary" style="position: absolute; bottom: 5px; left: 5px;">
+                                            Unity Engine
+                                        </small>
+                                    </div>
+                                    <div class="card-body">
+                                        <h4 class="card-title">NEET Rush<br>-Global Game Jam 2019-</h4>
+                                        <p class="card-text" style="text-align: justify;">
+                                            2D sidescroller about Home. You are a NEET that tries to avoid human interaction at all costs.
+                                        </p>
+                                        <div class="text-center pt-3">
+                                            <a href="subpages/neet rush.html" class="btn btn-success">Read more</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+            </div>
+        </div>
+        </section>
+
+        <!--other projects section-->
+        <section id="teamGames">
+            <div class="accordion-collapse collapse" id="teamGamesCollapse" aria-labelledby="teamGamesHeader" data-bs-parent="#games">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-lg-4 mt-4">
+                            <a href="subpages/techtonic.html" style="color: inherit; text-decoration: inherit;">
+                                <div class="card">
+                                    <div class="card-image position-relative spectre-iso">
+                                        <img class="card-img-top" src="images/Techtonic/3.png" alt="Card image" style="width:100%">
+                                        <small class="label label-rounded label-primary" style="position: absolute; bottom: 5px; left: 5px;">
+                                            Unity Engine
+                                        </small>
+                                    </div>
+                                    <div class="card-body">
+                                        <h4 class="card-title">Techtonic</h4>
+                                        <p class="card-text" style="text-align: justify;">
+                                            3D 2-player LAN co-op puzzle/shooter set in a steampunk universe. Play as a father and a drone as they try to escape the underground they are trapped in.
+                                        </p>
+                                        <div class="text-center pt-3">
+                                            <a href="subpages/techtonic.html" class="btn btn-success">Read more</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-4 mt-4">
+                            <a href="subpages/attackonbastille.html" style="color: inherit; text-decoration: inherit;">
+                                <div class="card">
+                                    <div class="card-image position-relative spectre-iso">
+                                        <img class="card-img-top" src="images/Attack on Bastille/1.png" alt="Card image" style="width:100%">
+                                        <small class="label label-rounded label-primary" style="position: absolute; bottom: 5px; left: 5px;">
+                                            Unity Engine
+                                        </small>
+                                    </div>
+                                    <div class="card-body">
+                                        <h4 class="card-title">Attack on Bastille</h4>
+                                        <p class="card-text" style="text-align: justify;">
+                                            Tower defence set in the french revolution. Try to defend bastille from the hordes of revolutionary citizens.
+                                        </p>
+                                        <div class="text-center pt-3">
+                                            <a href="subpages/attackonbastille.html" class="btn btn-success">Read more</a>
                                         </div>
                                     </div>
                                 </div>
@@ -236,31 +358,26 @@
                 </div>
             </section>
 
-            <!--small games accordion items-->
-            <div class="container pt-3" id="games">
-                <!--game jams section-->
-                <section id="jams">
-                    <div class="accordion-collapse collapse show" id="JamsCollapse" aria-labelledby="jamsHeader" data-bs-parent="#games">
-                        <div class="accordion-body">
-                            <div class="row">
-                                <div class="col-lg-4 mt-4">
-                                    <a href="subpages/snailsinperil.html" style="color: inherit; text-decoration: inherit;">
-                                        <div class="card">
-                                            <div class="card-image position-relative spectre-iso">
-                                                <img class="card-img-top" src="images/Snailz/8.png" alt="Card image" style="width:100%; display: flex;">
-                                                <small class="label label-rounded label-error" style="position: absolute; bottom: 5px; left: 5px;">
-                                                    Unreal Engine
-                                                </small>
-                                            </div>
-                                            <div class="card-body">
-                                                <h4 class="card-title">Snails in Peril</h4>
-                                                <p class="card-text" style="text-align: justify;">
-                                                    Stealth, puzzle game where you play as 2 snails that must find a way out of the dangerous part of the forest.
-                                                </p>
-                                                <div class="text-center">
-                                                    <a href="subpages/snailsinperil.html" class="btn btn-success">Read more</a>
-                                                </div>
-                                            </div>
+        <section id="soloProjects">
+            <div class="accordion-collapse collapse" id="soloProjectsCollapse" aria-labelledby="soloProjectsHeader" data-bs-parent="#games">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-lg-4 mt-4">
+                            <a href="subpages/chess++.html" style="color: inherit; text-decoration: inherit;">
+                                <div class="card">
+                                    <div class="card-image position-relative spectre-iso">
+                                        <img class="card-img-top" src="images/Chess++/1.png" alt="Card image" style="width:100%">
+                                        <small class="label label-rounded label-error" style="position: absolute; bottom: 5px; left: 5px;">
+                                            Unreal Engine
+                                        </small>
+                                    </div>
+                                    <div class="card-body">
+                                        <h4 class="card-title">Chess++</h4>
+                                        <p class="card-text" style="text-align: justify;">
+                                            3 man chess with army building and more tactical choices. Choose your army composition and clash with 2 other players on a circular battlefield.
+                                        </p>
+                                        <div class="text-center pt-3">
+                                            <a href="subpages/chess++.html" class="btn btn-success">Read more</a>
                                         </div>
                                     </a>
                                 </div>
@@ -350,53 +467,22 @@
                                 </div>
                             </div>
                         </div>
-                    </div>
-                </section>
-
-                <!--other projects section-->
-                <section id="teamGames">
-                    <div class="accordion-collapse collapse" id="teamGamesCollapse" aria-labelledby="teamGamesHeader" data-bs-parent="#games">
-                        <div class="accordion-body">
-                            <div class="row">
-                                <div class="col-lg-4 mt-4">
-                                    <a href="subpages/techtonic.html" style="color: inherit; text-decoration: inherit;">
-                                        <div class="card">
-                                            <div class="card-image position-relative spectre-iso">
-                                                <img class="card-img-top" src="images/Techtonic/3.png" alt="Card image" style="width:100%">
-                                                <small class="label label-rounded label-primary" style="position: absolute; bottom: 5px; left: 5px;">
-                                                    Unity Engine
-                                                </small>
-                                            </div>
-                                            <div class="card-body">
-                                                <h4 class="card-title">Techtonic</h4>
-                                                <p class="card-text" style="text-align: justify;">
-                                                    3D 2-player LAN co-op puzzle/shooter set in a steampunk universe. Play as a father and a drone as they try to escape the underground they are trapped in.
-                                                </p>
-                                                <div class="text-center">
-                                                    <a href="subpages/techtonic.html" class="btn btn-success">Read more</a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-                                <div class="col-lg-4 mt-4">
-                                    <a href="subpages/attackonbastille.html" style="color: inherit; text-decoration: inherit;">
-                                        <div class="card">
-                                            <div class="card-image position-relative spectre-iso">
-                                                <img class="card-img-top" src="images/Attack on Bastille/1.png" alt="Card image" style="width:100%">
-                                                <small class="label label-rounded label-primary" style="position: absolute; bottom: 5px; left: 5px;">
-                                                    Unity Engine
-                                                </small>
-                                            </div>
-                                            <div class="card-body">
-                                                <h4 class="card-title">Attack on Bastille</h4>
-                                                <p class="card-text" style="text-align: justify;">
-                                                    Tower defence set in the french revolution. Try to defend bastille from the hordes of revolutionary citizens.
-                                                </p>
-                                                <div class="text-center">
-                                                    <a href="subpages/attackonbastille.html" class="btn btn-success">Read more</a>
-                                                </div>
-                                            </div>
+                        <div class="col-lg-4 mt-4">
+                            <a href="#" style="color: inherit; text-decoration: inherit;">
+                                <div class="card">
+                                    <div class="card-image position-relative spectre-iso">
+                                        <img class="card-img-top" src="images/background.jpg" alt="Card image" style="width:100%">
+                                        <small class="label label-rounded label-primary" style="position: absolute; bottom: 5px; left: 5px;">
+                                            Unity Engine
+                                        </small>
+                                    </div>
+                                    <div class="card-body">
+                                        <h4 class="card-title">Street Walk Adventure</h4>
+                                        <p class="card-text" style="text-align: justify;">
+                                            3D maze full of colelctibles. Reaching the end is only the start. Collecting all the fragments is the end.
+                                        </p>
+                                        <div class="text-center pt-3">
+                                            <a href="#" class="btn btn-success">Read more</a>
                                         </div>
                                     </div>
                                 </div>
