@@ -19,7 +19,8 @@
     color: rgb(255, 246, 234);
 }
 .imageAboutPage {
-    width: 100%;
+    width: 30%;
+    padding-right: 20px;
 }
 .projectsText.card {
     height: 280px;
