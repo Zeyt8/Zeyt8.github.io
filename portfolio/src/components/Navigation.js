@@ -1,0 +1,38 @@
+import { Navbar, Nav } from "react-bootstrap";
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faGithubSquare, faStackOverflow, faLinkedin } from '@fortawesome/free-brands-svg-icons';
+
+import classes from "./Navigation.module.css";
+
+function Navigation() {
+    return (
+        <Navbar expand="lg" fixed="top" bg="black" variant="dark" className="navbarScroll">
+            <div className="container-fluid">
+                <Navbar.Brand href="#home">Bogdan</Navbar.Brand>
+                <Navbar.Toggle aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" />
+                <div className={classes.socialIconsSmaller}>
+                    <a href="https://github.com/Zeyt8" target="_blank" rel="noopener noreferrer">
+                        <FontAwesomeIcon icon={faGithubSquare} className={classes.lighter} />
+                    </a>
+                    <a href="https://stackoverflow.com/users/9503377/bogdan-foca" target="_blank" rel="noopener noreferrer">
+                        <FontAwesomeIcon icon={faStackOverflow} className={classes.lighter} />
+                    </a>
+                    <a href="https://www.linkedin.com/in/bogdan-foca-520a3113a/" target="_blank" rel="noopener noreferrer">
+                        <FontAwesomeIcon icon={faLinkedin} className={classes.lighter} />
+                    </a>
+                </div>
+                <Navbar.Collapse id="navbarSupportedContent">
+                    <Nav className="ms-auto">
+                        <Nav.Link href="#home">Home</Nav.Link>
+                        <Nav.Link href="#about">About me</Nav.Link>
+                        <Nav.Link href="#proffesional-work">Professional Work</Nav.Link>
+                        <Nav.Link href="#personal-releases">Other Releases</Nav.Link>
+                        <Nav.Link href="#projects">Projects</Nav.Link>
+                    </Nav>
+                </Navbar.Collapse>
+            </div>
+        </Navbar>
+    );
+}
+
+export default Navigation;
