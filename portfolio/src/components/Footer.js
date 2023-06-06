@@ -4,11 +4,11 @@ import { faGithubSquare, faStackOverflow, faLinkedin } from '@fortawesome/free-b
 
 import classes from './Footer.module.css';
 
-function Footer() {
+function Footer(props) {
     return (
         <footer className={classes.footer}>
             <Container fluid>
-                <div className={"mt-4 " + classes.socialIcons}>
+                <div className={classes.socialIcons + (props.pad ? " mt-4" : "")}>
                     <a href="https://github.com/Zeyt8" target="_blank" rel="noopener noreferrer">
                         <FontAwesomeIcon icon={faGithubSquare} className={classes.fab} />
                     </a>

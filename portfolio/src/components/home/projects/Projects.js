@@ -34,7 +34,7 @@ const GAMEJAMS_DATA = [
         subtitle: "-Global Game Jam 2020-",
         description: "Local co-op space adventure. Repair your ship while fighting enemies and manuvering through an asteroid cluster.",
         image: "../img/Module Wreck/1.png",
-        subpage: "/modeulwreck",
+        subpage: "/modulewreck",
         engine: "Unity Engine"
     },
     {
@@ -69,7 +69,7 @@ const TEAMGAMES_DATA = [
         subtitle: "",
         description: "Tower defence set in the french revolution. Try to defend bastille from the hordes of revolutionary citizens.",
         image: "../img/Attack on Bastille/1.png",
-        subpage: "/bastille",
+        subpage: "/attackonbastille",
         engine: "Unity Engine"
     }
 ]
@@ -80,7 +80,7 @@ const SOLOPROJECTS_DATA = [
         subtitle: "",
         description: "3 man chess with army building and more tactical choices. Choose your army composition and clash with 2 other players on a circular battlefield.",
         image: "../img/Chess++/1.png",
-        subpage: "/chess",
+        subpage: "/chesspp",
         engine: "Unreal Engine"
     }
 ]

@@ -4,7 +4,7 @@ import AboutMe from "../components/home/about-me/AboutMe";
 import ProfessionalWork from "../components/home/professional-work/ProfessionalWork";
 import OtherReleases from "../components/home/other-releases/OtherReleases";
 import Projects from "../components/home/projects/Projects";
-import Footer from "../components/home/other/Footer";
+import Footer from "../components/Footer";
 
 import classes from "./Home.module.css";
 
@@ -17,8 +17,7 @@ function Home() {
             <section id="professional-work"><ProfessionalWork /></section>
             <section id="other-releases"><OtherReleases /></section>
             <section id="projects"><Projects /></section>
-            <Footer />
-            <script src="../scripts/script.js" />
+            <Footer pad={true} />
         </body>
     );
 }
