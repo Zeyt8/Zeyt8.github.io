@@ -11,8 +11,38 @@ const DATA = {
     widget: <iframe frameborder="0"
         src="https://itch.io/embed/1910343?linkback=true&amp;bg_color=b84d4d&amp;fg_color=282828&amp;link_color=af060f&amp;border_color=e9d996"
         width="552"
-        height="167"><a href="https://zeyt8.itch.io/root-rot">Root Rot by Zeyt8</a></iframe>
+        height="167"><a href="https://zeyt8.itch.io/root-rot">Root Rot by Zeyt8</a></iframe>,
 }
+const MEDIA = [
+    {
+        url: "../img/Root Rot/1.png",
+        video: false
+    },
+    {
+        url: "../img/Root Rot/2.png",
+        video: false
+    },
+    {
+        url: "../img/Root Rot/3.png",
+        video: false
+    },
+    {
+        url: "../img/Root Rot/4.png",
+        video: false
+    },
+    {
+        url: "../img/Root Rot/5.png",
+        video: false
+    },
+    {
+        url: "../img/Root Rot/6.png",
+        video: false
+    },
+    {
+        url: "../img/Root Rot/7.png",
+        video: false
+    },
+]
 const TEXT_DATA = {
     about: <div>
         <p style={{ color: DATA.textColor }}>
@@ -64,6 +94,7 @@ function RootRot() {
             titleColor={DATA.titleColor}
             textColor={DATA.textColor}
             widget={DATA.widget}
+            media={MEDIA}
             about={TEXT_DATA.about}
             development={TEXT_DATA.development}/>
     );

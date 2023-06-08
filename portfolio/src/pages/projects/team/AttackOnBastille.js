@@ -13,6 +13,40 @@ const DATA = {
         width="552"
         height="167"><a href="https://zeyt8.itch.io/attack-on-bastille">Attack on Bastille by Zeyt8</a></iframe>
 }
+const MEDIA = [
+    {
+        url: "../img/Attack on Bastille/1.png",
+        video: false
+    },
+    {
+        url: "../img/Attack on Bastille/2.png",
+        video: false
+    },
+    {
+        url: "../img/Attack on Bastille/3.png",
+        video: false
+    },
+    {
+        url: "../img/Attack on Bastille/4.png",
+        video: false
+    },
+    {
+        url: "../img/Attack on Bastille/5.png",
+        video: false
+    },
+    {
+        url: "../img/Attack on Bastille/6.png",
+        video: false
+    },
+    {
+        url: "../img/Attack on Bastille/7.png",
+        video: false
+    },
+    {
+        url: "../img/Attack on Bastille/8.png",
+        video: false
+    },
+]
 const TEXT_DATA = {
     about: <div>
         <p style={{ color: DATA.textColor }}>
@@ -57,6 +91,7 @@ function AttackOnBastille() {
             titleColor={DATA.titleColor}
             textColor={DATA.textColor}
             widget={DATA.widget}
+            media={MEDIA}
             about={TEXT_DATA.about}
             development={TEXT_DATA.development} />
     );

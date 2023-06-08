@@ -13,6 +13,64 @@ const DATA = {
         width="552"
         height="167"><a href="https://zeyt8.itch.io/snails-in-peril">Snails in Peril by Zeyt8, TheDarkVoice</a></iframe>
 }
+const MEDIA = [
+    {
+        url: "../img/Snailz/1.png",
+        video: false
+    },
+    {
+        url: "../img/Snailz/2.png",
+        video: false
+    },
+    {
+        url: "../img/Snailz/3.png",
+        video: false
+    },
+    {
+        url: "../img/Snailz/4.png",
+        video: false
+    },
+    {
+        url: "../img/Snailz/5.png",
+        video: false
+    },
+    {
+        url: "../img/Snailz/6.png",
+        video: false
+    },
+    {
+        url: "../img/Snailz/7.png",
+        video: false
+    },
+    {
+        url: "../img/Snailz/8.png",
+        video: false
+    },
+    {
+        url: "../img/Snailz/9.png",
+        video: false
+    },
+    {
+        url: "../img/Snailz/10.png",
+        video: false
+    },
+    {
+        url: "../img/Snailz/11.png",
+        video: false
+    },
+    {
+        url: "../img/Snailz/12.png",
+        video: false
+    },
+    {
+        url: "../img/Snailz/13.png",
+        video: false
+    },
+    {
+        url: "../img/Snailz/14.png",
+        video: false
+    },
+]
 const TEXT_DATA = {
     about: <div>
         <p style={{ color: DATA.textColor }}>
@@ -58,6 +116,7 @@ function SnailsInPeril() {
             titleColor={DATA.titleColor}
             textColor={DATA.textColor}
             widget={DATA.widget}
+            media={MEDIA}
             about={TEXT_DATA.about}
             development={TEXT_DATA.development}/>
     );

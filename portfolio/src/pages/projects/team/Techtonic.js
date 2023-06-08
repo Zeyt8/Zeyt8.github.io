@@ -13,6 +13,52 @@ const DATA = {
         width="552"
         height="167"><a href="https://zeyt8.itch.io/techtonic">Techtonic by Zeyt8</a></iframe>
 }
+const MEDIA = [
+    {
+        url: "../img/Techtonic/1.png",
+        video: false
+    },
+    {
+        url: "../img/Techtonic/2.png",
+        video: false
+    },
+    {
+        url: "../img/Techtonic/3.png",
+        video: false
+    },
+    {
+        url: "../img/Techtonic/4.png",
+        video: false
+    },
+    {
+        url: "../img/Techtonic/5.png",
+        video: false
+    },
+    {
+        url: "../img/Techtonic/6.png",
+        video: false
+    },
+    {
+        url: "../img/Techtonic/7.png",
+        video: false
+    },
+    {
+        url: "../img/Techtonic/8.png",
+        video: false
+    },
+    {
+        url: "../img/Techtonic/9.png",
+        video: false
+    },
+    {
+        url: "../img/Techtonic/10.png",
+        video: false
+    },
+    {
+        url: "../img/Techtonic/11.png",
+        video: false
+    }
+]
 const TEXT_DATA = {
     about: <div>
         <p style={{ color: DATA.textColor }}>
@@ -90,6 +136,7 @@ function Techtonic() {
             titleColor={DATA.titleColor}
             textColor={DATA.textColor}
             widget={DATA.widget}
+            media={MEDIA}
             about={TEXT_DATA.about}
             development={TEXT_DATA.development}
             mechanics={TEXT_DATA.mechanics} />

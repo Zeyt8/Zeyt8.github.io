@@ -3,12 +3,13 @@ import { Container, Row, Col } from 'react-bootstrap';
 import NavbarProject from "../components/projects/NavbarProject";
 import classes from "./ProjectPage.module.css";
 import Footer from "../components/Footer";
+import MediaGallery from '../components/projects/MediaGallery';
 
 function ProjectPage(props) {
 	return (
 		<body style={{ backgroundColor: props.bgColor }}>
 			<NavbarProject />
-			{/* banner */} 
+			{/* banner */}
 			<section className={classes.bgImage} style={{ '--bg-image': props.bgImage }}>
 				<Container fluid>
 					<Row>
@@ -18,22 +19,31 @@ function ProjectPage(props) {
 					</Row>
 				</Container>
 			</section>
-			{/* other */} 
+			{/* other */}
 			<Container style={{ backgroundColor: props.bgColor2 }}>
 				<Container className="pt-3" />
-				{/* title, widget and photos */} 
+				{/* title, widget and photos */}
 				<Container className="pt-3">
-					<h1 className="text-lg-start" style={{ fontSize: '3rem', paddingBottom: '5px', color: props.titleColor }}>{props.title}</h1>
-					{props.widget}
+					<div class="text-wrap">
+						<Col lg={5}>
+							<Container fluid className="float-start">
+								<MediaGallery data={props.media} />
+							</Container>
+						</Col>
+					</div>
+					<Container className="pt-3">
+						<h1 className="text-lg-start" style={{ fontSize: '3rem', paddingBottom: '5px', color: props.titleColor }}>{props.title}</h1>
+						{props.widget}
+					</Container>
 				</Container>
-				{/* about */} 
+				{/* about */}
 				<Container className="mt-3 pt-3" style={{ clear: 'both' }}>
 					<h1 className="text-lg-start" style={{ fontSize: '3rem', paddingBottom: '5px', color: props.titleColor }}>
 						About the Game
 					</h1>
 					{props.about}
 				</Container>
-				{/* notable mechanics */} 
+				{/* notable mechanics */}
 				{props.mechanics &&
 					<Container className="mt-3 pt-3" style={{ clear: 'both' }}>
 						<Row>
@@ -42,7 +52,7 @@ function ProjectPage(props) {
 						</Row>
 					</Container>
 				}
-				{/* development */} 
+				{/* development */}
 				<Container className="mt-3 pt-3" style={{ clear: 'both' }}>
 					<Row>
 						<h1 class="text-lg-start" style={{ fontSize: "3rem", paddingBottom: "5px", color: props.titleColor }}>Development</h1>

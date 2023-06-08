@@ -13,6 +13,48 @@ const DATA = {
         width="552"
         height="167"><a href="https://zeyt8.itch.io/neet-rush">NEET Rush by Zeyt8, TheDarkVoice</a></iframe>
 }
+const MEDIA = [
+    {
+        url: "../img/NEET Rush/1.png",
+        video: false
+    },
+    {
+        url: "../img/NEET Rush/2.png",
+        video: false
+    },
+    {
+        url: "../img/NEET Rush/3.png",
+        video: false
+    },
+    {
+        url: "../img/NEET Rush/4.png",
+        video: false
+    },
+    {
+        url: "../img/NEET Rush/5.png",
+        video: false
+    },
+    {
+        url: "../img/NEET Rush/6.png",
+        video: false
+    },
+    {
+        url: "../img/NEET Rush/7.png",
+        video: false
+    },
+    {
+        url: "../img/NEET Rush/8.png",
+        video: false
+    },
+    {
+        url: "../img/NEET Rush/9.png",
+        video: false
+    },
+    {
+        url: "../img/NEET Rush/10.png",
+        video: false
+    },
+]
 const TEXT_DATA = {
     about: <div>
         <p style={{ color: DATA.textColor }}>
@@ -63,6 +105,7 @@ function NeetRush() {
             titleColor={DATA.titleColor}
             textColor={DATA.textColor}
             widget={DATA.widget}
+            media={MEDIA}
             about={TEXT_DATA.about}
             development={TEXT_DATA.development}/>
     );

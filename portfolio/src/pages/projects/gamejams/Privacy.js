@@ -13,6 +13,28 @@ const DATA = {
         width="552"
         height="167"><a href="https://zeyt8.itch.io/privacy">Privacy by Zeyt8, edemerzel, TheDarkVoice</a></iframe>
 }
+const MEDIA = [
+    {
+        url: "../img/Privacy/1.png",
+        video: false
+    },
+    {
+        url: "../img/Privacy/2.png",
+        video: false
+    },
+    {
+        url: "../img/Privacy/3.png",
+        video: false
+    },
+    {
+        url: "../img/Privacy/4.png",
+        video: false
+    },
+    {
+        url: "../img/Privacy/5.png",
+        video: false
+    },
+]
 const TEXT_DATA = {
     about: <div>
         <p style={{ color: DATA.textColor }}>
@@ -51,6 +73,7 @@ function Privacy() {
             titleColor={DATA.titleColor}
             textColor={DATA.textColor}
             widget={DATA.widget}
+            media={MEDIA}
             about={TEXT_DATA.about}
             development={TEXT_DATA.development}/>
     );

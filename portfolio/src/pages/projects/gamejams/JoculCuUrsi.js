@@ -16,6 +16,48 @@ const DATA = {
         title="Jocul cu Ursi"
         ></iframe>
 }
+const MEDIA = [
+    {
+        url: "../img/Jocul cu Ursi/1.png",
+        video: false
+    },
+    {
+        url: "../img/Jocul cu Ursi/2.png",
+        video: false
+    },
+    {
+        url: "../img/Jocul cu Ursi/3.png",
+        video: false
+    },
+    {
+        url: "../img/Jocul cu Ursi/4.png",
+        video: false
+    },
+    {
+        url: "../img/Jocul cu Ursi/5.png",
+        video: false
+    },
+    {
+        url: "../img/Jocul cu Ursi/6.png",
+        video: false
+    },
+    {
+        url: "../img/Jocul cu Ursi/7.png",
+        video: false
+    },
+    {
+        url: "../img/Jocul cu Ursi/8.png",
+        video: false
+    },
+    {
+        url: "../img/Jocul cu Ursi/9.png",
+        video: false
+    },
+    {
+        url: "../img/Jocul cu Ursi/10.png",
+        video: false
+    },
+]
 const TEXT_DATA = {
     about: <div>
         <p style={{ color: DATA.textColor }}>
@@ -58,6 +100,7 @@ function JoculCuUrsi() {
             titleColor={DATA.titleColor}
             textColor={DATA.textColor}
             widget={DATA.widget}
+            media={MEDIA}
             about={TEXT_DATA.about}
             development={TEXT_DATA.development}/>
     );
