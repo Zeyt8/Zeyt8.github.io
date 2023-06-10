@@ -9,7 +9,11 @@ function MyCarousel(props) {
         <Carousel defaultActiveIndex={props.defaultActiveIndex} onSelect={props.onSelect} interval={3000} pause='hover'>
             {props.data.map((item, index) => (
                 <Carousel.Item>
-                    {(item.video ? null :
+                    {(item.video ? 
+                        <video autoPlay loop muted className={"w-100 d-block " + classes.carouselImage}>
+                            <source src={item.url} type="video/mp4" />
+                        </video>
+                        :
                         <img className={"w-100 d-block " + classes.carouselImage}
                             itemId={index + 1}
                             src={item.url}
