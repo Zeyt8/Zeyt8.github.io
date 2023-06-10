@@ -31,18 +31,18 @@ function ProjectPage(props) {
 							</Container>
 						</Col>
 					</div>
-					<Container className="pt-3">
-						<h1 className="text-lg-start" style={{ fontSize: '3rem', paddingBottom: '5px', color: props.titleColor }}>{props.title}</h1>
-						{props.widget}
-					</Container>
+					<h1 className="text-lg-start" style={{ fontSize: '3rem', paddingBottom: '5px', color: props.titleColor }}>{props.title}</h1>
+					{props.widget ? props.widget : props.about}
 				</Container>
 				{/* about */}
-				<Container className="mt-3 pt-3" style={{ clear: 'both' }}>
-					<h1 className="text-lg-start" style={{ fontSize: '3rem', paddingBottom: '5px', color: props.titleColor }}>
-						About the Game
-					</h1>
-					{props.about}
-				</Container>
+				{props.widget ?
+					<Container className="mt-3 pt-3" style={{ clear: 'both' }}>
+						<h1 className="text-lg-start" style={{ fontSize: '3rem', paddingBottom: '5px', color: props.titleColor }}>
+							About the Game
+						</h1>
+						{props.about}
+					</Container> : null
+				}
 				{/* notable mechanics */}
 				{props.mechanics &&
 					<Container className="mt-3 pt-3" style={{ clear: 'both' }}>
@@ -59,6 +59,7 @@ function ProjectPage(props) {
 						{props.development}
 					</Row>
 				</Container>
+				<Container className="pt-3" />
 			</Container>
 			<Footer pad={false} />
 		</body>

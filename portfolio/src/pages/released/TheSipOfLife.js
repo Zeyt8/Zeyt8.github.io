@@ -8,7 +8,6 @@ const DATA = {
     title: "The Sip of Life",
     titleColor: "#af005f",
     textColor: "#00e45f",
-    widget: ""
 }
 const MEDIA = [
     {
