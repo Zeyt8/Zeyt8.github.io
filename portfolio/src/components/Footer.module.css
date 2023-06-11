@@ -1,9 +1,8 @@
 .footer {
-    background-color: hsl(41, 42%, 35%);
     text-align: right;
 }
 .fab {
-    color: #000000;
+    color: #141414;
     margin-left: 10px;
 }
 .fab:hover {

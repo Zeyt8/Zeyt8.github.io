@@ -11,13 +11,13 @@ import classes from "./Home.module.css";
 function Home() {
     return (
         <body className={classes.body}>
-            <Navigation />
+            <Navigation bgColor="#141414" />
             <section id="home"><Banner /></section>
             <section id="about"><AboutMe /></section>
             <section id="professional-work"><ProfessionalWork /></section>
             <section id="other-releases"><OtherReleases /></section>
             <section id="projects"><Projects /></section>
-            <Footer pad={true} />
+            <Footer pad={true} bgColor="#BA9871" />
         </body>
     );
 }

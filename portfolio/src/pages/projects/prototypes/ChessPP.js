@@ -5,6 +5,7 @@ const DATA = {
     bgColor: "#eeeeee",
     bgImage: "url('../img/Chess++/header.png')",
     bgColor2: "#FFF6EA",
+    bgColor3: "#BA9871",
     title: "Chess++",
     titleColor: "#222222",
     textColor: "#222222",
@@ -91,6 +92,7 @@ function ChessPP() {
             bgColor={DATA.bgColor}
             bgImage={DATA.bgImage}
             bgColor2={DATA.bgColor2}
+            bgColor3={DATA.bgColor3}
             title={DATA.title}
             titleColor={DATA.titleColor}
             textColor={DATA.textColor}

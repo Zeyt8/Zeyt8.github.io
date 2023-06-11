@@ -5,6 +5,7 @@ const DATA = {
     bgColor: "#eeeeee",
     bgImage: "url('../img/NEET Rush/header.png')",
     bgColor2: "#FFF6EA",
+    bgColor3: "#BA9871",
     title: "Global Game Jam 2019",
     titleColor: "#222222",
     textColor: "#222222",
@@ -101,6 +102,7 @@ function NeetRush() {
             bgColor={DATA.bgColor}
             bgImage={DATA.bgImage}
             bgColor2={DATA.bgColor2}
+            bgColor3={DATA.bgColor3}
             title={DATA.title}
             titleColor={DATA.titleColor}
             textColor={DATA.textColor}

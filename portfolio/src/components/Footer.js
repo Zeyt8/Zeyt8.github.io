@@ -6,7 +6,7 @@ import classes from './Footer.module.css';
 
 function Footer(props) {
     return (
-        <footer className={classes.footer}>
+        <footer className={classes.footer} style={{ backgroundColor: props.bgColor }}>
             <Container fluid>
                 <div className={classes.socialIcons + (props.pad ? " mt-4" : "")}>
                     <a href="https://github.com/Zeyt8" target="_blank" rel="noopener noreferrer">

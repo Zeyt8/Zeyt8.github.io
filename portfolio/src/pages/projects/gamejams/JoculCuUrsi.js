@@ -5,6 +5,7 @@ const DATA = {
     bgColor: "#199c78",
     bgImage: "url('../img/Jocul cu Ursi/header.png')",
     bgColor2: "#20ffc1",
+    bgColor3: "#1DCE9D",
     title: "Global Game Jam Next 2019",
     titleColor: "#222222",
     textColor: "#222222",
@@ -96,6 +97,7 @@ function JoculCuUrsi() {
             bgColor={DATA.bgColor}
             bgImage={DATA.bgImage}
             bgColor2={DATA.bgColor2}
+            bgColor3={DATA.bgColor3}
             title={DATA.title}
             titleColor={DATA.titleColor}
             textColor={DATA.textColor}

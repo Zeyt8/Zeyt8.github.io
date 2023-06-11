@@ -8,7 +8,7 @@ import MediaGallery from '../components/projects/MediaGallery';
 function ProjectPage(props) {
 	return (
 		<body style={{ backgroundColor: props.bgColor }}>
-			<NavbarProject />
+			<NavbarProject bgColor={props.bgColor3} />
 			{/* banner */}
 			<section className={classes.bgImage} style={{ '--bg-image': props.bgImage }}>
 				<Container fluid>
@@ -65,7 +65,7 @@ function ProjectPage(props) {
 				</Container>
 				<Container className="pt-3" />
 			</Container>
-			<Footer pad={false} />
+			<Footer pad={false} bgColor={props.bgColor3} />
 		</body>
 	);
 }

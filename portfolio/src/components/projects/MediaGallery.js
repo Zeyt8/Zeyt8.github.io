@@ -29,7 +29,7 @@ function MyCarousel(props) {
 function VerticallyCenteredModal(props) {
     return (
         <Modal {...props} size="xl" dialogClassName={classes.modalBorder}>
-            <Modal.Body>
+            <Modal.Body className={classes.border}>
                 <MyCarousel data={props.carouselData} defaultActiveIndex={props.defaultActiveIndex} onSelect={props.handleSelect} />
             </Modal.Body>
         </Modal>

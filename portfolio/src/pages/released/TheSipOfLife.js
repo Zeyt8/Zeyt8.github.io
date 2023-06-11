@@ -5,6 +5,7 @@ const DATA = {
     bgColor: "#005f5f",
     bgImage: "url('../img/The Sip of Life/header.PNG')",
     bgColor2: "#1c1c1c",
+    bgColor3: "#0E3E3E",
     title: "The Sip of Life",
     titleColor: "#af005f",
     textColor: "#00e45f",
@@ -88,6 +89,7 @@ function TheSipOfLife() {
             bgColor={DATA.bgColor}
             bgImage={DATA.bgImage}
             bgColor2={DATA.bgColor2}
+            bgColor3={DATA.bgColor3}
             title={DATA.title}
             titleColor={DATA.titleColor}
             textColor={DATA.textColor}

@@ -5,6 +5,7 @@ const DATA = {
     bgColor: "#141414",
     bgImage: "url('../img/Privacy/header.png')",
     bgColor2: "#141414",
+    bgColor3: "#145414",
     title: "Jam de casă 2020",
     titleColor: "#149414",
     textColor: "#149414",
@@ -69,6 +70,7 @@ function Privacy() {
             bgColor={DATA.bgColor}
             bgImage={DATA.bgImage}
             bgColor2={DATA.bgColor2}
+            bgColor3={DATA.bgColor3}
             title={DATA.title}
             titleColor={DATA.titleColor}
             textColor={DATA.textColor}

@@ -5,6 +5,7 @@ const DATA = {
     bgColor: "#211d4c",
     bgImage: "url('../img/Snailz/header.png')",
     bgColor2: "#346c30",
+    bgColor3: "#2B453E",
     title: "Week Sauce (Apr 2022)",
     titleColor: "#000000",
     textColor: "#98e081",
@@ -112,6 +113,7 @@ function SnailsInPeril() {
             bgColor={DATA.bgColor}
             bgImage={DATA.bgImage}
             bgColor2={DATA.bgColor2}
+            bgColor3={DATA.bgColor3}
             title={DATA.title}
             titleColor={DATA.titleColor}
             textColor={DATA.textColor}

@@ -5,6 +5,7 @@ const DATA = {
     bgColor: "#d46969",
     bgImage: "url('../img/Root Rot/header.png')",
     bgColor2: "#e9d996",
+    bgColor3: "#DFA180",
     title: "Global Game Jam 2023",
     titleColor: "#282828",
     textColor: "#282828",
@@ -90,6 +91,7 @@ function RootRot() {
             bgColor={DATA.bgColor}
             bgImage={DATA.bgImage}
             bgColor2={DATA.bgColor2}
+            bgColor3={DATA.bgColor3}
             title={DATA.title}
             titleColor={DATA.titleColor}
             textColor={DATA.textColor}

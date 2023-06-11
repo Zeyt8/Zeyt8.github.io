@@ -5,6 +5,7 @@ const DATA = {
     bgColor: "#282828",
     bgImage: "url('../img/Module Wreck/1.png')",
     bgColor2: "#d1d1d1",
+    bgColor3: "#7D7D7D",
     title: "Global Game Jam 2020",
     titleColor: "#222222",
     textColor: "#222222",
@@ -59,6 +60,7 @@ function ModuleWreck() {
             bgColor={DATA.bgColor}
             bgImage={DATA.bgImage}
             bgColor2={DATA.bgColor2}
+            bgColor3={DATA.bgColor3}
             title={DATA.title}
             titleColor={DATA.titleColor}
             textColor={DATA.textColor}

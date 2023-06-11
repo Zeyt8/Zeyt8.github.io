@@ -5,7 +5,7 @@ import { useState, useEffect } from "react";
 
 import classes from "./Navigation.module.css";
 
-function Navigation() {
+function Navigation(props) {
 	const [ barShow, setBarShow ] = useState(false);
 
 	useEffect(() => {
@@ -25,7 +25,7 @@ function Navigation() {
 	}, []);
 
 	return (
-		<Navbar expand="lg" fixed="top" bg={ barShow ? "black" : "" } variant="dark" className="navbarScroll">
+		<Navbar expand="lg" fixed="top" style={{ backgroundColor: (barShow ? props.bgColor : "") }} variant="dark" className="navbarScroll">
 			<div className="container-fluid">
 				<Navbar.Brand href="#home">Bogdan</Navbar.Brand>
 				<Navbar.Toggle aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" />
