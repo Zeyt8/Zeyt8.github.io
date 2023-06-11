@@ -25,11 +25,15 @@ function ProjectPage(props) {
 				{/* title, widget and photos */}
 				<Container className="pt-3">
 					<div class="text-wrap">
-						<Col lg={5}>
-							<Container fluid className="float-start">
-								<MediaGallery data={props.media} />
-							</Container>
-						</Col>
+						{props.image ? 
+							<img src={props.image} alt="project" className="float-start" style={{ paddingRight: "20px", paddingTop: "15px" }} />
+							:
+							<Col lg={5}>
+								<Container fluid className="float-start">
+									<MediaGallery data={props.media} />
+								</Container>
+							</Col>
+						}
 					</div>
 					<h1 className="text-lg-start" style={{ fontSize: '3rem', paddingBottom: '5px', color: props.titleColor }}>{props.title}</h1>
 					{props.widget ? props.widget : props.about}
