@@ -27,8 +27,7 @@ function Navigation(props) {
 	return (
 		<Navbar expand="lg" fixed="top" style={{ backgroundColor: (barShow ? props.bgColor : "") }} variant="dark" className="navbarScroll">
 			<div className="container-fluid">
-				<Navbar.Brand href="#home">Bogdan</Navbar.Brand>
-				<Navbar.Toggle aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" />
+				<Navbar.Brand href="/">Home</Navbar.Brand>
 				<div className={classes.socialIconsSmaller}>
 					<a href="https://github.com/Zeyt8" target="_blank" rel="noopener noreferrer">
 						<FontAwesomeIcon icon={faGithubSquare} className={classes.lighter} />
@@ -40,15 +39,6 @@ function Navigation(props) {
 						<FontAwesomeIcon icon={faLinkedin} className={classes.lighter} />
 					</a>
 				</div>
-				<Navbar.Collapse id="navbarSupportedContent">
-					<Nav className="ms-auto">
-						<Nav.Link href="#home">Home</Nav.Link>
-						<Nav.Link href="#about">About me</Nav.Link>
-						<Nav.Link href="#professional-work">Professional Work</Nav.Link>
-						<Nav.Link href="#other-releases">Other Releases</Nav.Link>
-						<Nav.Link href="#projects">Projects</Nav.Link>
-					</Nav>
-				</Navbar.Collapse>
 			</div>
 		</Navbar>
 	);

@@ -1,0 +1,37 @@
+.tabs {
+    display: flex;
+    justify-content: space-between;
+}
+
+.tabs button {
+    border: none;
+    color: rgb(255, 246, 234, 0.9);
+    cursor: pointer;
+    padding: 25px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 1);
+    transition: all 0.5s ease-out;
+}
+
+.tabs button:hover {
+    color: rgb(255, 246, 234);
+    background-color: #252525;
+}
+
+.tabs button:disabled {
+    background: #141414;
+    color: white;
+}
+
+button {
+    font-size: 20px;
+}
+
+@media only screen and (max-width: 960px) {
+    .container {
+        width: 100%;
+    }
+    .content {
+        padding: 50px;
+    }
+}

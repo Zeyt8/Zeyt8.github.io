@@ -1,3 +1,5 @@
+import { Container } from "react-bootstrap";
+
 import ProfessionalGame from "./ProfessionalGame";
 
 const DATA = [
@@ -17,13 +19,9 @@ const DATA = [
 
 function ProfessionalWork() {
 	return (
-		<div>
-			<div className="container pt-4"></div>
-			<div className="container pt-3">
-				<h1 className="text-center" style={{ '--fromSide': '-1' }}>Professional Work</h1>
-				{DATA.map(item => <ProfessionalGame key={item.key} title={item.title} description={item.description} widget={item.widget} image={item.image} subpage={item.subpage} />)}
-			</div>
-		</div>
+		<Container>
+			{DATA.map(item => <ProfessionalGame key={item.key} title={item.title} description={item.description} widget={item.widget} image={item.image} subpage={item.subpage} />)}
+		</Container>
 	);
 }
 
