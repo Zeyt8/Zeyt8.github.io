@@ -12,6 +12,7 @@ import NeetRush from './pages/projects/gamejams/NeetRush';
 import Techtonic from './pages/projects/team/Techtonic';
 import AttackOnBastille from './pages/projects/team/AttackOnBastille';
 import ChessPP from './pages/projects/prototypes/ChessPP';
+import CueClash from './pages/projects/team/CueClash';
 
 import "./components/Animation.css"
 
@@ -29,6 +30,7 @@ function App() {
 			<Route path="/joculcuursi" element={<JoculCuUrsi />} />
 			<Route path="/neetrush" element={<NeetRush />} />
 			{ /* team */ }
+			<Route path="/cueclash" element={<CueClash />} />
 			<Route path="/techtonic" element={<Techtonic />} />
 			<Route path="/attackonbastille" element={<AttackOnBastille />} />
 			{ /* prototypes */ }
