@@ -5,7 +5,6 @@
     background-repeat: no-repeat;
     background-attachment: fixed;
     position: relative;
-    background-image: var(--bg-image);
 }
 
 .bigTitle {

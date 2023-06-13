@@ -16,7 +16,7 @@ function ProjectPage(props) {
 		<body style={{ backgroundColor: props.bgColor }}>
 			<Navbar bgColor={props.bgColor3} />
 			{/* banner */}
-			<section className={classes.bgImage} style={{ '--bg-image': props.bgImage }}>
+			<section className={classes.bgImage} style={{ background: props.bgImage }}>
 				<Container fluid>
 					<Row>
 						<Col lg={12} md={12} sm={12} xs={12} className={classes.bigText}>
