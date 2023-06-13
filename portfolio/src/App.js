@@ -31,7 +31,11 @@ const titles = {
 
 function App() {
 	const location = useLocation();
-	useEffect(() => (document.title = titles[location.pathname] ?? 'Home'), [location]);
+	useEffect(() => 
+		{
+			document.title = titles[location.pathname] ?? 'Home';
+		}
+	);
 
 	return (
 		<Routes>
