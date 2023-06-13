@@ -20,7 +20,7 @@ function ProfessionalWork() {
 		<div>
 			<div className="container pt-4"></div>
 			<div className="container pt-3">
-				<h1 className="text-center" style={{ '--fromSide': '-1' }}>Professional Work</h1>
+				<h1 className="text-center">Professional Work</h1>
 				{DATA.map(item => <ProfessionalGame key={item.key} title={item.title} description={item.description} widget={item.widget} image={item.image} subpage={item.subpage} />)}
 			</div>
 		</div>

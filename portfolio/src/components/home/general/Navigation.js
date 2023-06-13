@@ -27,7 +27,7 @@ function Navigation(props) {
 	return (
 		<Navbar expand="lg" fixed="top" style={{ backgroundColor: (barShow ? props.bgColor : "") }} variant="dark" className="navbarScroll">
 			<div className="container-fluid">
-				<Navbar.Brand href="#home">Bogdan</Navbar.Brand>
+				<Navbar.Brand href="/">Home</Navbar.Brand>
 				<Navbar.Toggle aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" />
 				<div className={classes.socialIconsSmaller}>
 					<a href="https://github.com/Zeyt8" target="_blank" rel="noopener noreferrer">
