@@ -1,6 +1,6 @@
 import { Container, Row, Col } from 'react-bootstrap';
 
-import Navbar from "../components/home/general/Navigation";
+import NavbarProject from "../components/projects/NavbarProject";
 import classes from "./ProjectPage.module.css";
 import Footer from "../components/Footer";
 import MediaGallery from '../components/projects/MediaGallery';
@@ -8,7 +8,7 @@ import MediaGallery from '../components/projects/MediaGallery';
 function ProjectPage(props) {
 	return (
 		<body style={{ backgroundColor: props.bgColor }}>
-			<Navbar bgColor={props.bgColor3} />
+			<NavbarProject bgColor={props.bgColor3} />
 			{/* banner */}
 			<section className={classes.bgImage} style={{ '--bg-image': props.bgImage }}>
 				<Container fluid>

@@ -1,5 +1,3 @@
-import { Container } from "react-bootstrap";
-
 import OtherReleasedGame from "./OtherReleasedGame";
 
 const DATA = [
@@ -21,9 +19,13 @@ const DATA = [
 
 function OtherReleases() {
 	return (
-		<Container>
-			{DATA.map(item => <OtherReleasedGame key={item.key} title={item.title} description={item.description} widget={item.widget} image={item.image} subpage={item.subpage} />)}
-		</Container>
+		<div>
+			<div className="container pt-4"></div>
+			<div className="container pt-3 collection">
+				<h1 className="text-center hidden collection" style={{ '--fromSide': '1' }}>Other Game Releases</h1>
+				{DATA.map(item => <OtherReleasedGame key={item.key} title={item.title} description={item.description} widget={item.widget} image={item.image} subpage={item.subpage} />)}
+			</div>
+		</div>
 	);
 }
 

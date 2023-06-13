@@ -2,7 +2,7 @@ import { Row, Col, Image, Button } from 'react-bootstrap';
 
 function ProfessionalGame(props) {
 	return (
-		<Row className="mt-4 pt-4 d-flex align-items-center">
+		<Row className="mt-4 pt-4 d-flex align-items-center" style={{ '--order': '1', '--fromSide': '1' }}>
 			<Col lg={7}>
 				<h1 className="text-lg-start" style={{ fontSize: '2rem', paddingBottom: '5px' }}>{props.title}</h1>
 				{props.description}

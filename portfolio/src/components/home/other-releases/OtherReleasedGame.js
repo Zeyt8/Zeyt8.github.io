@@ -2,7 +2,7 @@ import { Row, Col, Image, Button } from 'react-bootstrap';
 
 function OtherReleasedGame(props) {
 	return (
-		<Row className="mt-4 pt-4 d-flex align-items-center">
+		<Row className="mt-4 pt-4 d-flex align-items-center" style={{ '--order': '1', '--fromSide': '-1' }}>
 			<Col lg={5}>
 				<Image className="card-img-top" src={props.image} alt="Card image" style={{ width: '100%' }} />
 			</Col>
