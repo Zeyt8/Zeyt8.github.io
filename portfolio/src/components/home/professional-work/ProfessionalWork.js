@@ -17,12 +17,9 @@ const DATA = [
 
 function ProfessionalWork() {
 	return (
-		<div>
-			<div className="container pt-4"></div>
-			<div className="container pt-3">
-				<h1 className="text-center">Professional Work</h1>
-				{DATA.map(item => <ProfessionalGame key={item.key} title={item.title} description={item.description} widget={item.widget} image={item.image} subpage={item.subpage} />)}
-			</div>
+		<div className="container pt-3">
+			<h1 className="text-center">Professional Work</h1>
+			{DATA.map(item => <ProfessionalGame key={item.key} title={item.title} description={item.description} widget={item.widget} image={item.image} subpage={item.subpage} />)}
 		</div>
 	);
 }

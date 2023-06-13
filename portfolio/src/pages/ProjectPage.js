@@ -20,7 +20,7 @@ function ProjectPage(props) {
 				</Container>
 			</section>
 			{/* other */}
-			<Container style={{ backgroundColor: props.bgColor2 }}>
+			<Container fluid="xxl" style={{ backgroundColor: props.bgColor2 }}>
 				<Container className="pt-3" />
 				{/* title, widget and photos */}
 				<Container className="pt-3">

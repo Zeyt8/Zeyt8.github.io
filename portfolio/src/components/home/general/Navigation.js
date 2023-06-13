@@ -6,17 +6,17 @@ import { useState, useEffect } from "react";
 import classes from "./Navigation.module.css";
 
 function Navigation(props) {
-	const [ barShow, setBarShow ] = useState(false);
+	const [barShow, setBarShow] = useState(false);
 
 	useEffect(() => {
 		const handleScroll = (event) => {
 			var top = window.scrollY;
-    		if(top >= 100) {
+			if (top >= 100) {
 				setBarShow(true);
-    		}
-    		else {
+			}
+			else {
 				setBarShow(false);
-    		}
+			}
 		};
 		window.addEventListener("scroll", handleScroll);
 		return () => {
@@ -40,15 +40,17 @@ function Navigation(props) {
 						<FontAwesomeIcon icon={faLinkedin} className={classes.lighter} />
 					</a>
 				</div>
-				<Navbar.Collapse id="navbarSupportedContent">
-					<Nav className="ms-auto">
-						<Nav.Link href="#home">Home</Nav.Link>
-						<Nav.Link href="#about">About me</Nav.Link>
-						<Nav.Link href="#professional-work">Professional Work</Nav.Link>
-						<Nav.Link href="#other-releases">Other Releases</Nav.Link>
-						<Nav.Link href="#projects">Projects</Nav.Link>
-					</Nav>
-				</Navbar.Collapse>
+				{props.home &&
+					<Navbar.Collapse id="navbarSupportedContent">
+						<Nav className="ms-auto">
+							<Nav.Link href="#home">Home</Nav.Link>
+							<Nav.Link href="#about">About me</Nav.Link>
+							<Nav.Link href="#professional-work">Professional Work</Nav.Link>
+							<Nav.Link href="#other-releases">Other Releases</Nav.Link>
+							<Nav.Link href="#projects">Projects</Nav.Link>
+						</Nav>
+					</Navbar.Collapse>
+				}
 			</div>
 		</Navbar>
 	);

@@ -11,7 +11,7 @@ function Tabs(props) {
     }
 
     return (
-        <Container>
+        <div>
             <Row>
                 {props.tabs.map((tab) => 
                     <Col lg={4} className="mt-4 pt-4">
@@ -29,7 +29,7 @@ function Tabs(props) {
                     </div>
                 )}
             </div>
-        </Container>
+        </div>
     );
 }
 

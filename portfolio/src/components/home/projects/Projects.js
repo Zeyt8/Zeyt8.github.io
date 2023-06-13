@@ -26,13 +26,10 @@ const DATA = [
 
 function Projects() {
     return (
-        <div>
-            <Container className="pt-4"></Container>
-            <Container className="pt-3">
-                <h1 className="text-center">Projects</h1>
-                <Tabs tabs={DATA} />
-            </Container>
-        </div>
+        <Container className="pt-3">
+            <h1 className="text-center">Projects</h1>
+            <Tabs tabs={DATA} />
+        </Container>
     );
 }
 
