@@ -2,7 +2,6 @@ import { Container } from 'react-bootstrap';
 import { useState } from 'react';
 import { Row } from 'react-bootstrap';
 import { Col } from 'react-bootstrap';
-import { CSSTransition } from 'react-transition-group';
 import VisibilitySensor from 'react-visibility-sensor';
 
 import SectionCard from './SectionCard';
@@ -53,14 +52,12 @@ function Projects() {
                     {DATA.map((tab, i) => {
                         let delay = i * 200;
                         return <VisibilitySensor onChange={handleChange} partialVisibility>
-                            <CSSTransition in={inProp} timeout={1000 + delay} classNames="myNode">
-                                <Col lg={4} className="mt-4 pt-4" style={{ "--delay": `${delay}ms` }}>
-                                    <div disabled={currentTab === tab.id} onClick={() => handleTabClick(tab.id)}
-                                        className={(currentTab === tab.id ? classes.expanded : classes.contextAwareToggle)}>
-                                        {tab.title}
-                                    </div>
-                                </Col>
-                            </CSSTransition>
+                            <Col lg={4} className={"mt-4 pt-4 " + (inProp ? "end" : "start")} style={{ "--delay": `${delay}ms`, "--dir": -1 }}>
+                                <div disabled={currentTab === tab.id} onClick={() => handleTabClick(tab.id)}
+                                    className={(currentTab === tab.id ? classes.expanded : classes.contextAwareToggle)}>
+                                    {tab.title}
+                                </div>
+                            </Col>
                         </VisibilitySensor>;
                     }
                     )}

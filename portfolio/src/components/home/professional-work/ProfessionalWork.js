@@ -1,5 +1,4 @@
 import React, { useState } from "react";
-import { CSSTransition } from "react-transition-group";
 import VisibilitySensor from "react-visibility-sensor";
 
 import ProfessionalGame from "./ProfessionalGame";
@@ -31,11 +30,11 @@ function ProfessionalWork() {
 	return (
 		<div className="container pt-3">
 			<h1 className="text-center">Professional Work</h1>
-			{DATA.map(item =>
+			{DATA.map((item, i) =>
 				<VisibilitySensor onChange={handleChange} partialVisibility>
-					<CSSTransition in={inProp} timeout={1000} classNames="myNode">
+					<div className={inProp ? "end" : "start"} style={{"--dir": (i % 2 ? 1 : -1)}}>
 						<ProfessionalGame key={item.key} title={item.title} description={item.description} widget={item.widget} image={item.image} subpage={item.subpage} />
-					</CSSTransition>
+					</div>
 				</VisibilitySensor>
 			)}
 		</div>

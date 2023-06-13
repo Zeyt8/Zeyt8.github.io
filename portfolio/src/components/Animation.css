@@ -1,8 +1,12 @@
-.myNode-enter {
+.start {
     opacity: 0;
+    filter: blur(5px);
+    transform: translateX(calc(var(--dir) * 100%));
 }
-.myNode-enter-active {
+.end {
     opacity: 1;
-    transition: opacity 1000ms;
+    filter: blur(0);
+    transform: translateX(0);
+    transition: all 1150ms;
     transition-delay: var(--delay);
 }
