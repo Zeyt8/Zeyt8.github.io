@@ -1,4 +1,7 @@
 import OtherReleasedGame from "./OtherReleasedGame";
+import React, { useState } from "react";
+import { CSSTransition } from "react-transition-group";
+import VisibilitySensor from "react-visibility-sensor";
 
 const DATA = [
 	{
@@ -18,10 +21,24 @@ const DATA = [
 ]
 
 function OtherReleases() {
+	const [inProp, setInProp] = useState(false);
+
+	const handleChange = (visible) => {
+		if (!inProp) {
+			setInProp(visible);
+		}
+	};
+
 	return (
 		<div className="container pt-3 collection">
 			<h1 className="text-center">Other Game Releases</h1>
-			{DATA.map(item => <OtherReleasedGame key={item.key} title={item.title} description={item.description} widget={item.widget} image={item.image} subpage={item.subpage} />)}
+			{DATA.map(item =>
+				<VisibilitySensor onChange={handleChange} partialVisibility>
+					<CSSTransition in={inProp} timeout={1000} classNames="myNode">
+							<OtherReleasedGame key={item.key} title={item.title} description={item.description} widget={item.widget} image={item.image} subpage={item.subpage} />
+					</CSSTransition>
+				</VisibilitySensor>
+			)}
 		</div>
 	);
 }

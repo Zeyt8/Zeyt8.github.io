@@ -14,6 +14,8 @@ import AttackOnBastille from './pages/projects/team/AttackOnBastille';
 import ChessPP from './pages/projects/prototypes/ChessPP';
 import { useEffect } from 'react';
 
+import "./components/Animation.css"
+
 const titles = {
 	'/': 'Home',
 	'/thehandbook': 'The Handbook',
