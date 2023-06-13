@@ -4,8 +4,14 @@ import Navbar from "../components/home/general/Navigation";
 import classes from "./ProjectPage.module.css";
 import Footer from "../components/Footer";
 import MediaGallery from '../components/projects/MediaGallery';
+import { useEffect } from 'react';
 
 function ProjectPage(props) {
+	useEffect(() => {
+		document.title = props.name;
+		window.scrollTo({ top: 0, behavior: 'instant' });
+	}, [props.name]);
+
 	return (
 		<body style={{ backgroundColor: props.bgColor }}>
 			<Navbar bgColor={props.bgColor3} />

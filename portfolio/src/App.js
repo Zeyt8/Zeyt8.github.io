@@ -1,4 +1,4 @@
-import { Route, Routes, useLocation } from 'react-router-dom';
+import { Route, Routes } from 'react-router-dom';
 
 import Home from './pages/Home';
 import TheHandbook from './pages/professional/TheHandbook';
@@ -12,33 +12,10 @@ import NeetRush from './pages/projects/gamejams/NeetRush';
 import Techtonic from './pages/projects/team/Techtonic';
 import AttackOnBastille from './pages/projects/team/AttackOnBastille';
 import ChessPP from './pages/projects/prototypes/ChessPP';
-import { useEffect } from 'react';
 
 import "./components/Animation.css"
 
-const titles = {
-	'/': 'Home',
-	'/thehandbook': 'The Handbook',
-	'/thesipoflife': 'The Sip of Life',
-	'/rootrot': 'Root Rot',
-	'/snailsinperil': 'Snails in Peril',
-	'/privacy': 'Privacy',
-	'/modulewreck': 'Module Wreck',
-	'/joculcuursi': 'Jocul cu Ursi',
-	'/neetrush': 'Neet Rush',
-	'/techtonic': 'Techtonic',
-	'/attackonbastille': 'Attack on Bastille',
-	'/chesspp': 'Chess++'		
-}
-
 function App() {
-	const location = useLocation();
-	useEffect(() => 
-		{
-			document.title = titles[location.pathname] ?? 'Home';
-		}
-	);
-
 	return (
 		<Routes>
 			<Route path="/" element={<Home />} />

@@ -1,4 +1,5 @@
 import { Row, Col, Image, Button } from 'react-bootstrap';
+import { Link } from 'react-router-dom';
 
 function OtherReleasedGame(props) {
 	return (
@@ -9,7 +10,7 @@ function OtherReleasedGame(props) {
 			<Col lg={7}>
 				<h1 className="text-lg-start" style={{ fontSize: '2rem', paddingBottom: '5px' }}>
 					{props.title}
-					<Button href={props.subpage} variant="success" style={{ marginLeft: '5px' }}>Read More</Button>
+					<Link to={props.subpage}><Button variant="success" style={{ marginLeft: '5px' }}>Read More</Button></Link>
 				</h1>
 				{props.description}
 				{props.widget}

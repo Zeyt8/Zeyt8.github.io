@@ -1,4 +1,5 @@
 import { Container } from "react-bootstrap";
+import { useEffect } from "react";
 
 import Navigation from "../components/home/general/Navigation";
 import Banner from "../components/home/general/Banner";
@@ -11,6 +12,11 @@ import Footer from "../components/Footer";
 import classes from "./Home.module.css";
 
 function Home() {
+    useEffect(() => {
+		document.title = "Home";
+		window.scrollTo({ top: 0, behavior: 'instant' });
+	});
+
     return (
         <body className={classes.body}>
             <Navigation bgColor="#141414" home={true} />

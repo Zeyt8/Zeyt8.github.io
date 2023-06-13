@@ -1,4 +1,5 @@
 import { Row, Col, Image, Button } from 'react-bootstrap';
+import { Link } from 'react-router-dom';
 
 function ProfessionalGame(props) {
 	return (
@@ -9,11 +10,11 @@ function ProfessionalGame(props) {
 				{props.widget}
 			</Col>
 			<Col lg={5}>
-				<a href={props.subpage} style={{ color: 'inherit', textDecoration: 'inherit' }}>
-					<Image className="card-img-top" src={props.image} alt="Card image" style={{ width: '100%' }} />
+				<a style={{ color: 'inherit', textDecoration: 'inherit' }}>
+					<Link to={props.subpage}><Image className="card-img-top" src={props.image} alt="Card image" style={{ width: '100%' }} /></Link>
 				</a>
 				<div className="text-center" style={{ paddingBottom: '5px', paddingTop: '20px' }}>
-					<Button href={props.subpage} variant="success" size="lg">Read More</Button>
+					<Link to={props.subpage}><Button variant="success" size="lg">Read More</Button></Link>
 				</div>
 			</Col>
 		</Row>

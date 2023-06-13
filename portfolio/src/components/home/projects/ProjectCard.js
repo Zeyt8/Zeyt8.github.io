@@ -1,4 +1,5 @@
-import { Col, Card } from 'react-bootstrap';
+import { Card } from 'react-bootstrap';
+import { Link } from 'react-router-dom';
 
 import classes from './ProjectCard.module.css';
 import "./spectre-iso.css"
@@ -10,7 +11,7 @@ const COLOURS = {
 
 function ProjectCard(props) {
     return (
-        <a href={props.subpage} style={{ color: 'inherit', textDecoration: 'inherit' }}>
+        <Link to={props.subpage} style={{ color: 'inherit', textDecoration: 'inherit' }}>
             <Card className={classes.projectCard}>
                 <div className="card-image position-relative spectre-iso">
                     <Card.Img className="card-img-top" src={props.image} alt="Card image" style={{ width: '100%' }} />
@@ -24,11 +25,11 @@ function ProjectCard(props) {
                         {props.description}
                     </Card.Text>
                     <div className="text-center">
-                        <a href={props.subpage} className="btn btn-success">Read more</a>
+                        <a className="btn btn-success">Read more</a>
                     </div>
                 </Card.Body>
             </Card>
-        </a>
+        </Link>
     );
 }
 
