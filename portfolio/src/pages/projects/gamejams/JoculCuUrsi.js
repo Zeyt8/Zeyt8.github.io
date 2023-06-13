@@ -3,7 +3,7 @@ import ProjectPage from "../../ProjectPage";
 const DATA = {
     name: "Jocul cu Urși",
     bgColor: "#199c78",
-    bgImage: "url('../img/Jocul cu Ursi/header.png')",
+    bgImage: "url('./img/Jocul cu Ursi/header.png')",
     bgColor2: "#20ffc1",
     bgColor3: "#1DCE9D",
     title: "Global Game Jam Next 2019",
@@ -19,43 +19,43 @@ const DATA = {
 }
 const MEDIA = [
     {
-        url: "../img/Jocul cu Ursi/1.png",
+        url: "./img/Jocul cu Ursi/1.png",
         video: false
     },
     {
-        url: "../img/Jocul cu Ursi/2.png",
+        url: "./img/Jocul cu Ursi/2.png",
         video: false
     },
     {
-        url: "../img/Jocul cu Ursi/3.png",
+        url: "./img/Jocul cu Ursi/3.png",
         video: false
     },
     {
-        url: "../img/Jocul cu Ursi/4.png",
+        url: "./img/Jocul cu Ursi/4.png",
         video: false
     },
     {
-        url: "../img/Jocul cu Ursi/5.png",
+        url: "./img/Jocul cu Ursi/5.png",
         video: false
     },
     {
-        url: "../img/Jocul cu Ursi/6.png",
+        url: "./img/Jocul cu Ursi/6.png",
         video: false
     },
     {
-        url: "../img/Jocul cu Ursi/7.png",
+        url: "./img/Jocul cu Ursi/7.png",
         video: false
     },
     {
-        url: "../img/Jocul cu Ursi/8.png",
+        url: "./img/Jocul cu Ursi/8.png",
         video: false
     },
     {
-        url: "../img/Jocul cu Ursi/9.png",
+        url: "./img/Jocul cu Ursi/9.png",
         video: false
     },
     {
-        url: "../img/Jocul cu Ursi/10.png",
+        url: "./img/Jocul cu Ursi/10.png",
         video: false
     },
 ]

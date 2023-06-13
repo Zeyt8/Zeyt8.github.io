@@ -3,7 +3,7 @@ import ProjectPage from "../../ProjectPage";
 const DATA = {
     name: "Privacy",
     bgColor: "#141414",
-    bgImage: "url('../img/Privacy/header.png')",
+    bgImage: "url('./img/Privacy/header.png')",
     bgColor2: "#141414",
     bgColor3: "#145414",
     title: "Jam de casă 2020",
@@ -16,23 +16,23 @@ const DATA = {
 }
 const MEDIA = [
     {
-        url: "../img/Privacy/1.png",
+        url: "./img/Privacy/1.png",
         video: false
     },
     {
-        url: "../img/Privacy/2.png",
+        url: "./img/Privacy/2.png",
         video: false
     },
     {
-        url: "../img/Privacy/3.png",
+        url: "./img/Privacy/3.png",
         video: false
     },
     {
-        url: "../img/Privacy/4.png",
+        url: "./img/Privacy/4.png",
         video: false
     },
     {
-        url: "../img/Privacy/5.png",
+        url: "./img/Privacy/5.png",
         video: false
     },
 ]

@@ -3,7 +3,7 @@ import ProjectPage from "../../ProjectPage";
 const DATA = {
     name: "Chess++",
     bgColor: "#eeeeee",
-    bgImage: "url('../img/Chess++/header.png')",
+    bgImage: "url('./img/Chess++/header.png')",
     bgColor2: "#FFF6EA",
     bgColor3: "#BA9871",
     title: "Chess++",
@@ -16,39 +16,39 @@ const DATA = {
 }
 const MEDIA = [
     {
-        url: "../img/Chess++/1.png",
+        url: "./img/Chess++/1.png",
         video: false
     },
     {
-        url: "../img/Chess++/2.png",
+        url: "./img/Chess++/2.png",
         video: false
     },
     {
-        url: "../img/Chess++/3.png",
+        url: "./img/Chess++/3.png",
         video: false
     },
     {
-        url: "../img/Chess++/4.png",
+        url: "./img/Chess++/4.png",
         video: false
     },
     {
-        url: "../img/Chess++/5.png",
+        url: "./img/Chess++/5.png",
         video: false
     },
     {
-        url: "../img/Chess++/6.png",
+        url: "./img/Chess++/6.png",
         video: false
     },
     {
-        url: "../img/Chess++/7.png",
+        url: "./img/Chess++/7.png",
         video: false
     },
     {
-        url: "../img/Chess++/8.png",
+        url: "./img/Chess++/8.png",
         video: false
     },
     {
-        url: "../img/Chess++/9.png",
+        url: "./img/Chess++/9.png",
         video: false
     },
 ]

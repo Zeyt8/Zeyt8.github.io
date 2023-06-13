@@ -15,7 +15,7 @@ const DATA = [
 			src="https://itch.io/embed/1728415?linkback=true&amp;bg_color=1c1c1c&amp;fg_color=00e45f&amp;link_color=88e7f6&amp;border_color=258484"
 			width="552" height="167"><a href="https://zeyt8.itch.io/the-sip-of-life">The Sip of Life by
 				Zeyt8, TheDarkVoice</a></iframe>,
-		image: "../img/The Sip of Life/splash.png",
+		image: "./img/The Sip of Life/splash.png",
 		subpage: "/thesipoflife"
 	}
 ]

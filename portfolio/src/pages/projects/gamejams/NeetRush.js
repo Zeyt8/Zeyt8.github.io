@@ -3,7 +3,7 @@ import ProjectPage from "../../ProjectPage";
 const DATA = {
     name: "NEET Rush",
     bgColor: "#eeeeee",
-    bgImage: "url('../img/NEET Rush/header.png')",
+    bgImage: "url('./img/NEET Rush/header.png')",
     bgColor2: "#FFF6EA",
     bgColor3: "#BA9871",
     title: "Global Game Jam 2019",
@@ -16,43 +16,43 @@ const DATA = {
 }
 const MEDIA = [
     {
-        url: "../img/NEET Rush/1.png",
+        url: "./img/NEET Rush/1.png",
         video: false
     },
     {
-        url: "../img/NEET Rush/2.png",
+        url: "./img/NEET Rush/2.png",
         video: false
     },
     {
-        url: "../img/NEET Rush/3.png",
+        url: "./img/NEET Rush/3.png",
         video: false
     },
     {
-        url: "../img/NEET Rush/4.png",
+        url: "./img/NEET Rush/4.png",
         video: false
     },
     {
-        url: "../img/NEET Rush/5.png",
+        url: "./img/NEET Rush/5.png",
         video: false
     },
     {
-        url: "../img/NEET Rush/6.png",
+        url: "./img/NEET Rush/6.png",
         video: false
     },
     {
-        url: "../img/NEET Rush/7.png",
+        url: "./img/NEET Rush/7.png",
         video: false
     },
     {
-        url: "../img/NEET Rush/8.png",
+        url: "./img/NEET Rush/8.png",
         video: false
     },
     {
-        url: "../img/NEET Rush/9.png",
+        url: "./img/NEET Rush/9.png",
         video: false
     },
     {
-        url: "../img/NEET Rush/10.png",
+        url: "./img/NEET Rush/10.png",
         video: false
     },
 ]

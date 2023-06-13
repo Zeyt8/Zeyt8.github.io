@@ -3,7 +3,7 @@ import ProjectPage from "../../ProjectPage";
 const DATA = {
     name: "Attack on Bastille",
     bgColor: "#eeeeee",
-    bgImage: "url('../img/Attack on Bastille/header.png')",
+    bgImage: "url('./img/Attack on Bastille/header.png')",
     bgColor2: "#FFF6EA",
     bgColor3: "#BA9871",
     title: "Attack on Bastille",
@@ -16,35 +16,35 @@ const DATA = {
 }
 const MEDIA = [
     {
-        url: "../img/Attack on Bastille/1.png",
+        url: "./img/Attack on Bastille/1.png",
         video: false
     },
     {
-        url: "../img/Attack on Bastille/2.png",
+        url: "./img/Attack on Bastille/2.png",
         video: false
     },
     {
-        url: "../img/Attack on Bastille/3.png",
+        url: "./img/Attack on Bastille/3.png",
         video: false
     },
     {
-        url: "../img/Attack on Bastille/4.png",
+        url: "./img/Attack on Bastille/4.png",
         video: false
     },
     {
-        url: "../img/Attack on Bastille/5.png",
+        url: "./img/Attack on Bastille/5.png",
         video: false
     },
     {
-        url: "../img/Attack on Bastille/6.png",
+        url: "./img/Attack on Bastille/6.png",
         video: false
     },
     {
-        url: "../img/Attack on Bastille/7.png",
+        url: "./img/Attack on Bastille/7.png",
         video: false
     },
     {
-        url: "../img/Attack on Bastille/8.png",
+        url: "./img/Attack on Bastille/8.png",
         video: false
     },
 ]

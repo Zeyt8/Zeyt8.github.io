@@ -15,17 +15,17 @@ import classes from './Projects.module.css';
 const DATA = [
     {
         id: 1,
-        title: <SectionCard title="Game Jam Projects" description="Collection of Game Jam projects" image="../img/global_game_jam.jpeg" />,
+        title: <SectionCard title="Game Jam Projects" description="Collection of Game Jam projects" image="./img/global_game_jam.jpeg" />,
         content: <GameJams />
     },
     {
         id: 2,
-        title: <SectionCard title="Team Projects" description="Collection of small games I have done within a team" image="../img/Techtonic/9.png" />,
+        title: <SectionCard title="Team Projects" description="Collection of small games I have done within a team" image="./img/Techtonic/9.png" />,
         content: <TeamProjects />
     },
     {
         id: 3,
-        title: <SectionCard title="Prototypes" description="Collection of small solo game project prototypes" image="../img/background.jpg" />,
+        title: <SectionCard title="Prototypes" description="Collection of small solo game project prototypes" image="./img/background.jpg" />,
         content: <Prototypes />
     }
 ]

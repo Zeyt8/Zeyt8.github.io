@@ -3,7 +3,7 @@ import ProjectPage from "../../ProjectPage";
 const DATA = {
     name: "Module Wreck",
     bgColor: "#282828",
-    bgImage: "url('../img/Module Wreck/1.png')",
+    bgImage: "url('./img/Module Wreck/1.png')",
     bgColor2: "#d1d1d1",
     bgColor3: "#7D7D7D",
     title: "Global Game Jam 2020",
@@ -16,11 +16,11 @@ const DATA = {
 }
 const MEDIA = [
     {
-        url: "../img/Module Wreck/1.png",
+        url: "./img/Module Wreck/1.png",
         video: false
     },
     {
-        url: "../img/Module Wreck/2.png",
+        url: "./img/Module Wreck/2.png",
         video: false
     },
 ]

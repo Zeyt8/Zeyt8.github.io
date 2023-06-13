@@ -3,7 +3,7 @@ import ProjectPage from "../../ProjectPage";
 const DATA = {
     name: "Snails in Peril",
     bgColor: "#211d4c",
-    bgImage: "url('../img/Snailz/header.png')",
+    bgImage: "url('./img/Snailz/header.png')",
     bgColor2: "#346c30",
     bgColor3: "#2B453E",
     title: "Week Sauce (Apr 2022)",
@@ -16,59 +16,59 @@ const DATA = {
 }
 const MEDIA = [
     {
-        url: "../img/Snailz/1.png",
+        url: "./img/Snailz/1.png",
         video: false
     },
     {
-        url: "../img/Snailz/2.png",
+        url: "./img/Snailz/2.png",
         video: false
     },
     {
-        url: "../img/Snailz/3.png",
+        url: "./img/Snailz/3.png",
         video: false
     },
     {
-        url: "../img/Snailz/4.png",
+        url: "./img/Snailz/4.png",
         video: false
     },
     {
-        url: "../img/Snailz/5.png",
+        url: "./img/Snailz/5.png",
         video: false
     },
     {
-        url: "../img/Snailz/6.png",
+        url: "./img/Snailz/6.png",
         video: false
     },
     {
-        url: "../img/Snailz/7.png",
+        url: "./img/Snailz/7.png",
         video: false
     },
     {
-        url: "../img/Snailz/8.png",
+        url: "./img/Snailz/8.png",
         video: false
     },
     {
-        url: "../img/Snailz/9.png",
+        url: "./img/Snailz/9.png",
         video: false
     },
     {
-        url: "../img/Snailz/10.png",
+        url: "./img/Snailz/10.png",
         video: false
     },
     {
-        url: "../img/Snailz/11.png",
+        url: "./img/Snailz/11.png",
         video: false
     },
     {
-        url: "../img/Snailz/12.png",
+        url: "./img/Snailz/12.png",
         video: false
     },
     {
-        url: "../img/Snailz/13.png",
+        url: "./img/Snailz/13.png",
         video: false
     },
     {
-        url: "../img/Snailz/14.png",
+        url: "./img/Snailz/14.png",
         video: false
     },
 ]

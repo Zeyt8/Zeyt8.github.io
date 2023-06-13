@@ -3,7 +3,7 @@ import ProjectPage from "../../ProjectPage";
 const DATA = {
     name: "Techtonic",
     bgColor: "#eeeeee",
-    bgImage: "url('../img/Techtonic/header.png')",
+    bgImage: "url('./img/Techtonic/header.png')",
     bgColor2: "#FFF6EA",
     bgColor3: "#BA9871",
     title: "Gameccelerator 2019",
@@ -16,47 +16,47 @@ const DATA = {
 }
 const MEDIA = [
     {
-        url: "../img/Techtonic/1.png",
+        url: "./img/Techtonic/1.png",
         video: false
     },
     {
-        url: "../img/Techtonic/2.png",
+        url: "./img/Techtonic/2.png",
         video: false
     },
     {
-        url: "../img/Techtonic/3.png",
+        url: "./img/Techtonic/3.png",
         video: false
     },
     {
-        url: "../img/Techtonic/4.png",
+        url: "./img/Techtonic/4.png",
         video: false
     },
     {
-        url: "../img/Techtonic/5.png",
+        url: "./img/Techtonic/5.png",
         video: false
     },
     {
-        url: "../img/Techtonic/6.png",
+        url: "./img/Techtonic/6.png",
         video: false
     },
     {
-        url: "../img/Techtonic/7.png",
+        url: "./img/Techtonic/7.png",
         video: false
     },
     {
-        url: "../img/Techtonic/8.png",
+        url: "./img/Techtonic/8.png",
         video: false
     },
     {
-        url: "../img/Techtonic/9.png",
+        url: "./img/Techtonic/9.png",
         video: false
     },
     {
-        url: "../img/Techtonic/10.png",
+        url: "./img/Techtonic/10.png",
         video: false
     },
     {
-        url: "../img/Techtonic/11.png",
+        url: "./img/Techtonic/11.png",
         video: false
     }
 ]

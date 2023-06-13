@@ -14,7 +14,7 @@ const DATA = [
 			<p>You follow the narrative arc to uncover more of the mysteries of the island, while constantly fighting enemies in the world by wielding an arsenal of spells.</p>
 		</div>,
 		widget: <iframe src="https://store.steampowered.com/widget/1637520/" frameBorder="0" width="700" height="190"></iframe>,
-		image: "../img/The Handbook/thehandbook.png",
+		image: "./img/The Handbook/thehandbook.png",
 		subpage: "/thehandbook"
 	}
 ]

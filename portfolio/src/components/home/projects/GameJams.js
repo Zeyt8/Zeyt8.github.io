@@ -7,7 +7,7 @@ const DATA = [
         title: "Root Rot",
         subtitle: "-Global Game Jam 2023-",
         description: "Grow your roots and swing, shoot and slam enemies in a fast-paced action game similar to a hack-and-slash.",
-        image: "../img/Root Rot/1.png",
+        image: "./img/Root Rot/1.png",
         subpage: "/rootrot",
         engine: "Unity Engine"
     },
@@ -15,7 +15,7 @@ const DATA = [
         title: "Snails in Peril",
         subtitle: "-Week Sauce (Apr 2022)-",
         description: "Stealth, puzzle game where you play as 2 snails that must find a way out of the dangerous part of the forest.",
-        image: "../img/Snailz/8.png",
+        image: "./img/Snailz/8.png",
         subpage: "/snailsinperil",
         engine: "Unreal Engine"
     },
@@ -23,7 +23,7 @@ const DATA = [
         title: "Privacy",
         subtitle: "-Jam de casă 2020-",
         description: "Hack your way in a computer to retreive precious information. You only have a limited time, so be careful.",
-        image: "../img/Privacy/1.png",
+        image: "./img/Privacy/1.png",
         subpage: "/privacy",
         engine: "Unity Engine"
     },
@@ -31,7 +31,7 @@ const DATA = [
         title: "Module Wreck",
         subtitle: "-Global Game Jam 2020-",
         description: "Local co-op space adventure. Repair your ship while fighting enemies and manuvering through an asteroid cluster.",
-        image: "../img/Module Wreck/1.png",
+        image: "./img/Module Wreck/1.png",
         subpage: "/modulewreck",
         engine: "Unity Engine"
     },
@@ -39,7 +39,7 @@ const DATA = [
         title: "Jocul cu Urși",
         subtitle: "-Global Game Jam Next 2019-",
         description: "A comically bad game. What happens when you combine inconvenient superpowers with a world full of bears.",
-        image: "../img/Jocul cu Ursi/1.png",
+        image: "./img/Jocul cu Ursi/1.png",
         subpage: "/joculcuursi",
         engine: "Unity Engine"
     },
@@ -47,7 +47,7 @@ const DATA = [
         title: "NEET Rush",
         subtitle: "-Global Game Jam 2019-",
         description: "2D sidescroller about Home. You are a NEET that tries to avoid human interaction at all costs.",
-        image: "../img/NEET Rush/1.png",
+        image: "./img/NEET Rush/1.png",
         subpage: "/neetrush",
         engine: "Unity Engine"
     }

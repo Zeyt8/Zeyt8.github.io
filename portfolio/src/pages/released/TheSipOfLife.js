@@ -3,7 +3,7 @@ import ProjectPage from "../ProjectPage";
 const DATA = {
     name: "The Sip of Life",
     bgColor: "#005f5f",
-    bgImage: "url('../img/The Sip of Life/header.PNG')",
+    bgImage: "url('./img/The Sip of Life/header.PNG')",
     bgColor2: "#1c1c1c",
     bgColor3: "#0E3E3E",
     title: "The Sip of Life",
@@ -12,39 +12,39 @@ const DATA = {
 }
 const MEDIA = [
     {
-        url: "../img/The Sip of Life/1.mp4",
+        url: "./img/The Sip of Life/1.mp4",
         video: true
     },
     {
-        url: "../img/The Sip of Life/2.mp4",
+        url: "./img/The Sip of Life/2.mp4",
         video: true
     },
     {
-        url: "../img/The Sip of Life/3.mp4",
+        url: "./img/The Sip of Life/3.mp4",
         video: true
     },
     {
-        url: "../img/The Sip of Life/4.mp4",
+        url: "./img/The Sip of Life/4.mp4",
         video: true
     },
     {
-        url: "../img/The Sip of Life/1.png",
+        url: "./img/The Sip of Life/1.png",
         video: false
     },
     {
-        url: "../img/The Sip of Life/2.png",
+        url: "./img/The Sip of Life/2.png",
         video: false
     },
     {
-        url: "../img/The Sip of Life/3.png",
+        url: "./img/The Sip of Life/3.png",
         video: false
     },
     {
-        url: "../img/The Sip of Life/4.png",
+        url: "./img/The Sip of Life/4.png",
         video: false
     },
     {
-        url: "../img/The Sip of Life/5.png",
+        url: "./img/The Sip of Life/5.png",
         video: false
     },
 ]

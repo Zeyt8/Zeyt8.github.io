@@ -3,13 +3,13 @@ import ProjectPage from "../ProjectPage";
 const DATA = {
     name: "The Handbook",
     bgColor: "#eeeeee",
-    bgImage: "url('../img/The Handbook/header.png')",
+    bgImage: "url('./img/The Handbook/header.png')",
     bgColor2: "#FFF6EA",
     bgColor3: "#BA9871",
     title: "The Handbook",
     titleColor: "#222222",
     textColor: "#222222",
-    image: "../img/The Handbook/inline.png",
+    image: "./img/The Handbook/inline.png",
 }
 const TEXT_DATA = {
     about: <div>

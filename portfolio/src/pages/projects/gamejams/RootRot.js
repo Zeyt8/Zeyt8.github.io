@@ -3,7 +3,7 @@ import ProjectPage from "../../ProjectPage";
 const DATA = {
     name: "Root Rot",
     bgColor: "#d46969",
-    bgImage: "url('../img/Root Rot/header.png')",
+    bgImage: "url('./img/Root Rot/header.png')",
     bgColor2: "#e9d996",
     bgColor3: "#DFA180",
     title: "Global Game Jam 2023",
@@ -16,31 +16,31 @@ const DATA = {
 }
 const MEDIA = [
     {
-        url: "../img/Root Rot/1.png",
+        url: "./img/Root Rot/1.png",
         video: false
     },
     {
-        url: "../img/Root Rot/2.png",
+        url: "./img/Root Rot/2.png",
         video: false
     },
     {
-        url: "../img/Root Rot/3.png",
+        url: "./img/Root Rot/3.png",
         video: false
     },
     {
-        url: "../img/Root Rot/4.png",
+        url: "./img/Root Rot/4.png",
         video: false
     },
     {
-        url: "../img/Root Rot/5.png",
+        url: "./img/Root Rot/5.png",
         video: false
     },
     {
-        url: "../img/Root Rot/6.png",
+        url: "./img/Root Rot/6.png",
         video: false
     },
     {
-        url: "../img/Root Rot/7.png",
+        url: "./img/Root Rot/7.png",
         video: false
     },
 ]
