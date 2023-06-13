@@ -1,0 +1,8 @@
+.myNode-enter {
+    opacity: 0;
+}
+.myNode-enter-active {
+    opacity: 1;
+    transition: opacity 1000ms;
+    transition-delay: var(--delay);
+}

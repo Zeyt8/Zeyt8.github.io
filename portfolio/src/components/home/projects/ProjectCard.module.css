@@ -1,0 +1,10 @@
+.projectsCard {
+    height: 280px;
+    cursor: pointer;
+}
+.projectCardTitle {
+    text-align: center;
+}
+.projectCard:hover {
+    border: 1px solid #00095c;
+}

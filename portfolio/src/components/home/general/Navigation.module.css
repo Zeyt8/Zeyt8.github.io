@@ -1,0 +1,13 @@
+.socialIconsSmaller {
+	font-size: 32px;
+	cursor: pointer;
+}
+
+.lighter {
+	color: rgb(255, 246, 234, 0.9);
+	margin-right: 10px;
+}
+
+.lighter:hover {
+	color: rgb(255, 246, 234);
+}

@@ -1,0 +1,14 @@
+.footer {
+    text-align: right;
+}
+.fab {
+    color: #141414;
+    margin-left: 10px;
+}
+.fab:hover {
+    color: rgb(255, 246, 234);
+}
+.socialIcons {
+    font-size: 36px;
+    cursor: pointer;
+}

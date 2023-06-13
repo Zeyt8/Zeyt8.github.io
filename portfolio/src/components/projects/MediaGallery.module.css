@@ -1,0 +1,12 @@
+.modalBorder div {
+    padding: 0px;
+}
+
+.border {
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.carouselImage:hover {
+    cursor: pointer;
+}
