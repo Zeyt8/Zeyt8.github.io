@@ -7,13 +7,12 @@ function AboutMe() {
 		<div>
 			<Container className="pt-4"></Container>
 			<Container className="pt-3">
-				<h1 className="text-center" style={{ "--fromSide": "-1" }}>
+				<h1 className="text-center">
 					About Me
 				</h1>
 				<Row className="mt-4 pt-4">
 					<Col
 						className="text-wrap"
-						style={{ "--order": "1", "--fromSide": "-1" }}
 					>
 						<Image
 							className={"float-start " + classes.imageAboutPage}

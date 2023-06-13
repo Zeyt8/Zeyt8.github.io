@@ -10,7 +10,7 @@ const COLOURS = {
 
 function ProjectCard(props) {
     return (
-        <Col lg={4} className="mt-4 " style={{ '--order': 1, '--fromSide': -1 }}>
+        <Col lg={4} className="mt-4">
             <a href={props.subpage} style={{ color: 'inherit', textDecoration: 'inherit' }}>
                 <Card className={classes.projectCard}>
                     <div className="card-image position-relative spectre-iso">
