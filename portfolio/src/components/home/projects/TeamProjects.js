@@ -4,6 +4,14 @@ import ProjectCollection from "./ProjectCollection";
 
 const DATA = [
     {
+        title: "Cue Clash",
+        subtitle: "",
+        description: "Pool, FPS and dueling combined in a casual game. Take turns between strinkg balls on the table and fighting your opponent.",
+        image: "./img/Cue Clash/4.png",
+        subpage: "/cueclash",
+        engine: "Unity Engine"
+    },
+    {
         title: "Techtonic",
         subtitle: "-Gameccelerator 2019-",
         description: "3D 2-player LAN co-op puzzle/shooter set in a steampunk universe. Play as a father and a drone as they try to escape the underground they are trapped in.",
