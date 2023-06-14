@@ -1,18 +1,18 @@
 import ProjectPage from "../../ProjectPage";
 
 const DATA = {
-    name: "CueClash",
-    bgColor: "#eeeeee",
-    bgImage: "url('./img/Techtonic/header.png')",
-    bgColor2: "#FFF6EA",
-    bgColor3: "#BA9871",
-    title: "CueClash",
+    name: "Cue Clash",
+    bgColor: "#c78b5f",
+    bgImage: "url('./img/Cue Clash/2.png')",
+    bgColor2: "#5AE689",
+    bgColor3: "#91B974",
+    title: "Cue Clash",
     titleColor: "#222222",
     textColor: "#222222",
     widget: <iframe frameborder="0"
-        src="https://itch.io/embed/993873?linkback=true"
+        src="https://itch.io/embed/2116748?linkback=true&amp;bg_color=c78b5f&amp;fg_color=222222&amp;link_color=222222&amp;border_color=5AE689"
         width="552"
-        height="167"><a href="https://zeyt8.itch.io/techtonic">Techtonic by Zeyt8</a></iframe>
+        height="167"><a href="https://zeyt8.itch.io/cue-clash">Cue Clash by Zeyt8, zsradu</a></iframe>
 }
 const MEDIA = [
     {
@@ -51,39 +51,37 @@ const MEDIA = [
 const TEXT_DATA = {
     about: <div>
         <p style={{ color: DATA.textColor }}>
-            The game is a 3D 2-player LAN co-op puzzle/shooter where 2 players take control of a father and a drone that try
-            to escape the underground they are in.
+            A fun twist on the 8ball pool game. Inspired by chess-boxing, players take turns between pool rounds and dueling rounds.
         </p>
         <p style={{ color: DATA.textColor }}>
-            The action takes place in an underground steampunk city. Suddenly the earth shakes, you pick up your weapon and
-            together with your drone you go explore to see what happened.
+            Sinking balls gives you ammo for the dueling round. Each ball has different stats.
         </p>
         <p style={{ color: DATA.textColor }}>
-            The place is swarming with hostile soldiers and you need to fight them while solving puzzles to progress through
-            the level. Most things you do require cooperation.
+            Players can duel using their cue as a sword, by striking, slashing and parrying. They can also use it as a gun to shoot the gained ammo.
         </p>
         <p style={{ color: DATA.textColor }}>
-            The father deals the damage, but the drone is small and can reach remote places. All your abilities interact
-            with the enviroment, so don't hesitate to try. At last, your abilities also pair up to make unique effects.
+            Whoever deals the most damage wins the duel.
+            Damage is permanent and inflicts debuffs on the player.
+            The winner is the first to strike in the next pool phase.
         </p>
         <p style={{ color: DATA.textColor }}>
-            At the end of the cave, right before you make your exit, you are greeted by a big robot. Let the boss fight begin!
+            Reaching the conventional pool win condition and then winning the next dueling rounds crowns you the winner.
         </p>
     </div>,
     development: <div>
         <p style={{ color: DATA.textColor }}>
-            The project was made for Gameccelerator 2019, a competition for an internship at Ubisoft Bucharest. I worked
-            as the sole programmer.
+            I made this game together with some classmates as a project for our Software Engineering class. The purpose of the project was to learn how to do design documents, project management and Agile development.
         </p>
         <p style={{ color: DATA.textColor }}>
-            I expanded my programming skills vastly while I was working on this project. I learned how to do networking
-            using Unity HLAPI, syncronizing 2 players on LAN, their interaction with each other and various AI enemies.
-            I worked close to the artist in programming IKs for our characters and I made research on rotations and
-            quaternions.
+            I was the only one with more than basic experience in game development, so naturally I was the project manager. I came up with tasks for everyone and descriptions for what needed to be done.
+            I also made sure everyone was on track and helped them with any problems they had. I did merge reviews and integrated their work into the project.
         </p>
         <p style={{ color: DATA.textColor }}>
-            The development took place for 4 months, full of work. I gained experience in building a 3d game, using
-            networking APIs, IKs and making cinematics.
+            Programming wise, I did everything related to networking, the lobby, connections and synchronizing the game state between players. This was my first completed project using UGS.
+            I also worked on the melee combat with another teammate.
+        </p>
+        <p style={{ color: DATA.textColor }}>
+            Most of the animations are procedural. Things related to animations, lights, shaders and the scene itself were done by me aswell and it has been a great learning experience.
         </p>
     </div>,
 }

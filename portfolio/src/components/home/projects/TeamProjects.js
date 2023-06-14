@@ -6,8 +6,8 @@ const DATA = [
     {
         title: "Cue Clash",
         subtitle: "",
-        description: "Pool/Duel Game",
-        image: "./img/Cue Clash/1.png",
+        description: "Pool, FPS and dueling combined in a casual game. Take turns between strinkg balls on the table and fighting your opponent.",
+        image: "./img/Cue Clash/4.png",
         subpage: "/cueclash",
         engine: "Unity Engine"
     },
