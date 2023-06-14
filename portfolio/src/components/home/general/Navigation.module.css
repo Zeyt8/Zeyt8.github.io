@@ -11,3 +11,13 @@
 .lighter:hover {
 	color: rgb(255, 246, 234);
 }
+
+.navBar {
+	background-color: #00000000;
+	transition: 200ms;
+}
+
+.navBarShow {
+	background-color: var(--bgColor);
+	transition: 200ms;
+}

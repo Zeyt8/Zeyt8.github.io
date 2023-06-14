@@ -63,11 +63,7 @@ function Projects() {
                     )}
                 </Row>
                 <div>
-                    {DATA.map((tab) =>
-                        <div>
-                            {currentTab === tab.id && tab.content}
-                        </div>
-                    )}
+                    {DATA[currentTab-1].content}
                 </div>
             </div>
         </Container>

@@ -27,7 +27,7 @@ function Navigation(props) {
 	}, []);
 
 	return (
-		<Navbar expand="lg" fixed="top" style={{ backgroundColor: (barShow ? props.bgColor : "") }} variant="dark" className="navbarScroll">
+		<Navbar expand="lg" fixed="top" className={barShow ? classes.navBarShow : classes.navBar} style={{"--bgColor":props.bgColor}} variant="dark">
 			<div className="container-fluid">
 				<Navbar.Brand ><Link to="/"  style={{ color: 'inherit', textDecoration: 'inherit' }}>Home</Link></Navbar.Brand>
 				<Navbar.Toggle aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" />
