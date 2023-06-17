@@ -3,7 +3,7 @@ import ProjectPage from "../ProjectPage";
 const DATA = {
     name: "The Sip of Life",
     bgColor: "#005f5f",
-    bgImage: "url('./img/The Sip of Life/header.PNG')",
+    bgImage: "url('./img/The Sip of Life/header.png')",
     bgColor2: "#1c1c1c",
     bgColor3: "#0E3E3E",
     title: "The Sip of Life",
