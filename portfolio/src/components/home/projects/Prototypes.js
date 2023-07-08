@@ -4,6 +4,13 @@ import ProjectCollection from "./ProjectCollection";
 
 const DATA = [
     {
+        title: "Amorfos Console & Framework",
+        subtitle: "",
+        description: "A game console built from scratch and a framework to make games for it.",
+        image: "./img/Amorfos Console/1.png",
+        subpage: "https://github.com/Zeyt8/Amorfos-Console"
+    },
+    {
         title: "Chess++",
         subtitle: "",
         description: "3 man chess with army building and more tactical choices. Choose your army composition and clash with 2 other players on a circular battlefield.",
