@@ -4,6 +4,14 @@ import ProjectCollection from './ProjectCollection';
 
 const DATA = [
     {
+        title: "Only 2% of People Can Finish This?!",
+        subtitle: "-Thinky Puzzle Game Jam 3-",
+        description: "Embark on a mind-bending adventure that will put your intellectual prowess to the test, while immersing yourself in a world of uproarious comedy, in this captivating and exhilarating puzzler!",
+        image: "./img/Root Rot/2.png",
+        subpage: "/only2percent",
+        engine: "Unity Engine"
+    },
+    {
         title: "Root Rot",
         subtitle: "-Global Game Jam 2023-",
         description: "Grow your roots and swing, shoot and slam enemies in a fast-paced action game similar to a hack-and-slash.",

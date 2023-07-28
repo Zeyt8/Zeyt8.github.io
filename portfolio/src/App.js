@@ -13,6 +13,7 @@ import Techtonic from './pages/projects/team/Techtonic';
 import AttackOnBastille from './pages/projects/team/AttackOnBastille';
 import ChessPP from './pages/projects/prototypes/ChessPP';
 import CueClash from './pages/projects/team/CueClash';
+import Only2Percent from './pages/projects/gamejams/Only2Percent';
 
 import "./components/Animation.css"
 
@@ -23,6 +24,7 @@ function App() {
 			<Route path="/thehandbook" element={<TheHandbook />} />
 			<Route path="/thesipoflife" element={<TheSipOfLife />} />
 			{ /* game jams */ }
+			<Route path="/only2percent" element={<Only2Percent />} />
 			<Route path="/rootrot" element={<RootRot />} />
 			<Route path="/snailsinperil" element={<SnailsInPeril />} />
 			<Route path="/privacy" element={<Privacy />} />

@@ -2,7 +2,7 @@ import ProjectPage from "../../ProjectPage";
 
 const DATA = {
     name: "Cue Clash",
-    bgColor: "#c78b5f",
+    bgColor: "#EDB185",
     bgImage: "url('./img/Cue Clash/2.png')",
     bgColor2: "#5AE689",
     bgColor3: "#91B974",
