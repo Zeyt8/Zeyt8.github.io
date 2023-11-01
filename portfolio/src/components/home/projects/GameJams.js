@@ -6,8 +6,8 @@ const DATA = [
     {
         title: "Only 2% of People Can Finish This?!",
         subtitle: "-Thinky Puzzle Game Jam 3-",
-        description: "Embark on a mind-bending adventure that will put your intellectual prowess to the test, while immersing yourself in a world of uproarious comedy, in this captivating and exhilarating puzzler!",
-        image: "./img/Root Rot/2.png",
+        description: "Comedic and satirical puzzle game. You take part in a number of experiments testing your intellectual prowess while being mocked by the narrator.",
+        image: "./img/Only2Percent/6.png",
         subpage: "/only2percent",
         engine: "Unity Engine"
     },

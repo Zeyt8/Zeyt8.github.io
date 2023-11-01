@@ -3,7 +3,7 @@ import ProjectPage from "../../ProjectPage";
 const DATA = {
     name: "Attack on Bastille",
     bgColor: "#eeeeee",
-    bgImage: "url('./img/Attack on Bastille/header.png')",
+    bgImage: "url('./img/Attack on Bastille/2.png')",
     bgColor2: "#FFF6EA",
     bgColor3: "#BA9871",
     title: "Attack on Bastille",

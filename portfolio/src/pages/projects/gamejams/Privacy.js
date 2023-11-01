@@ -3,7 +3,7 @@ import ProjectPage from "../../ProjectPage";
 const DATA = {
     name: "Privacy",
     bgColor: "#141414",
-    bgImage: "url('./img/Privacy/header.png')",
+    bgImage: "url('./img/Privacy/3.png')",
     bgColor2: "#141414",
     bgColor3: "#145414",
     title: "Jam de casă 2020",

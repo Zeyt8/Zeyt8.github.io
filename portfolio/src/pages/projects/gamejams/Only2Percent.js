@@ -3,7 +3,7 @@ import ProjectPage from "../../ProjectPage";
 const DATA = {
     name: "Only 2 Percent of People Can Finish This?!",
     bgColor: "#4DFF42",
-    bgImage: "url('./img/Root Rot/header.png')",
+    bgImage: "url('./img/Only2Percent/2.png')",
     bgColor2: "#2f2f2f",
     bgColor3: "#3E9739",
     title: "Thinky Puzzle Game Jam 3",
@@ -15,7 +15,34 @@ const DATA = {
         <a href="https://zeyt8.itch.io/chalk-and-cheese">Only 2% of People Can Finish This?! by Zeyt8, blueTimber, Andrei Tache, TheDarkVoice</a></iframe>,
 }
 const MEDIA = [
-
+    {
+        url: "./img/Only2Percent/1.png",
+        video: false
+    },
+    {
+        url: "./img/Only2Percent/2.png",
+        video: false
+    },
+    {
+        url: "./img/Only2Percent/3.png",
+        video: false
+    },
+    {
+        url: "./img/Only2Percent/4.png",
+        video: false
+    },
+    {
+        url: "./img/Only2Percent/5.png",
+        video: false
+    },
+    {
+        url: "./img/Only2Percent/6.png",
+        video: false
+    },
+    {
+        url: "./img/Only2Percent/7.png",
+        video: false
+    }
 ]
 const TEXT_DATA = {
     about: <div>
@@ -36,7 +63,13 @@ const TEXT_DATA = {
     </div>,
     development: <div>
         <p style={{ color: DATA.textColor }}>
-            Only 2 percent
+            On the programming side, me and the other programmer split the levels between us. I made levels 1, 3 and 5 and also the base mechanics of the game that were used in all levels.
+        </p>
+        <p style={{ color: DATA.textColor }}>
+            I can also say I did some problem solving regarding IKs. We had a lot of components that had to be moved with the mouse during the levels and main menu and I had to make sure they were always in the right place.
+        </p>
+        <p style={{ color: DATA.textColor }}>
+            The other thing I did was materials. It was the first time we used realistic PBR materials in a game jam and I really focused on them. I did learn a lot about the process and how everyting works.
         </p>
     </div>
 }

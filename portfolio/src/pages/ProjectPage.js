@@ -16,14 +16,11 @@ function ProjectPage(props) {
 		<body style={{ backgroundColor: props.bgColor }}>
 			<Navbar bgColor={props.bgColor3} />
 			{/* banner */}
-			<section className={classes.bgImage} style={{ background: props.bgImage }}>
-				<Container fluid>
-					<Row>
-						<Col lg={12} md={12} sm={12} xs={12} className={classes.bigText}>
-							<h2 className={classes.bigTitle}>{props.name}</h2>
-						</Col>
-					</Row>
-				</Container>
+			<section className={classes.header}>
+				<div className={classes.bgImage} style={{ background: props.bgImage }} />
+				<Col lg={12} md={12} sm={12} xs={12} className={classes.bigText}>
+					<h2 className={classes.bigTitle}>{props.name}</h2>
+				</Col>
 			</section>
 			{/* other */}
 			<Container fluid="xxl" style={{ backgroundColor: props.bgColor2 }}>

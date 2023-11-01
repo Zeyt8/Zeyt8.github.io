@@ -3,7 +3,7 @@ import ProjectPage from "../../ProjectPage";
 const DATA = {
     name: "Jocul cu Urși",
     bgColor: "#199c78",
-    bgImage: "url('./img/Jocul cu Ursi/header.png')",
+    bgImage: "url('./img/Jocul cu Ursi/8.png')",
     bgColor2: "#20ffc1",
     bgColor3: "#1DCE9D",
     title: "Global Game Jam Next 2019",

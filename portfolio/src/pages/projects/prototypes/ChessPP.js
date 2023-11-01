@@ -3,7 +3,7 @@ import ProjectPage from "../../ProjectPage";
 const DATA = {
     name: "Chess++",
     bgColor: "#eeeeee",
-    bgImage: "url('./img/Chess++/header.png')",
+    bgImage: "url('./img/Chess++/9.png')",
     bgColor2: "#FFF6EA",
     bgColor3: "#BA9871",
     title: "Chess++",

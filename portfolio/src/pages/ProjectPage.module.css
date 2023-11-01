@@ -1,10 +1,19 @@
-.bgImage {
+.header {
+    position: relative;
     height: 60vh;
     width: 100%;
+    overflow: hidden;
+}
+
+.bgImage {
+    position: absolute;
+    width: 104%;
+    height: 104%;
+    margin: -4px;
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
-    position: relative;
+    filter: blur(4px);
 }
 
 .bigTitle {
