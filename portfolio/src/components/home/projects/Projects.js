@@ -46,7 +46,7 @@ function Projects() {
 
     return (
         <Container className="pt-3">
-            <h1 className="text-center">Projects</h1>
+            <h1 className="text-center">Other Projects</h1>
             <div>
                 <Row>
                     {DATA.map((tab, i) => {

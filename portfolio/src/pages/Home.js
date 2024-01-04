@@ -24,11 +24,11 @@ function Home() {
             <Container className="pt-3"></Container>
             <section id="about"><AboutMe /></section>
             <Container className="pt-3"></Container>
-            <section id="professional-work"><ProfessionalWork /></section>
+            <section id="game-releases"><ProfessionalWork /></section>
             <Container className="pt-3"></Container>
-            <section id="other-releases"><OtherReleases /></section>
+            <section id="long-term-projects"><OtherReleases /></section>
             <Container className="pt-3"></Container>
-            <section id="projects"><Projects /></section>
+            <section id="other-projects"><Projects /></section>
             <Footer pad={true} bgColor="#BA9871" />
         </body>
     );

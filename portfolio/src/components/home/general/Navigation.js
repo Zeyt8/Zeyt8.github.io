@@ -47,9 +47,9 @@ function Navigation(props) {
 						<Nav className="ms-auto">
 							<Nav.Link><NavHashLink to="#home" style={{color:'inherit', textDecoration:'inherit'}}>Home</NavHashLink></Nav.Link>
 							<Nav.Link><NavHashLink to="#about" style={{color:'inherit', textDecoration:'inherit'}}>About me</NavHashLink></Nav.Link>
-							<Nav.Link><NavHashLink to="#professional-work" style={{color:'inherit', textDecoration:'inherit'}}>Professional Work</NavHashLink></Nav.Link>
-							<Nav.Link><NavHashLink to="#other-releases" style={{color:'inherit', textDecoration:'inherit'}}>Other Releases</NavHashLink></Nav.Link>
-							<Nav.Link><NavHashLink to="#projects" style={{color:'inherit', textDecoration:'inherit'}}>Projects</NavHashLink></Nav.Link>
+							<Nav.Link><NavHashLink to="#game-releases" style={{color:'inherit', textDecoration:'inherit'}}>Game Releases</NavHashLink></Nav.Link>
+							<Nav.Link><NavHashLink to="#long-term-projects" style={{color:'inherit', textDecoration:'inherit'}}>Long-Term Projects</NavHashLink></Nav.Link>
+							<Nav.Link><NavHashLink to="#other-projects" style={{color:'inherit', textDecoration:'inherit'}}>Other Projects</NavHashLink></Nav.Link>
 						</Nav>
 					</Navbar.Collapse>
 				}

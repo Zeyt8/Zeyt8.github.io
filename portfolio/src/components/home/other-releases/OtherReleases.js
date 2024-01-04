@@ -30,7 +30,7 @@ function OtherReleases() {
 
 	return (
 		<div className="container pt-3 collection">
-			<h1 className="text-center">Other Game Releases</h1>
+			<h1 className="text-center">Long-Term Projects</h1>
 			{DATA.map((item, i) =>
 				<VisibilitySensor onChange={handleChange} partialVisibility>
 					<div className={inProp ? "end" : "start"} style={{"--dir": (i % 2 ? -1 : 1)}}>
