@@ -4,6 +4,14 @@ import ProjectCollection from './ProjectCollection';
 
 const DATA = [
     {
+        title: "DON'T SHAKE THE BABIES",
+        subtitle: "-Global Game Jam 2024-",
+        description: "An ironic/humorous first person shooter where you have to combine babies into a bigger baby, shake them to trigger their fuse and throw them at enemies/walls.",
+        image: "./img/DontShakeTheBabies/1.png",
+        subpage: "https://zeyt8.itch.io/dont-shake-the-babies",
+        engine: "Unity Engine"
+    },
+    {
         title: "Only 2% of People Can Finish This?!",
         subtitle: "-Thinky Puzzle Game Jam 3-",
         description: "Comedic and satirical puzzle game. You take part in a number of experiments testing your intellectual prowess while being mocked by the narrator.",
