@@ -1,6 +1,20 @@
+.home {
+	color: rgb(255, 246, 234, 0.9);
+	text-decoration: none;
+	margin-left: 10px;
+	margin-right: 10px;
+	font-size: 20px;
+}
+
+.home:hover {
+	color: rgb(255, 246, 234);
+}
+
 .socialIconsSmaller {
 	font-size: 32px;
 	cursor: pointer;
+	min-width: fit-content;
+	margin-left: 20px;
 }
 
 .lighter {
@@ -13,11 +27,35 @@
 }
 
 .navBar {
+	position: fixed;
+  	top: 0;
+  	width: 100%;
+	display: flex;
+	padding: 5px;
+	align-items: center;
+  	z-index: 1030;
+	background-color: var(--bgColor);
+	transition: 200ms;
+}
+
+.navBar.hidden {
 	background-color: #00000000;
 	transition: 200ms;
 }
 
-.navBarShow {
-	background-color: var(--bgColor);
-	transition: 200ms;
+.navLinks {
+	display: flex;
+  	justify-content: flex-end;
+  	width: 100%;
+}
+
+.link {
+	color: rgb(255, 246, 234, 0.9);
+	text-decoration: none;
+	margin-left: 10px;
+	margin-right: 10px;
+}
+
+.link:hover {
+	color: rgb(255, 246, 234);
 }
