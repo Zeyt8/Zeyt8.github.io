@@ -1,6 +1,6 @@
-import { Container } from 'react-bootstrap';
 
 import ProjectCollection from "./ProjectCollection";
+import classes from "./Projects.module.css";
 
 const DATA = [
     {
@@ -22,9 +22,9 @@ const DATA = [
 
 function GameJams() {
     return (
-        <Container className="pt-3">
+        <div className={classes.container}>
             <ProjectCollection data={DATA} />
-        </Container>
+        </div>
     );
 }
 

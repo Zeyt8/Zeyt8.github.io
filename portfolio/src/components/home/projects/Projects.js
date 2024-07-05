@@ -1,7 +1,4 @@
-import { Container } from 'react-bootstrap';
 import { useState } from 'react';
-import { Row } from 'react-bootstrap';
-import { Col } from 'react-bootstrap';
 import VisibilitySensor from 'react-visibility-sensor';
 
 import SectionCard from './SectionCard';
@@ -45,28 +42,26 @@ function Projects() {
     }
 
     return (
-        <Container className="pt-3">
-            <h1 className="text-center">Other Projects</h1>
-            <div>
-                <Row>
-                    {DATA.map((tab, i) => {
-                        let delay = i * 200;
-                        return <VisibilitySensor onChange={handleChange} partialVisibility>
-                            <Col lg={4} className={"mt-4 pt-4 " + (inProp ? "end" : "start")} style={{ "--delay": `${delay}ms`, "--dir": -1 }}>
-                                <div disabled={currentTab === tab.id} onClick={() => handleTabClick(tab.id)}
-                                    className={(currentTab === tab.id ? classes.expanded : classes.contextAwareToggle)}>
-                                    {tab.title}
-                                </div>
-                            </Col>
-                        </VisibilitySensor>;
-                    }
-                    )}
-                </Row>
-                <div>
-                    {DATA[currentTab-1].content}
-                </div>
+        <div className={classes.section}>
+            <h1 style={{textAlign: "center"}}>Other Projects</h1>
+            <div className={classes.row}>
+                {DATA.map((tab, i) => {
+                    let delay = i * 200;
+                    return <VisibilitySensor onChange={handleChange} partialVisibility>
+                        <div className={classes.card + (inProp ? " end" : " start")} style={{ "--delay": `${delay}ms`, "--dir": -1 }}>
+                            <div disabled={currentTab === tab.id} onClick={() => handleTabClick(tab.id)}
+                                className={(currentTab === tab.id ? classes.expanded : classes.contextAwareToggle)}>
+                                {tab.title}
+                            </div>
+                        </div>
+                    </VisibilitySensor>;
+                }
+                )}
             </div>
-        </Container>
+            <div>
+                {DATA[currentTab-1].content}
+            </div>
+        </div>
     );
 }
 

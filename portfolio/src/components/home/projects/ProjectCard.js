@@ -1,4 +1,3 @@
-import { Card } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 
 import classes from './ProjectCard.module.css';
@@ -11,25 +10,25 @@ const COLOURS = {
 
 function ProjectCard(props) {
     return (
-        <Link to={props.subpage} style={{ color: 'inherit', textDecoration: 'inherit' }}>
-            <Card className={classes.projectCard}>
-                <div className="card-image position-relative spectre-iso">
-                    <Card.Img className="card-img-top" src={props.image} alt="Card image" style={{ width: '100%' }} />
+        <div className={classes.projectCard}>
+            <Link to={props.subpage} style={{ color: 'inherit', textDecoration: 'inherit' }}>
+                <div className="spectre-iso" style={{position: "relative"}}>
+                    <img className={classes.cardImage} src={props.image} />
                     <small className={"label label-rounded " + COLOURS[props.engine]} style={{ position: 'absolute', bottom: 5, left: 5 }}>
                         {props.engine}
                     </small>
                 </div>
-                <Card.Body>
+                <div className={classes.desc}>
                     <h4 className={classes.projectCardTitle}>{props.title}<br />{props.subtitle}</h4>
-                    <Card.Text style={{ textAlign: 'justify' }}>
+                    <p style={{ textAlign: 'justify' }}>
                         {props.description}
-                    </Card.Text>
-                    <div className="text-center">
-                        <a className="btn btn-success">Read more</a>
+                    </p>
+                    <div style={{textAlign: "center"}}>
+                        <button className={classes.button}>Read More</button>
                     </div>
-                </Card.Body>
-            </Card>
-        </Link>
+                </div>
+            </Link>
+        </div>
     );
 }
 
