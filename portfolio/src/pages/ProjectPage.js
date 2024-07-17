@@ -18,56 +18,44 @@ function ProjectPage(props) {
 			{/* banner */}
 			<section className={classes.header}>
 				<div className={classes.bgImage} style={{ background: props.bgImage }} />
-				<Col lg={12} md={12} sm={12} xs={12} className={classes.bigText}>
-					<h2 className={classes.bigTitle}>{props.name}</h2>
-				</Col>
+				<h2 className={classes.bigTitle}>{props.name}</h2>
 			</section>
 			{/* other */}
-			<Container fluid="xxl" style={{ backgroundColor: props.bgColor2 }}>
-				<Container className="pt-3" />
+			<div className={classes.mainBody} style={{ backgroundColor: props.bgColor2 }}>
 				{/* title, widget and photos */}
-				<Container className="pt-3">
-					<div class="text-wrap">
-						{props.image ? 
-							<img src={props.image} alt="project" className="float-start" style={{ paddingRight: "20px", paddingTop: "15px" }} />
-							:
-							<Col lg={5}>
-								<Container fluid className="float-start">
-									<MediaGallery data={props.media} />
-								</Container>
-							</Col>
-						}
-					</div>
-					<h1 className="text-lg-start" style={{ fontSize: '3rem', paddingBottom: '5px', color: props.titleColor }}>{props.title}</h1>
+				<div className={classes.firstPart}>
+					{props.image ? 
+						<img src={props.image} alt="project" className={classes.floatStart} />
+						:
+						<div className={classes.mediaGallery}>
+							<MediaGallery data={props.media} />
+						</div>
+					}
+					<h1 className={classes.title} style={{ color: props.titleColor }}>{props.title}</h1>
 					{props.widget ? props.widget : props.about}
-				</Container>
+				</div>
 				{/* about */}
 				{props.widget ?
-					<Container className="mt-3 pt-3" style={{ clear: 'both' }}>
-						<h1 className="text-lg-start" style={{ fontSize: '3rem', paddingBottom: '5px', color: props.titleColor }}>
+					<div className={classes.section}>
+						<h1 className={classes.title} style={{ color: props.titleColor }}>
 							About the Game
 						</h1>
 						{props.about}
-					</Container> : null
+					</div> : null
 				}
 				{/* notable mechanics */}
 				{props.mechanics &&
-					<Container className="mt-3 pt-3" style={{ clear: 'both' }}>
-						<Row>
-							<h1 class="text-lg-start" style={{ fontSize: "3rem", paddingBottom: "5px", color: props.titleColor }}>Notable Mechanics</h1>
-							{props.mechanics}
-						</Row>
-					</Container>
+					<div className={classes.section}>
+						<h1 className={classes.title} style={{ color: props.titleColor }}>Notable Mechanics</h1>
+						{props.mechanics}
+					</div>
 				}
 				{/* development */}
-				<Container className="mt-3 pt-3" style={{ clear: 'both' }}>
-					<Row>
-						<h1 class="text-lg-start" style={{ fontSize: "3rem", paddingBottom: "5px", color: props.titleColor }}>Development</h1>
-						{props.development}
-					</Row>
-				</Container>
-				<Container className="pt-3" />
-			</Container>
+				<div className={classes.section}>
+					<h1 className={classes.title} style={{ color: props.titleColor }}>Development</h1>
+					{props.development}
+				</div>
+			</div>
 			<Footer pad={false} bgColor={props.bgColor3} />
 		</body>
 	);

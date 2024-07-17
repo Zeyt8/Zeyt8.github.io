@@ -10,11 +10,11 @@ function MyCarousel(props) {
             {props.data.map((item, index) => (
                 <Carousel.Item>
                     {(item.video ? 
-                        <video autoPlay loop muted className={"w-100 d-block " + classes.carouselImage}>
+                        <video autoPlay loop muted className={classes.carouselImage}>
                             <source src={item.url} type="video/mp4" />
                         </video>
                         :
-                        <img className={"w-100 d-block " + classes.carouselImage}
+                        <img className={classes.carouselImage}
                             itemId={index + 1}
                             src={item.url}
                             alt='...'

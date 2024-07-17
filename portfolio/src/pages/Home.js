@@ -1,4 +1,3 @@
-import { Container } from "react-bootstrap";
 import { useEffect } from "react";
 
 import Navigation from "../components/home/general/Navigation";
@@ -21,13 +20,9 @@ function Home() {
         <body className={classes.body}>
             <Navigation bgColor="#141414" home={true} />
             <section id="home"><Banner /></section>
-            <Container className="pt-3"></Container>
             <section id="about"><AboutMe /></section>
-            <Container className="pt-3"></Container>
             <section id="game-releases"><ProfessionalWork /></section>
-            <Container className="pt-3"></Container>
             <section id="long-term-projects"><OtherReleases /></section>
-            <Container className="pt-3"></Container>
             <section id="other-projects"><Projects /></section>
             <Footer pad={true} bgColor="#BA9871" />
         </body>

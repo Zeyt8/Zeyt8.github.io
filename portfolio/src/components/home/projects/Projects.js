@@ -43,7 +43,7 @@ function Projects() {
 
     return (
         <div className={classes.section}>
-            <h1 style={{textAlign: "center"}}>Other Projects</h1>
+            <h1 className={classes.title}>Other Projects</h1>
             <div className={classes.row}>
                 {DATA.map((tab, i) => {
                     let delay = i * 200;
