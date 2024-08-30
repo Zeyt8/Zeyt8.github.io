@@ -2,8 +2,22 @@ import OtherReleasedGame from "./OtherReleasedGame";
 import React, { useState } from "react";
 import VisibilitySensor from "react-visibility-sensor";
 import classes from "./OtherReleases.module.css";
+import Pdf from "../../../Cats_of_Floof_and_Magic.pdf";
 
 const DATA = [
+	{
+		id: "o2",
+		title: "Cats of Floof and Magic",
+		description: <div>
+			<p>Thesis for my bachelor studies. A multiplayer PvP strategy game inspired by HoMM.</p>
+			<p>Players explore a cartoony hex map, build structures and recruit units to form synergistic armies. The game focuses on short, engaging turns and strategic unit compositions.</p>
+			<p>Key resources are collected to produce buildings and units, while leaders guide armies through various encounters. Encounters occur on procedurally generated battle maps, spanning multiple world turns. The primary objective is to defeat your opponent by eliminating their leaders.</p>
+		</div>,
+		widget: <div></div>,
+		image: "./img/Cats/splash.png",
+		subpage: "",
+		pdfFile: Pdf
+	},
 	{
 		id: "o1",
 		title: "The Sip of Life",
@@ -35,7 +49,7 @@ function OtherReleases() {
 			{DATA.map((item, i) =>
 				<VisibilitySensor onChange={handleChange} partialVisibility>
 					<div className={inProp ? "end" : "start"} style={{"--dir": (i % 2 ? -1 : 1)}}>
-						<OtherReleasedGame key={item.key} title={item.title} description={item.description} widget={item.widget} image={item.image} subpage={item.subpage} />
+						<OtherReleasedGame key={item.key} title={item.title} description={item.description} widget={item.widget} image={item.image} subpage={item.subpage} dir={i % 2} pdfFile={item.pdfFile} />
 					</div>
 				</VisibilitySensor>
 			)}

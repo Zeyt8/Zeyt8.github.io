@@ -18,13 +18,15 @@
 }
 
 .button {
-    margin-left: 5px;
+    margin-left: 10px;
     background-color: #198754;
     color: white;
     border: none;
     padding: 0.375rem 0.75rem;
     border-radius: 0.25rem;
     font-size: 1rem;
+    position: relative;
+    top: -4px;
 }
 
 .button:hover {
