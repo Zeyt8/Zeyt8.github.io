@@ -21,11 +21,11 @@ function AboutMe() {
 				<div className={classes.description + " " + (inProp ? "end" : "start")} style={{"--dir": 1}}>
 					<img className={classes.imageAboutPage} src={profileImage} alt="" />
 					<p>
-						My name is Bogdan Foca. I am a 4th year Computer Science and Engineering student, passionate about game development.
+						My name is Bogdan Foca. I am a 1st year master student in a Game and Media Technology programme.
 						I enjoy learning new technologies and tools and just working on stuff in general.
 					</p>
 					<p>
-						I started making games about 7 years ago, by learning Unity.
+						I started making games about 8 years ago, by learning Unity.
 						I found out that I like this so much that I could make games for the
 						rest of my life. Since then, I have been to several events and
 						started many small projects of my own and even released one game.
