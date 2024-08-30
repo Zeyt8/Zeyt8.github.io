@@ -1,15 +1,16 @@
 {
   "files": {
-    "main.css": "/static/css/main.ee3af342.css",
-    "main.js": "/static/js/main.15fa8818.js",
+    "main.css": "/static/css/main.71620e70.css",
+    "main.js": "/static/js/main.f4ba5532.js",
+    "static/media/Cats_of_Floof_and_Magic.pdf": "/static/media/Cats_of_Floof_and_Magic.85cea4570d63f10e1814.pdf",
     "static/media/background.jpg": "/static/media/background.190caeb54f5a894917ca.jpg",
     "static/media/profile.jpg": "/static/media/profile.f65aa37587708db39e14.jpg",
     "index.html": "/index.html",
-    "main.ee3af342.css.map": "/static/css/main.ee3af342.css.map",
-    "main.15fa8818.js.map": "/static/js/main.15fa8818.js.map"
+    "main.71620e70.css.map": "/static/css/main.71620e70.css.map",
+    "main.f4ba5532.js.map": "/static/js/main.f4ba5532.js.map"
   },
   "entrypoints": [
-    "static/css/main.ee3af342.css",
-    "static/js/main.15fa8818.js"
+    "static/css/main.71620e70.css",
+    "static/js/main.f4ba5532.js"
   ]
 }
