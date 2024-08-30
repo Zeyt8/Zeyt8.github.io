@@ -1,0 +1,45 @@
+.spectre-iso {
+  font-family: sans-serif;
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+}
+.spectre-iso {
+  margin: 0;
+}
+.spectre-iso small {
+  font-size: 80%;
+  font-weight: 400;
+}
+.spectre-iso .label {
+  background: #eef0f3;
+  border-radius: .1rem;
+  color: #455060;
+  display: inline-block;
+  line-height: 1.25;
+  padding: 0.1rem 0.2rem;
+}
+.spectre-iso .label.label-rounded {
+  border-radius: 5rem;
+  padding-left: .4rem;
+  padding-right: 0.4rem;
+}
+.spectre-iso .label.label-primary {
+  background: #5755d9;
+  color: #ffffff;
+}
+.spectre-iso .label.label-secondary {
+  background: #f1f1fc;
+  color: #5755d9;
+}
+.spectre-iso .label.label-success {
+  background: #32b643;
+  color: #ffffff;
+}
+.spectre-iso .label.label-warning {
+  background: #ffb700;
+  color: #ffffff;
+}
+.spectre-iso .label.label-error {
+  background: #e85600;
+  color: #ffffff;
+}

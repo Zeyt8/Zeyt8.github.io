@@ -14,6 +14,7 @@
 
 .projectCardTitle {
     text-align: center;
+    white-space: pre-wrap;
 }
 
 .cardImage {

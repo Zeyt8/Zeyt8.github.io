@@ -8,7 +8,8 @@ const DATA = [
         subtitle: "",
         description: "A game console built from scratch and a framework to make games for it.",
         image: "./img/Amorfos Console/1.png",
-        subpage: "https://github.com/Zeyt8/Amorfos-Console"
+        subpage: "https://github.com/Zeyt8/Amorfos-Console",
+        engine: "Arduino"
     },
     {
         title: "Chess++",

@@ -16,7 +16,9 @@ const DATA = [
 		widget: <div></div>,
 		image: "./img/Cats/splash.png",
 		subpage: "",
-		pdfFile: Pdf
+		pdfFile: Pdf,
+		engine: "Unity Engine",
+		multiplayer: true
 	},
 	{
 		id: "o1",
@@ -30,7 +32,8 @@ const DATA = [
 			width="552" height="167"><a href="https://zeyt8.itch.io/the-sip-of-life">The Sip of Life by
 				Zeyt8, TheDarkVoice</a></iframe>,
 		image: "./img/The Sip of Life/splash.png",
-		subpage: "/thesipoflife"
+		subpage: "/thesipoflife",
+		engine: "Unity Engine"
 	}
 ]
 
@@ -49,7 +52,7 @@ function OtherReleases() {
 			{DATA.map((item, i) =>
 				<VisibilitySensor onChange={handleChange} partialVisibility>
 					<div className={inProp ? "end" : "start"} style={{"--dir": (i % 2 ? -1 : 1)}}>
-						<OtherReleasedGame key={item.key} title={item.title} description={item.description} widget={item.widget} image={item.image} subpage={item.subpage} dir={i % 2} pdfFile={item.pdfFile} />
+						<OtherReleasedGame key={item.key} title={item.title} description={item.description} widget={item.widget} image={item.image} subpage={item.subpage} dir={i % 2} pdfFile={item.pdfFile} engine={item.engine} multiplayer={item.multiplayer} />
 					</div>
 				</VisibilitySensor>
 			)}

@@ -3,7 +3,7 @@ import classes from './Projects.module.css';
 
 const DATA = [
     {
-        title: "DON'T SHAKE THE BABIES",
+        title: "DON'T SHAKE THE BABIES\n(Game Jam Version)",
         subtitle: "-Global Game Jam 2024-",
         description: "An ironic/humorous first person shooter where you have to combine babies into a bigger baby, shake them to trigger their fuse and throw them at enemies/walls.",
         image: "./img/DontShakeTheBabies/1.png",

@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 
 import classes from './ProjectCard.module.css';
-import "./spectre-iso.css"
+import "../spectre-iso.css"
 
 const COLOURS = {
     "Unity Engine": "label-primary",
@@ -17,6 +17,11 @@ function ProjectCard(props) {
                     <small className={"label label-rounded " + COLOURS[props.engine]} style={{ position: 'absolute', bottom: 5, left: 5 }}>
                         {props.engine}
                     </small>
+                    {props.multiplayer &&
+                        <small className={"label label-rounded label-success"} style={{ position: 'absolute', bottom: 5, left: 100 }}>
+                            Multiplayer
+                        </small>
+                    }
                 </div>
                 <div className={classes.desc}>
                     <h4 className={classes.projectCardTitle}>{props.title}<br />{props.subtitle}</h4>

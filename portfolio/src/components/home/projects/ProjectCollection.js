@@ -19,7 +19,7 @@ function ProjectCollection(props) {
                 let delay = i * 200;
                 return <VisibilitySensor onChange={handleChange} partialVisibility>
                     <div className={classes.col + (inProp ? " end" : " start")} style={{ "--delay": `${delay}ms`, "--dir": -1 }}>
-                        <ProjectCard title={item.title} subtitle={item.subtitle} description={item.description} image={item.image} subpage={item.subpage} engine={item.engine} />
+                        <ProjectCard title={item.title} subtitle={item.subtitle} description={item.description} image={item.image} subpage={item.subpage} engine={item.engine} multiplayer={item.multiplayer} />
                     </div>
                 </VisibilitySensor>;
             })}
