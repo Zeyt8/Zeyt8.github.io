@@ -1,8 +1,9 @@
 import OtherReleasedGame from "./OtherReleasedGame";
 import React, { useState } from "react";
 import VisibilitySensor from "react-visibility-sensor";
-import classes from "./OtherReleases.module.css";
 import Pdf from "../../../Cats_of_Floof_and_Magic.pdf";
+
+import classes from "./OtherReleases.module.css"
 
 const DATA = [
 	{
@@ -48,7 +49,6 @@ function OtherReleases() {
 
 	return (
 		<div className={classes.games}>
-			<h1 className={classes.title}>Long-Term Projects</h1>
 			{DATA.map((item, i) =>
 				<VisibilitySensor onChange={handleChange} partialVisibility>
 					<div className={inProp ? "end" : "start"} style={{"--dir": (i % 2 ? -1 : 1)}}>

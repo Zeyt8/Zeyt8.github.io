@@ -1,10 +1,12 @@
 .collection {
     display: flex;
     flex-wrap: wrap;
+    margin-right: auto;
+    margin-left: auto;
+    max-width: 1325px;
 }
 
 .col {
     flex: 0 0 33.333333%;
     max-width: 33.333333%;
-    margin-top: 1.5rem;
 }

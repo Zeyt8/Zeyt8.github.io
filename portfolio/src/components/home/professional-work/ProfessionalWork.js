@@ -2,7 +2,8 @@ import React, { useState } from "react";
 import VisibilitySensor from "react-visibility-sensor";
 
 import ProfessionalGame from "./ProfessionalGame";
-import classes from "./ProfessionalWork.module.css";
+
+import classes from "./ProfessionalWork.module.css"
 
 const DATA = [
 	{
@@ -30,7 +31,6 @@ function ProfessionalWork() {
 
 	return (
 		<div className={classes.games}>
-			<h1 className={classes.title}>Indie Game Releases</h1>
 			{DATA.map((item, i) =>
 				<VisibilitySensor onChange={handleChange} partialVisibility>
 					<div className={inProp ? "end" : "start"} style={{"--dir": (i % 2 ? 1 : -1)}}>

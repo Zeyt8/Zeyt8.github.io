@@ -8,18 +8,9 @@
     max-width: 1325px;
     margin-right: auto;
     margin-left: auto;
-    padding-right: 15px;
-    padding-left: 15px;
-    padding-top: 1rem;
 }
 
 .description {
-    margin-top: 1rem;
     padding-top: 1rem;
     word-wrap: break-word;
-}
-
-.title {
-    text-align: center;
-    padding-top: 20px;
 }

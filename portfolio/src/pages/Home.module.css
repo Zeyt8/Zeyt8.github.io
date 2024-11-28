@@ -1,3 +1,40 @@
 .body {
     background-color:rgb(255, 246, 234);
 }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1px;
+    margin: 1px 0;
+    align-items: center;
+}
+
+.button {
+    padding: 10px 20px;
+    background-color: #141414;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.button:hover {
+    background-color: #333;
+}
+
+.active {
+    background-color: #ba9871;
+    font-weight: bold;
+}
+
+.category {
+    margin: 20px 0;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    overflow: hidden;
+    width: 100%;
+    padding: 10px;
+}

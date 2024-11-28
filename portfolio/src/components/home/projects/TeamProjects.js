@@ -1,5 +1,4 @@
 import ProjectCollection from "./ProjectCollection";
-import classes from "./Projects.module.css";
 
 const DATA = [
     {
@@ -32,9 +31,7 @@ const DATA = [
 
 function GameJams() {
     return (
-        <div className={classes.container}>
-            <ProjectCollection data={DATA} />
-        </div>
+        <ProjectCollection data={DATA} />
     );
 }
 
