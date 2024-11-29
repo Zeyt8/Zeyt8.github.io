@@ -1,0 +1,38 @@
+.preview {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background-color: #141414;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.preview:hover {
+    background-color: #333;
+}
+
+.image {
+    width: auto;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.title {
+    flex: 1;
+    text-align: left;
+}
+
+.active {
+    background-color: #ba9871;
+    font-weight: bold;
+}
+
+.active:hover {
+    background-color: #ba9871;
+}

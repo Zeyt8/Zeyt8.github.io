@@ -1,14 +1,13 @@
 import { useState } from "react";
 
-import Navigation from "../components/home/general/Navigation";
-import Banner from "../components/home/general/Banner";
-import AboutMe from "../components/home/about-me/AboutMe";
-import ProfessionalWork from "../components/home/professional-work/ProfessionalWork";
-import OtherReleases from "../components/home/other-releases/OtherReleases";
-import GameJams from "../components/home/projects/GameJams"
-import TeamProjects from "../components/home/projects/TeamProjects"
-import Prototypes from "../components/home/projects/Prototypes"
-import Footer from "../components/Footer";
+import Navigation from "../components/general/Navigation";
+import Banner from "../components/general/Banner";
+import AboutMe from "../components/about-me/AboutMe";
+import Work from "../components/work/Work"
+import { RELEASED_GAMES, LONG_PROJECTS, GAME_JAMS, PROTOTYPES, TEAM_PROJECTS } from "./ProjectList"
+import ProjectCollection from "../components/projects/ProjectCollection";
+import Art from "../components/art/Art"
+import Footer from "../components/general/Footer";
 
 import classes from "./Home.module.css";
 
@@ -17,13 +16,13 @@ function Home() {
 
     const categories = [
         { id: "about", name: "About Me", component: <AboutMe /> },
-        { id: "work", name: "Work Experience", component: <AboutMe /> },
-        { id: "game-releases", name: "Game Releases", component: <ProfessionalWork /> },
-        { id: "long-term-projects", name: "Long-Term Projects", component: <OtherReleases /> },
-        { id: "game-jams", name: "Game Jams", component: <GameJams /> },
-        { id: "team-projects", name: "Team Projects", component: <TeamProjects /> },
-        { id: "prototypes", name: "Prototypes", component: <Prototypes /> },
-        { id: "art", name: "Art", component: <Prototypes /> },
+        { id: "work", name: "Work Experience", component: <Work /> },
+        { id: "game-releases", name: "Game Releases", component: <ProjectCollection data={RELEASED_GAMES} /> },
+        { id: "long-term-projects", name: "Long-Term Projects", component: <ProjectCollection data={LONG_PROJECTS} /> },
+        { id: "game-jams", name: "Game Jams", component: <ProjectCollection data={GAME_JAMS} /> },
+        { id: "team-projects", name: "Team Projects", component: <ProjectCollection data={TEAM_PROJECTS} /> },
+        { id: "prototypes", name: "Prototypes", component: <ProjectCollection data={PROTOTYPES} /> },
+        { id: "art", name: "Art", component: <Art /> },
     ];
 
     const midpoint = Math.ceil(categories.length / 2); // Determine split point

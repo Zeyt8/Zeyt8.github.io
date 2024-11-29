@@ -1,0 +1,14 @@
+.collection {
+    display: flex;
+}
+
+.previewList {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.expandedView {
+    flex: 2;
+    padding: 20px;
+}
