@@ -1,7 +1,7 @@
 function Work() {
 	return (
 		<div>
-			In progress
+			Page in progress.
 		</div>
 	);
 }

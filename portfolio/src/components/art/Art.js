@@ -1,7 +1,7 @@
 function Art() {
 	return (
 		<div>
-			In progress
+			Nothing here yet!
 		</div>
 	);
 }

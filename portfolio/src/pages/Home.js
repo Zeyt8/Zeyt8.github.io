@@ -1,10 +1,10 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 import Navigation from "../components/general/Navigation";
 import Banner from "../components/general/Banner";
 import AboutMe from "../components/about-me/AboutMe";
 import Work from "../components/work/Work"
-import { RELEASED_GAMES, LONG_PROJECTS, GAME_JAMS, PROTOTYPES, TEAM_PROJECTS } from "./ProjectList"
+import { RELEASED_GAMES, LONG_PROJECTS, GAME_JAMS, OTHER_PROJECTS, HARDWARE } from "./ProjectList"
 import ProjectCollection from "../components/projects/ProjectCollection";
 import Art from "../components/art/Art"
 import Footer from "../components/general/Footer";
@@ -20,8 +20,8 @@ function Home() {
         { id: "game-releases", name: "Game Releases", component: <ProjectCollection data={RELEASED_GAMES} /> },
         { id: "long-term-projects", name: "Long-Term Projects", component: <ProjectCollection data={LONG_PROJECTS} /> },
         { id: "game-jams", name: "Game Jams", component: <ProjectCollection data={GAME_JAMS} /> },
-        { id: "team-projects", name: "Team Projects", component: <ProjectCollection data={TEAM_PROJECTS} /> },
-        { id: "prototypes", name: "Prototypes", component: <ProjectCollection data={PROTOTYPES} /> },
+        { id: "other-projects", name: "Other Projects", component: <ProjectCollection data={OTHER_PROJECTS} /> },
+        { id: "hardware", name: "Hardware", component: <ProjectCollection data={HARDWARE} /> },
         { id: "art", name: "Art", component: <Art /> },
     ];
 

@@ -3,16 +3,25 @@
     flex-direction: column;
 }
 
+.topSection {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
 .mediaGallery {
-    width: 100%;
-    max-width: 600px;
-    margin: 0 auto;
+    width: 600px;
+    height: auto;
+    margin-right: 20px;
+    overflow: hidden;
 }
 
 .steamWidget {
-    /* Steam widget styles */
+    flex: 1;
 }
 
 .description {
-    margin-top: 20px;
+    width: 100%;
+    white-space: pre-line;
 }
