@@ -31,7 +31,7 @@ function Home() {
 
     return (
         <div className={classes.body}>
-            <Navigation bgColor="#141414" home={true} />
+            <Navigation bgColor="#141414" />
             <section id="home">
                 <Banner />
             </section>
@@ -62,7 +62,9 @@ function Home() {
                 ))}
             </div>
             <section id={activeCategory} className={classes.category}>
-                {categories.find((cat) => cat.id === activeCategory)?.component}
+                <div className={classes.content}>
+                    {categories.find((cat) => cat.id === activeCategory)?.component}
+                </div>
             </section>
             <Footer pad={true} bgColor="#BA9871" />
         </div>

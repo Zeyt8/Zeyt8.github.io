@@ -2,7 +2,6 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faGithubSquare, faItchIo, faLinkedin } from '@fortawesome/free-brands-svg-icons';
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
-import { NavHashLink } from 'react-router-hash-link';
 
 import classes from "./Navigation.module.css";
 
@@ -39,15 +38,6 @@ function Navigation(props) {
 					<FontAwesomeIcon icon={faItchIo} className={classes.lighter} />
 				</a>
 			</div>
-			{props.home &&
-				<div className={classes.navLinks}>
-					<NavHashLink to="#home" className={classes.link}>Home</NavHashLink>
-					<NavHashLink to="#about" className={classes.link}>About me</NavHashLink>
-					<NavHashLink to="#game-releases" className={classes.link}>Game Releases</NavHashLink>
-					<NavHashLink to="#long-term-projects" className={classes.link}>Long-Term Projects</NavHashLink>
-					<NavHashLink to="#other-projects" className={classes.link}>Other Projects</NavHashLink>
-				</div>
-			}
 		</nav>
 	);
 }

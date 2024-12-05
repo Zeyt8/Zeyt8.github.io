@@ -1,0 +1,75 @@
+.timelineWrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.timeline {
+    position: relative;
+    display: inline-block;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    width: 6px;
+    background-color: #141414;
+    top: -10px;
+    bottom: -10px;
+    left: 150px;
+}
+
+.timelineItem {
+    display: flex;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.timelineItem::after {
+    content: '';
+    position: absolute;
+    top: calc(100% - 12px);
+    left: 150px;
+    width: calc(100% - 150px);
+    height: 46px;
+    background-color: #1414142a;
+}
+
+.timelineDate {
+    width: 150px;
+    text-align: right;
+    padding-right: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+.timelineDate .startDate,
+.timelineDate .endDate {
+    position: relative;
+}
+
+.timelineDate .startDate::before,
+.timelineDate .endDate::before {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 2px;
+    background-color: #141414;
+    top: 50%;
+    right: -33px;
+}
+
+.timelineContent {
+    padding: 20px;
+    position: relative;
+    margin-left: 20px;
+}
+
+.timelineContent h4 {
+    color: #555;
+}
+
+.timelineContent p {
+    color: #777;
+}

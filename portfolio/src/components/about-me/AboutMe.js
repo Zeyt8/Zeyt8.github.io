@@ -12,7 +12,7 @@ function AboutMe() {
 					I enjoy learning new technologies and tools and just working on stuff in general.
 				</p>
 				<p>
-					I started making games about 8 years ago, by learning Unity.
+					I started making games about 9 years ago, by learning Unity.
 					I found out that I like this so much that I could make games for the
 					rest of my life. Since then, I have been to several events and
 					started many small projects of my own and even released one game.

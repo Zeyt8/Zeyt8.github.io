@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 
 import Pdf from "./Cats_of_Floof_and_Magic.pdf";
+import classes from './ProjectList.module.css';
 
 const RELEASED_GAMES = [
     {
@@ -37,7 +38,7 @@ const LONG_PROJECTS = [
         image: "./img/Cats/splash.png",
         screenshotPath: "./img/Cats/",
         widget: <Link onClick={() => {window.open(Pdf, '_blank', 'noopener,noreferrer')}}>
-            <button>Open Thesis Pdf</button>
+            <button className={classes.button}>Open Thesis Pdf</button>
         </Link>
     },
     {
@@ -65,7 +66,14 @@ const LONG_PROJECTS = [
 const GAME_JAMS = [
     {
         title: "DON'T SHAKE THE BABIES",
-        description: "An ironic/humorous first person shooter where you have to combine babies into a bigger baby, shake them to trigger their fuse and throw them at enemies/walls.",
+        description:
+            <div>
+                <b>About the Game</b><br />
+                An ironic/humorous first person shooter where you have to combine babies into a bigger baby, shake them to trigger their fuse and throw them at enemies/walls.<br />
+                <b>Development</b><br />
+                Most of the time has been spent on the baby types. We developed a system where you can easily program new baby modules and combine them.<br />
+                I made the character controller, most of the VFX of the babies and the general high level system of the game.
+            </div>,
         image: "./img/DontShakeTheBabies/1.png",
         screenshotPath: "./img/DontShakeTheBabies/",
         widget: <iframe frameborder="0" src="https://itch.io/embed/2496630" width="552" height="167"><a href="https://zeyt8.itch.io/dont-shake-the-babies">Don't shake the babies by Zeyt8, blueTimber, TheDarkVoice</a></iframe>
@@ -306,18 +314,20 @@ const OTHER_PROJECTS = [
                 The development took place for 4 months, full of work. I gained experience in building a 3d game, using
                 networking APIs, IKs and making cinematics.<br />
                 <b>Mechanics</b><br />
-                - The drone has an ability that pushes all things around it. This can be used to push the other player to
-                higher places.<br />
-                - The drone's harpoon has an eletrical charge. With it the drone can power up generators and control the
-                rail switch.<br />
-                - The father's jump can break certain objects if he has enough velocity on impact. Velocity can be aquired
-                by falling from high places.<br />
-                - The father's grenade, if it detonates near the drone's harpoon has an area of effect discharge that powers
-                up nearby electrical devices.<br />
-                - The vents are blocked by steam pipes and the father needs to switch them in order to help the drone pass.<br />
-                - The boss fight can only be won through cooperation. The boss gets staggered after a certain amount of
+                <ul>
+                    <li>The drone has an ability that pushes all things around it. This can be used to push the other player to
+                higher places.</li>
+                    <li>The drone's harpoon has an eletrical charge. With it the drone can power up generators and control the
+                rail switch.</li>
+                    <li>The father's jump can break certain objects if he has enough velocity on impact. Velocity can be aquired
+                by falling from high places.</li>
+                    <li>The father's grenade, if it detonates near the drone's harpoon has an area of effect discharge that powers
+                up nearby electrical devices.</li>
+                    <li>The vents are blocked by steam pipes and the father needs to switch them in order to help the drone pass.</li>
+                    <li>The boss fight can only be won through cooperation. The boss gets staggered after a certain amount of
                 hits. Then the players need to do 1 of the 2 combos. They can either use the grenade electrical discharge or
-                get the father to a high places from where to fall upon the boss.
+                get the father to a high places from where to fall upon the boss.</li>
+                </ul>
             </div>,
         image: "./img/Techtonic/3.png",
         screenshotPath: "./img/Techtonic/",
@@ -358,10 +368,10 @@ const HARDWARE = [
                 The framework uses C++, but since the console isn't very powerful, it doesn't use classes. Instead it uses structs and functions, like in C.<br />
                 Game examples and a template for starting a new project can be found in the repo as well.
             </div>,
-        image: "./img/Amorfos Console/1.png",
+        image: "./img/Amorfos Console/amorfos-finished.jpeg",
         screenshotPath: "./img/Amorfos Console/",
         widget: <a href="https://github.com/Zeyt8/Amorfos-Console" target="_blank" rel="noopener noreferrer">
-            <button>Go to GitHub Repo</button>
+            <button className={classes.button}>Go to GitHub Repo</button>
         </a>
     }
 ];
