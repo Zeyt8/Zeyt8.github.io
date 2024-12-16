@@ -376,4 +376,36 @@ const HARDWARE = [
     }
 ];
 
-export { RELEASED_GAMES, LONG_PROJECTS, GAME_JAMS, OTHER_PROJECTS, HARDWARE };
+const ART = [
+    {
+        title: "Stlylized Rendering",
+        description:
+            <div>
+                Stylized rendering using Unity SRP and the new Render Graph API. Features:<br />
+                <ul>
+                    <li>
+                        Screen space outlines based on Robert's Cross with different properties based on the edge type
+                        <ul>
+                            <li>Depth differences: normal outlines</li>
+                            <li>Normal differences: thinner outlines</li>
+                            <li>Color differences: dotted outlines</li>
+                        </ul>
+                    </li>
+                    <li>
+                        Custom shader for lighting that works with directional, point and spot lights.
+                        <ul>
+                            <li>Cel shading, creating a color banding effect</li>
+                            <li>Shadows are drawn as a stippling effect. The strength of the shadow is represented by the density of the noise.</li>
+                            <li>Transparency is simulated as a dithering effect with a half-tone pattern.</li>
+                            <li>Volumetric lights are created by extracting a mask of the skybox and applying a radial blur on it, then decreasing the light intensity over the distance of the rays.</li>
+                        </ul>
+                    </li>
+                    <li>Bloom post-processing created with a grid texture in areas of high luminosity, that slowly rotates. I am using mutiple passes of a Gaussian Blur before sampling the luminosity.</li>
+                </ul>
+            </div>,
+        image: "./img/StylizedRendering/1.png",
+        screenshotPath: "./img/StylizedRendering/",
+    }
+];
+
+export { RELEASED_GAMES, LONG_PROJECTS, GAME_JAMS, OTHER_PROJECTS, HARDWARE, ART };

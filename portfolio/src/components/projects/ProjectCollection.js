@@ -1,6 +1,5 @@
 import { useState, useEffect } from "react";
 import ProjectPreview from "./ProjectPreview";
-import ProjectExpandedView from "./ProjectExpandedView";
 import classes from "./ProjectCollection.module.css";
 
 function ProjectCollection(props) {
@@ -23,7 +22,7 @@ function ProjectCollection(props) {
                 ))}
             </div>
             <div className={classes.expandedView}>
-                <ProjectExpandedView project={selectedProject} />
+                <props.expandedView project={selectedProject} />
             </div>
         </div>
     );

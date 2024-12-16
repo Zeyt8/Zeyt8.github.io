@@ -8,7 +8,7 @@ function AboutMe() {
 			<img className={classes.imageAboutPage} src={profileImage} alt="" />
 			<div className={classes.description}>
 				<p>
-					My name is Bogdan Foca. I am a 1st year master student in a Game and Media Technology programme.
+					My name is Bogdan. I am a 1st year master student in a Game and Media Technology programme.
 					I enjoy learning new technologies and tools and just working on stuff in general.
 				</p>
 				<p>

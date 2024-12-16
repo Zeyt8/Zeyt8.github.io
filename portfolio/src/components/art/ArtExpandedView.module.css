@@ -1,0 +1,29 @@
+.expandedView {
+    display: flex;
+    flex-direction: column;
+}
+
+.topSection {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.imageContainer {
+    height: 300px;
+    width: auto;
+    display: flex;
+    margin: 5px;
+}
+
+.image {
+    width: 100%;
+    height: auto;
+    object-fit: scale-down;
+}
+
+.description {
+    width: 100%;
+    white-space: pre-line;
+}
