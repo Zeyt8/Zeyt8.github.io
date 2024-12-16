@@ -5,6 +5,19 @@ import classes from './ProjectList.module.css';
 
 const RELEASED_GAMES = [
     {
+        title: "Shake the Baby!",
+        description:
+            <div>
+                <b>About the Game</b><br />
+                TODO
+                <b>Development</b><br />
+                TODO
+            </div>,
+        image: "./img/Shake the Baby/splash.png",
+        screenshotPath: "./img/Shake the Baby/",
+        widget: <iframe src="https://store.steampowered.com/widget/3182600/" frameborder="0" width="646" height="190"></iframe>
+    },
+    {
         title: "The Handbook",
         description:
             <div>
@@ -65,7 +78,7 @@ const LONG_PROJECTS = [
 
 const GAME_JAMS = [
     {
-        title: "DON'T SHAKE THE BABIES",
+        title: "DON'T SHAKE THE BABIES (GGJ v.)",
         description:
             <div>
                 <b>About the Game</b><br />
