@@ -20,24 +20,13 @@
 
 .timelineItem {
     display: flex;
-    margin-bottom: 20px;
     position: relative;
-}
-
-.timelineItem::after {
-    content: '';
-    position: absolute;
-    top: calc(100% - 12px);
-    left: 150px;
-    width: calc(100% - 150px);
-    height: 46px;
-    background-color: #1414142a;
 }
 
 .timelineDate {
     width: 150px;
     text-align: right;
-    padding-right: 20px;
+    padding-right: 10px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -53,23 +42,44 @@
 .timelineDate .endDate::before {
     content: '';
     position: absolute;
-    width: 20px;
+    width: 30px;
     height: 2px;
     background-color: #141414;
     top: 50%;
-    right: -33px;
+    right: -39px;
+    z-index: 2;
 }
 
 .timelineContent {
+    margin-top: 12px;
+    margin-bottom: 10px;
     padding: 20px;
     position: relative;
-    margin-left: 20px;
+    margin-left: 16px;
+    width: calc(100% - 100px);
 }
 
-.timelineContent h4 {
-    color: #555;
+.timelineItem:nth-child(odd) .timelineContent {
+    background-color: #f0f0f0;
 }
 
-.timelineContent p {
-    color: #777;
+.timelineItem:nth-child(even) .timelineContent {
+    background-color: #e0e0e0;
+}
+
+.timelineItem.overlap .timelineGap {
+    margin-left: 6px;
+    position: absolute;
+    bottom: calc(0% - 12px);
+    left: 150px;
+    width: calc(100% - 156px);
+    height: 22px;
+    background: repeating-linear-gradient(
+        90deg,
+        #f0f0f0,
+        #f0f0f0 20px,
+        #e0e0e0 20px,
+        #e0e0e0 40px
+    );
+    z-index: 1;
 }

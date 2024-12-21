@@ -49,25 +49,69 @@ const workHistory = [
     },
 ];
 
+const deepCopy = (obj) => {
+    if (obj === null || typeof obj !== 'object') {
+        return obj;
+    }
+    if (Array.isArray(obj)) {
+        return obj.map(deepCopy);
+    }
+    const copiedObj = {};
+    for (const key in obj) {
+        copiedObj[key] = deepCopy(obj[key]);
+    }
+    return copiedObj;
+};
+
 function Work() {
+    const modifiedWorkHistory = deepCopy(workHistory);
+
+    const parseDate = (dateStr) => {
+        if (dateStr === 'Present') return new Date();
+        const [month, year] = dateStr.split(' ');
+        return new Date(`${month} 1, ${year}`);
+    };
+
+    const overlaps = [];
+    for (let i = 0; i < modifiedWorkHistory.length - 1; i++) {
+        const currentStartDate = parseDate(modifiedWorkHistory[i].startDate);
+        const nextEndDate = parseDate(modifiedWorkHistory[i + 1].endDate);
+
+        if (currentStartDate < nextEndDate) {
+            const tempDate = modifiedWorkHistory[i].startDate;
+            modifiedWorkHistory[i].startDate = modifiedWorkHistory[i + 1].endDate;
+            modifiedWorkHistory[i + 1].endDate = tempDate;
+            overlaps.push(i);
+        }
+    }
+
     return (
-		<div className={classes.timelineWrapper}>
-        <div className={classes.timeline}>
-            {workHistory.map((work, index) => (
-                <div className={classes.timelineItem} key={index}>
-                    <div className={classes.timelineDate}>
-						<div className={classes.endDate}>{work.endDate}</div>
-						<div className={classes.startDate}>{work.startDate}</div>
-                    </div>
-                    <div className={classes.timelineContent}>
-                        <h3>{work.jobTitle}</h3>
-                        <h4>{work.company}</h4>
-                        <p>{work.description}</p>
-                    </div>
-                </div>
-            ))}
+        <div className={classes.timelineWrapper}>
+            <div className={classes.timeline}>
+                {modifiedWorkHistory.map((work, index) => {
+                    const isOverlap = overlaps.includes(index);
+                    const itemClass = isOverlap
+                        ? `${classes.timelineItem} ${classes.overlap}`
+                        : classes.timelineItem;
+                    return (
+                        <div className={itemClass} key={index}>
+                            <div className={classes.timelineDate}>
+                                <div className={classes.endDate}>{work.endDate}</div>
+                                <div className={classes.startDate}>{work.startDate}</div>
+                            </div>
+                            <div className={classes.timelineContent}>
+                                <h3>{work.jobTitle}</h3>
+                                <h4>{work.company}</h4>
+                                <div>{work.description}</div>
+                            </div>
+                            {isOverlap && (
+                                <div className={classes.timelineGap}></div>
+                            )}
+                        </div>
+                    );
+                })}
+            </div>
         </div>
-		</div>
     );
 }
 

@@ -4,7 +4,7 @@ import Pdf from "./Cats_of_Floof_and_Magic.pdf";
 import classes from './ProjectList.module.css';
 
 const RELEASED_GAMES = [
-    {
+    /*{
         title: "Shake the Baby!",
         description:
             <div>
@@ -16,7 +16,7 @@ const RELEASED_GAMES = [
         image: "./img/Shake the Baby/splash.png",
         screenshotPath: "./img/Shake the Baby/",
         widget: <iframe src="https://store.steampowered.com/widget/3182600/" frameborder="0" width="646" height="190"></iframe>
-    },
+    },*/
     {
         title: "The Handbook",
         description:
