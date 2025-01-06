@@ -257,6 +257,9 @@ const GAME_JAMS = [
 ];
 
 const OTHER_PROJECTS = [
+    /*{
+        title: "Surge of the Legion",
+    },*/
     {
         title: "Cue Clash",
         description:
@@ -390,6 +393,13 @@ const HARDWARE = [
 ];
 
 const ART = [
+    /*{
+        title: "Olaf's Promise",
+        description: 
+            <div>
+                Short movie
+            </div>
+    },*/
     {
         title: "Stlylized Rendering",
         description:
@@ -405,7 +415,7 @@ const ART = [
                         </ul>
                     </li>
                     <li>
-                        Custom shader for lighting that works with directional, point and spot lights.
+                        Custom shader for lighting that works with a directional light and multiple point and spot lights.
                         <ul>
                             <li>Cel shading, creating a color banding effect</li>
                             <li>Shadows are drawn as a stippling effect. The strength of the shadow is represented by the density of the noise.</li>

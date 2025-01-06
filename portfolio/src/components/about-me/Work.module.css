@@ -1,11 +1,5 @@
-.timelineWrapper {
-    display: flex;
-    justify-content: center;
-}
-
 .timeline {
     position: relative;
-    display: inline-block;
 }
 
 .timeline::before {
@@ -30,7 +24,6 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    position: relative;
 }
 
 .timelineDate .startDate,

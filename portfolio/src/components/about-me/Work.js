@@ -86,31 +86,29 @@ function Work() {
     }
 
     return (
-        <div className={classes.timelineWrapper}>
-            <div className={classes.timeline}>
-                {modifiedWorkHistory.map((work, index) => {
-                    const isOverlap = overlaps.includes(index);
-                    const itemClass = isOverlap
-                        ? `${classes.timelineItem} ${classes.overlap}`
-                        : classes.timelineItem;
-                    return (
-                        <div className={itemClass} key={index}>
-                            <div className={classes.timelineDate}>
-                                <div className={classes.endDate}>{work.endDate}</div>
-                                <div className={classes.startDate}>{work.startDate}</div>
-                            </div>
-                            <div className={classes.timelineContent}>
-                                <h3>{work.jobTitle}</h3>
-                                <h4>{work.company}</h4>
-                                <div>{work.description}</div>
-                            </div>
-                            {isOverlap && (
-                                <div className={classes.timelineGap}></div>
-                            )}
+        <div className={classes.timeline}>
+            {modifiedWorkHistory.map((work, index) => {
+                const isOverlap = overlaps.includes(index);
+                const itemClass = isOverlap
+                    ? `${classes.timelineItem} ${classes.overlap}`
+                    : classes.timelineItem;
+                return (
+                    <div className={itemClass} key={index}>
+                        <div className={classes.timelineDate}>
+                            <div className={classes.endDate}>{work.endDate}</div>
+                            <div className={classes.startDate}>{work.startDate}</div>
                         </div>
-                    );
-                })}
-            </div>
+                        <div className={classes.timelineContent}>
+                            <h3>{work.jobTitle}</h3>
+                            <h4>{work.company}</h4>
+                            <div>{work.description}</div>
+                        </div>
+                        {isOverlap && (
+                            <div className={classes.timelineGap}></div>
+                        )}
+                    </div>
+                );
+            })}
         </div>
     );
 }

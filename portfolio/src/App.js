@@ -1,11 +1,11 @@
 import { Route, Routes } from 'react-router-dom';
 
-import Home from './pages/Home';
+import MainPage from './pages/MainPage';
 
 function App() {
 	return (
 		<Routes>
-			<Route path="/" element={<Home />} />
+			<Route path="/" element={<MainPage />} />
 		</Routes>
 	);
 }
