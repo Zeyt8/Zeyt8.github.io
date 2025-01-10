@@ -14,17 +14,3 @@
     padding-top: 1rem;
     word-wrap: break-word;
 }
-
-.timelineWrapper {
-    max-width: fit-content;
-    margin-right: auto;
-    margin-left: auto;
-    width: 100%;
-    clear: both;
-}
-
-.title {
-    text-align: center;
-    padding-top: 1rem;
-    padding-bottom: 1rem;
-}

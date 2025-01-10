@@ -1,3 +1,8 @@
+.timelineWrapper {
+    display: flex;
+    justify-content: center;
+}
+
 .timeline {
     position: relative;
 }

@@ -374,6 +374,33 @@ const OTHER_PROJECTS = [
     }
 ];
 
+const TOOLS = [
+    {
+        title: "Level Scripting",
+        description:
+            <div>
+                Visual graph level scripting tools.<br />
+                Current features:<br />
+                <ul>
+                    <li>Basic dialogue system with an exposed dialogue view interface</li>
+                    <li>Scene references to be used in the scripting</li>
+                    <li>Support for creating custom nodes</li>
+                    <li>Global game events</li>
+                </ul>
+                Planned features:<br />
+                <ul>
+                    <li>Rework game events to use scriptable objects</li>
+                    <li>Add a blackboard with variables</li>
+                </ul>
+            </div>,
+        image: "./img/LevelScripting/1.png",
+        screenshotPath: "./img/LevelScripting/",
+        widget: <a href="https://github.com/Ivories-Studios/Level-Scripting" target="_blank" rel="noopener noreferrer">
+            <button className={classes.button}>Go to GitHub Repo</button>
+        </a>
+    }
+]
+
 const HARDWARE = [
     {
         title: "Amorfos Console & Framework",
@@ -431,4 +458,4 @@ const ART = [
     }
 ];
 
-export { RELEASED_GAMES, LONG_PROJECTS, GAME_JAMS, OTHER_PROJECTS, HARDWARE, ART };
+export { RELEASED_GAMES, LONG_PROJECTS, GAME_JAMS, OTHER_PROJECTS, TOOLS, HARDWARE, ART };
