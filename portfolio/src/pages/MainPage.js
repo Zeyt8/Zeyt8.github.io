@@ -14,12 +14,12 @@ import ArtExpandedView from "../components/art/ArtExpandedView"
 import classes from "./MainPage.module.css";
 
 function MainPage() {
-    const [activeCategory, setActiveCategory] = useState("home");
+    const [activeCategory, setActiveCategory] = useState("about");
 
     const categories = [
-        { id: "home", name: "Home", component: <Home /> },
+        /*{ id: "home", name: "Home", component: <Home /> },*/
         { id: "about", name: "About Me", component: <AboutMe /> },
-        { id: "work", name: "Work Experience", component: <Work /> },
+        /*{ id: "work", name: "Work Experience", component: <Work /> },*/
         { id: "game-releases", name: "Game Releases", component: <ProjectCollection data={RELEASED_GAMES} expandedView={ProjectExpandedView} /> },
         { id: "long-term-projects", name: "Long Projects", component: <ProjectCollection data={LONG_PROJECTS} expandedView={ProjectExpandedView} /> },
         { id: "game-jams", name: "Game Jams", component: <ProjectCollection data={GAME_JAMS} expandedView={ProjectExpandedView} /> },

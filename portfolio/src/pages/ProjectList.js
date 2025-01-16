@@ -6,6 +6,7 @@ import classes from './ProjectList.module.css';
 const RELEASED_GAMES = [
     /*{
         title: "Shake the Baby!",
+        tags: ["Unity"],
         description:
             <div>
                 <b>About the Game</b><br />
@@ -19,6 +20,7 @@ const RELEASED_GAMES = [
     },*/
     {
         title: "The Handbook",
+        tags: ["Unity"],
         description:
             <div>
                 <b>About the Game</b><br />
@@ -34,13 +36,14 @@ const RELEASED_GAMES = [
             </div>,
         image: "./img/The Handbook/thehandbook.png",
         screenshotPath: "./img/The Handbook/",
-        widget: <iframe src="https://store.steampowered.com/widget/1637520/" frameborder="0" width="646" height="190"></iframe>
+        widget: <iframe src="https://store.steampowered.com/widget/1637520/" frameborder="0" width="646" height="190"></iframe>,
     }
 ]
 
 const LONG_PROJECTS = [
     {
         title: "Cats of Floof and Magic",
+        tags: ["Unity", "Online PvP"],
         description:
             <div>
                 <b>About the Game</b><br />
@@ -56,6 +59,7 @@ const LONG_PROJECTS = [
     },
     {
         title: "The Sip of Life",
+        tags: ["Unity"],
         description:
             <div>
                 <b>About the Game</b><br />
@@ -78,7 +82,8 @@ const LONG_PROJECTS = [
 
 const GAME_JAMS = [
     {
-        title: "DON'T SHAKE THE BABIES (GGJ v.)",
+        title: "DON'T SHAKE THE BABIES (GGJ)",
+        tags: ["Unity"],
         description:
             <div>
                 <b>About the Game</b><br />
@@ -93,6 +98,7 @@ const GAME_JAMS = [
     },
     {
         title: "Only 2% of People Can Finish This?!",
+        tags: ["Unity"],
         description:
             <div>
                 <b>About the Game</b><br />
@@ -114,6 +120,7 @@ const GAME_JAMS = [
     },
     {
         title: "Root Rot",
+        tags: ["Unity"],
         description:
             <div>
                 <b>About the Game</b><br />
@@ -138,6 +145,7 @@ const GAME_JAMS = [
     },
     {
         title: "Snails in Peril",
+        tags: ["UE4"],
         description:
             <div>
                 <b>About the Game</b><br />
@@ -162,6 +170,7 @@ const GAME_JAMS = [
     },
     {
         title: "Privacy",
+        tags: ["Unity"],
         description:
             <div>
                 <b>About the Game</b><br />
@@ -185,6 +194,7 @@ const GAME_JAMS = [
     },
     {
         title: "Module Wreck",
+        tags: ["Unity"],
         description:
             <div>
                 <b>About the Game</b><br />
@@ -206,6 +216,7 @@ const GAME_JAMS = [
     },
     {
         title: "Jocul cu Urși",
+        tags: ["Unity"],
         description:
             <div>
                 <b>About the Game</b><br />
@@ -229,6 +240,7 @@ const GAME_JAMS = [
     },
     {
         title: "NEET Rush",
+        tags: ["Unity"],
         description:
             <div>
                 <b>About the Game</b><br />
@@ -259,9 +271,11 @@ const GAME_JAMS = [
 const OTHER_PROJECTS = [
     /*{
         title: "Surge of the Legion",
+        tags: ["Unity", "DOTS"],
     },*/
     {
         title: "Cue Clash",
+        tags: ["Unity", "Online PvP"],
         description:
             <div>
                 <b>About the Game</b><br />
@@ -285,6 +299,7 @@ const OTHER_PROJECTS = [
     },
     {
         title: "Chess++",
+        tags: ["UE4"],
         description:
             <div>
                 <b>About the Game</b><br />
@@ -308,6 +323,7 @@ const OTHER_PROJECTS = [
     },
     {
         title: "Techtonic",
+        tags: ["Unity", "LAN Co-op"],
         description:
             <div>
                 <b>About the Game</b><br />
@@ -351,6 +367,7 @@ const OTHER_PROJECTS = [
     },
     {
         title: "Attack on Bastille",
+        tags: ["Unity"],
         description:
             <div>
                 <b>About the Game</b><br />
@@ -377,6 +394,7 @@ const OTHER_PROJECTS = [
 const TOOLS = [
     {
         title: "Level Scripting",
+        tags: ["Unity"],
         description:
             <div>
                 Visual graph level scripting tools.<br />
@@ -404,6 +422,7 @@ const TOOLS = [
 const HARDWARE = [
     {
         title: "Amorfos Console & Framework",
+        tags: ["Arduino"],
         description:
             <div>
                 This is a console I made as a project for university. It has a joystick and 4 buttons as input and an LCD, a buzzer and 2 LEDs for output.<br />
@@ -422,6 +441,7 @@ const HARDWARE = [
 const ART = [
     /*{
         title: "Olaf's Promise",
+        tags: ["UE5"],
         description: 
             <div>
                 Short movie
@@ -429,6 +449,7 @@ const ART = [
     },*/
     {
         title: "Stlylized Rendering",
+        tags: ["Unity"],
         description:
             <div>
                 Stylized rendering using Unity SRP and the new Render Graph API. Features:<br />

@@ -5,8 +5,20 @@ import classes from "./AboutMe.module.css"
 function AboutMe() {
 	return (
 		<div className={classes.aboutMe}>
+			<p>
+				This is my portfolio where I showcase my game development related projects. Although I focus on programming, due to the multimedia nature of video games, I believe pictures and descriptions do them more justice than a repository with code.
+			</p>
+			<p>
+				For my other coding projects, you can visit my Github profile (link in the top left). There I have a variety of projects, most of them focused on low level programming.
+			</p>
+			<p>
+				Most of the projects on this website have a downloadable build, so you can try them out yourself. I hope you enjoy them!
+			</p>
 			<img className={classes.imageAboutPage} src={profileImage} alt="" />
 			<div className={classes.description}>
+				<p>
+					<b>About Me</b>
+				</p>
 				<p>
 					My name is Bogdan. I am a 1st year master student in a Game and Media Technology programme.
 					I enjoy learning new technologies and tools and just working on stuff in general.
