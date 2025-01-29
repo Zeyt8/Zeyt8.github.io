@@ -15,7 +15,7 @@ function ProjectExpandedView({ project }) {
                 </div>
             </div>
             <div className={classes.description}>
-                <p>{project.description}</p>
+                {project.description}
             </div>
         </div>
     );

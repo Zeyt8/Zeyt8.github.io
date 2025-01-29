@@ -4,20 +4,20 @@ import Pdf from "./Cats_of_Floof_and_Magic.pdf";
 import classes from './ProjectList.module.css';
 
 const RELEASED_GAMES = [
-    /*{
+    {
         title: "Shake the Baby!",
         tags: ["Unity"],
         description:
             <div>
                 <b>About the Game</b><br />
-                TODO
+                TODO<br />
                 <b>Development</b><br />
                 TODO
             </div>,
         image: "./img/Shake the Baby/splash.png",
         screenshotPath: "./img/Shake the Baby/",
         widget: <iframe src="https://store.steampowered.com/widget/3182600/" frameborder="0" width="646" height="190"></iframe>
-    },*/
+    },
     {
         title: "The Handbook",
         tags: ["Unity"],
@@ -82,10 +82,29 @@ const LONG_PROJECTS = [
 
 const GAME_JAMS = [
     {
+        title: "I am (noun)",
+        tags: ["Unity"],
+        description:
+            <div>
+                <b>Global Game Jam 2025</b><br />
+                <b>About the Game</b><br />
+                A puzzle game where you can switch speech bubbles around characters or even change the words inside them.<br />
+                The characters will react according to the words they see in the bubbles. Any allowed combination of words will trigger a different outcome.<br />
+                <b>Development</b><br />
+                My contribution started with contributing to the design the main level of the game and the tutorial.<br />
+                After that came the most challenging part, creating a system that would easily allow us to script all of the different interactions between the characters and the bubbles.<br />
+                In the end I managed to create a generic enough system that allowed us to easily change the character's behaviour and even impact other characters.<br />
+            </div>,
+        image: "./img/I am noun/1.png",
+        screenshotPath: "./img/I am noun/",
+        widget: <iframe frameborder="0" src="https://itch.io/embed/3272614?linkback=true" width="552" height="167"><a href="https://zeyt8.itch.io/bubbles">I am (noun) by Zeyt8, TheDarkVoice, TheGreatJoebama, blueTimber</a></iframe>
+    },
+    {
         title: "DON'T SHAKE THE BABIES (GGJ)",
         tags: ["Unity"],
         description:
             <div>
+                <b>Global Game Jam 2024</b><br />
                 <b>About the Game</b><br />
                 An ironic/humorous first person shooter where you have to combine babies into a bigger baby, shake them to trigger their fuse and throw them at enemies/walls.<br />
                 <b>Development</b><br />
@@ -101,6 +120,7 @@ const GAME_JAMS = [
         tags: ["Unity"],
         description:
             <div>
+                <b>Thinky Puzzle Game Jam 3</b><br />
                 <b>About the Game</b><br />
                 Embark on a mind-bending adventure that will put your intellectual prowess to the test, while immersing yourself in a world of uproarious comedy, in this captivating and exhilarating puzzler!<br />
                 With five distinct and intricately designed levels awaiting your exploration, each one packed with its own ingenious puzzles, this game promises an experience like no other.<br />
@@ -123,6 +143,7 @@ const GAME_JAMS = [
         tags: ["Unity"],
         description:
             <div>
+                <b>Global Game Jam 2023</b><br />
                 <b>About the Game</b><br />
                 You are a bush that has the ability to shoot and control roots. You can use these roots to grab onto objects and move yourself or the objects.<br />
                 The game is full of enemies, platforms and hazards that you can use.<br />
@@ -148,6 +169,7 @@ const GAME_JAMS = [
         tags: ["UE4"],
         description:
             <div>
+                <b>Week Sauce (Apr 2022)</b><br />
                 <b>About the Game</b><br />
                 You have to go through a series of levels while controlling 2 snails with different abilities.<br />
                 The snails work together to evade the evil snails who want them captured and to unlock the path forward.<br />
@@ -173,6 +195,7 @@ const GAME_JAMS = [
         tags: ["Unity"],
         description:
             <div>
+                <b>Jam de casă</b><br />
                 <b>About the Game</b><br />
                 You play as a 36 year old hacker. Your task is to infiltrate your target's computer and collect information
                 based on the task on hand.<br />
@@ -197,6 +220,7 @@ const GAME_JAMS = [
         tags: ["Unity"],
         description:
             <div>
+                <b>Global Game Jam 2020</b><br />
                 <b>About the Game</b><br />
                 You're on a mission in space. Your ship is a cheap wreck.<br />
                 To reach the end of the level team up with your partner in fighting enemies while repairing the modules of
@@ -219,6 +243,7 @@ const GAME_JAMS = [
         tags: ["Unity"],
         description:
             <div>
+                <b>Global Game Jam Next 2019</b><br />
                 <b>About the Game</b><br />
 			    Jocul cu Urși ("The Game with Bears") is a comically bad game where you play as an unnamed superhero.<br />
 			    You must use the only super power you have, lifting things up at the cost of making a lot of noise to reach the end of the level.<br />
@@ -243,6 +268,7 @@ const GAME_JAMS = [
         tags: ["Unity"],
         description:
             <div>
+                <b>Global Game Jam 2019</b><br />
                 <b>About the Game</b><br />
                 You find yourself in the shoes of a social outcast, a man who sits all his day in front of the computer. All of
                 a sudden it breaks.<br />
@@ -269,10 +295,17 @@ const GAME_JAMS = [
 ];
 
 const OTHER_PROJECTS = [
-    /*{
+    {
         title: "Surge of the Legion",
         tags: ["Unity", "DOTS"],
-    },*/
+        description:
+            <div>
+                <b>About the Game</b><br />
+                <b>Development</b><br />
+            </div>,
+        image: "./img/Surge of the Legion/1.png",
+        screenshotPath: "./img/Surge of the Legion/",
+    },
     {
         title: "Cue Clash",
         tags: ["Unity", "Online PvP"],
@@ -439,14 +472,19 @@ const HARDWARE = [
 ];
 
 const ART = [
-    /*{
+    {
         title: "Olaf's Promise",
         tags: ["UE5"],
         description: 
             <div>
-                Short movie
-            </div>
-    },*/
+                A short movie done for the Computer Animation class.<br />
+                Animations have been done using the Vicon Motion Capture system and retargeted for UE Metahumans. Facial animations have been done using an IPhone and LiveLink.<br />
+                The final animations have been assembled and rendered in UE5.
+            </div>,
+        image: "./img/OlafsPromise/1.png",
+        screenshotPath: "./img/OlafsPromise/",
+        ytLink: <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/1yej6SkIPh0?si=Tglp9d216fUiFoTK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>,
+    },
     {
         title: "Stlylized Rendering",
         tags: ["Unity"],

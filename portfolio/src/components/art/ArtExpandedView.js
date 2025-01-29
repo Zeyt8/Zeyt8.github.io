@@ -5,10 +5,14 @@ import classes from "./ArtExpandedView.module.css";
 function ArtExpandedView({ project }) {
 
     const [mediaData, setMediaData] = useState([]);
-    
+
     useEffect(() => {
         const loadMedia = async () => {
             const response = await fetch(`${project.screenshotPath}/media.json`);
+            if (!response.ok) {
+                console.error(`Failed to load media for ${project.name}`);
+                return;
+            }
             const files = await response.json();
             const media = files.map(file => {
                 const ext = file.split('.').pop().toLowerCase();
@@ -26,15 +30,21 @@ function ArtExpandedView({ project }) {
 
     return (
         <div className={classes.expandedView}>
-            <div className={classes.topSection}>
-                {mediaData.map((item) => (
-                    <div className={classes.imageContainer}>
-                        <img className={classes.image} src={item.url} />
-                    </div>
-                ))}
-            </div>
+            {project.ytLink ?
+                <div className={classes.topSection}>
+                    {project.ytLink}
+                </div>
+                :
+                <div className={classes.topSection}>
+                    {mediaData.map((item) => (
+                        <div className={classes.imageContainer}>
+                            <img className={classes.image} src={item.url} />
+                        </div>
+                    ))}
+                </div>
+            }
             <div className={classes.description}>
-                <p>{project.description}</p>
+                {project.description}
             </div>
         </div>
     );
