@@ -10,9 +10,17 @@ const RELEASED_GAMES = [
         description:
             <div>
                 <b>About the Game</b><br />
-                TODO<br />
+                This is a satirical boomer-shooter, focused around the idea of combining different effects to create a customizable weapon. Gameplay shifts from level traversal and exploration to fast paced arena combat and back.<br />
                 <b>Development</b><br />
-                TODO
+                There are 2 main things than I have done for this game:<br />
+                1. Custom animator<br />
+                Insipred by the old doom games, all of our enemies are flat sprites that are always facing the player. Each animation has a low amount of frame and 8 directions.<br />
+                While Unity's animator system would allow for this, it would be too cumbersome and time consuming to set-up all of the animations, so I built a custom solution for this.
+                It supports automatic direction detection, animator states, animation events and looping.<br />
+                2. Level scripting<br />
+                To script the dialogue and custom level events, I started coding a generic level scripting system.<br />
+                That ended up being promoted to its own package, that is also showcased in the Tools section of my portfolio.<br />
+                I have also contributed to the main gameplay mechanic of this game, combining babies. The system is modular and allows for any combination of babies, all of them affecting the visuals and the gameplay effects stacking on top of eachother.
             </div>,
         image: "./img/Shake the Baby/splash.png",
         screenshotPath: "./img/Shake the Baby/",
@@ -301,6 +309,9 @@ const OTHER_PROJECTS = [
         description:
             <div>
                 <b>About the Game</b><br />
+                This game is more on the simulation side, than the game one. The goal was to be able to simulate the movement of at least 5000 units.<br />
+                To achieve this goal we have used the DOTS framework from Unity. I implemented most of the gameplay features, and general game architecture. It has been a very good experience to learn how ECS works.<br />
+                To solve the animation performance issues, and Unity's lack of support for skinned meshes in DOTS, I have implemented a custom vertex animator. I am baking frames from the character animations and interpolating between them in a vertex shader.
                 <b>Development</b><br />
             </div>,
         image: "./img/Surge of the Legion/1.png",
@@ -483,7 +494,7 @@ const ART = [
             </div>,
         image: "./img/OlafsPromise/1.png",
         screenshotPath: "./img/OlafsPromise/",
-        ytLink: <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/1yej6SkIPh0?si=Tglp9d216fUiFoTK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>,
+        ytLink: <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/SXQy7OY2Awg?si=qZl2cDkiklyHvhbX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>,
     },
     {
         title: "Stlylized Rendering",
