@@ -24,9 +24,9 @@ function MainPage() {
         { id: "long-term-projects", name: "Long Projects", component: <ProjectCollection data={LONG_PROJECTS} expandedView={ProjectExpandedView} /> },
         { id: "game-jams", name: "Game Jams", component: <ProjectCollection data={GAME_JAMS} expandedView={ProjectExpandedView} /> },
         { id: "other-projects", name: "Other Games", component: <ProjectCollection data={OTHER_PROJECTS} expandedView={ProjectExpandedView} /> },
-        { id: "tools", name: "Tools", component: <ProjectCollection data={TOOLS} expandedView={ProjectExpandedView} /> },
+        { id: "tools", name: "Technical Samples & Tools", component: <ProjectCollection data={TOOLS} expandedView={ProjectExpandedView} /> },
         { id: "hardware", name: "Hardware & Electronics", component: <ProjectCollection data={HARDWARE} expandedView={ProjectExpandedView} /> },
-        { id: "art", name: "Shaders, Cinematics and VFX", component: <ProjectCollection data={ART} expandedView={ArtExpandedView} /> },
+        { id: "art", name: "Art, Cinematics and VFX", component: <ProjectCollection data={ART} expandedView={ArtExpandedView} /> },
     ];
 
     const midpoint = Math.ceil(categories.length / 2); // Determine split point

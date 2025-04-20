@@ -460,6 +460,36 @@ const TOOLS = [
         widget: <a href="https://github.com/Ivories-Studios/Level-Scripting" target="_blank" rel="noopener noreferrer">
             <button className={classes.button}>Go to GitHub Repo</button>
         </a>
+    },
+    {
+        title: "Stlylized Rendering",
+        tags: ["Unity"],
+        description:
+            <div>
+                Stylized rendering using Unity SRP and the new Render Graph API. Features:<br />
+                <ul>
+                    <li>
+                        Screen space outlines based on Robert's Cross with different properties based on the edge type
+                        <ul>
+                            <li>Depth differences: normal outlines</li>
+                            <li>Normal differences: thinner outlines</li>
+                            <li>Color differences: dotted outlines</li>
+                        </ul>
+                    </li>
+                    <li>
+                        Custom shader for lighting that works with a directional light and multiple point and spot lights.
+                        <ul>
+                            <li>Cel shading, creating a color banding effect</li>
+                            <li>Shadows are drawn as a stippling effect. The strength of the shadow is represented by the density of the noise.</li>
+                            <li>Transparency is simulated as a dithering effect with a half-tone pattern.</li>
+                            <li>Volumetric lights are created by extracting a mask of the skybox and applying a radial blur on it, then decreasing the light intensity over the distance of the rays.</li>
+                        </ul>
+                    </li>
+                    <li>Bloom post-processing created with a grid texture in areas of high luminosity, that slowly rotates. I am using mutiple passes of a Gaussian Blur before sampling the luminosity.</li>
+                </ul>
+            </div>,
+        image: "./img/StylizedRendering/1.png",
+        screenshotPath: "./img/StylizedRendering/",
     }
 ]
 
@@ -495,36 +525,6 @@ const ART = [
         image: "./img/OlafsPromise/1.png",
         screenshotPath: "./img/OlafsPromise/",
         ytLink: <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/SXQy7OY2Awg?si=qZl2cDkiklyHvhbX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>,
-    },
-    {
-        title: "Stlylized Rendering",
-        tags: ["Unity"],
-        description:
-            <div>
-                Stylized rendering using Unity SRP and the new Render Graph API. Features:<br />
-                <ul>
-                    <li>
-                        Screen space outlines based on Robert's Cross with different properties based on the edge type
-                        <ul>
-                            <li>Depth differences: normal outlines</li>
-                            <li>Normal differences: thinner outlines</li>
-                            <li>Color differences: dotted outlines</li>
-                        </ul>
-                    </li>
-                    <li>
-                        Custom shader for lighting that works with a directional light and multiple point and spot lights.
-                        <ul>
-                            <li>Cel shading, creating a color banding effect</li>
-                            <li>Shadows are drawn as a stippling effect. The strength of the shadow is represented by the density of the noise.</li>
-                            <li>Transparency is simulated as a dithering effect with a half-tone pattern.</li>
-                            <li>Volumetric lights are created by extracting a mask of the skybox and applying a radial blur on it, then decreasing the light intensity over the distance of the rays.</li>
-                        </ul>
-                    </li>
-                    <li>Bloom post-processing created with a grid texture in areas of high luminosity, that slowly rotates. I am using mutiple passes of a Gaussian Blur before sampling the luminosity.</li>
-                </ul>
-            </div>,
-        image: "./img/StylizedRendering/1.png",
-        screenshotPath: "./img/StylizedRendering/",
     }
 ];
 
