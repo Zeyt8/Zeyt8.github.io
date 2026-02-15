@@ -90,6 +90,21 @@ const LONG_PROJECTS = [
 
 const GAME_JAMS = [
     {
+        title: "Recruitment Hell",
+        tags: ["Unity"],
+        description:
+            <div>
+                <b>Global Game Jam 2026</b><br />
+                <b>About the Game</b><br />
+                TODO<br />
+                <b>Development</b><br />
+                TODO<br />
+            </div>,
+        image: "./img/RecruitmentHell/1.png",
+        screenshotPath: "./img/RecruitmentHell/",
+        widget: <iframe frameborder="0" src="https://itch.io/embed/4249682?linkback=true&amp;bg_color=000000&amp;fg_color=f70000&amp;link_color=f70000&amp;border_color=720606" width="552" height="167"><a href="https://zeyt8.itch.io/recruitment-hell">Recruitment Hell by Zeyt8</a></iframe>
+    },
+    {
         title: "I am (noun)",
         tags: ["Unity"],
         description:
