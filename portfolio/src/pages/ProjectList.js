@@ -96,9 +96,13 @@ const GAME_JAMS = [
             <div>
                 <b>Global Game Jam 2026</b><br />
                 <b>About the Game</b><br />
-                TODO<br />
+                You play as the head recruiter of a large company. You are tasked with screening CVs and conducting interviews to hire people.<br />
+                Unfortunately for you, alongside real human applicants there are demons masked as humans trying to get in. The game is inspired by "Papers Please", but with you playing just one part of the process.<br />
+                You can hire people in your HR team to help with the work. Behind the scenes, there is also a power struggle between the different demon factions trying to take control of your company and events happen from day to day to reflect this.<br />
                 <b>Development</b><br />
-                TODO<br />
+                I have worked mainly on the procedural generation of the game's characters. That is creating the backend logic for generating character traits and descriptions, their CVs and interactions and graphics<br />
+                By doing this I have also coordinated with the artist to create the necessary parts for the character graphic generation.<br />
+                On top of this, I was also in charge of audio and involved in the design of the game and UI.
             </div>,
         image: "./img/RecruitmentHell/1.png",
         screenshotPath: "./img/RecruitmentHell/",
