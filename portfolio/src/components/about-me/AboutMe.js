@@ -3,6 +3,8 @@ import profileImage from "../../img/profile.jpg";
 import classes from "./AboutMe.module.css"
 
 function AboutMe() {
+	const yearsMakingGames = new Date().getFullYear() - 2017;
+
 	return (
 		<div className={classes.aboutMe}>
 			<p>
@@ -20,11 +22,8 @@ function AboutMe() {
 					<b>About Me</b>
 				</p>
 				<p>
-					My name is Bogdan. I am a 1st year master student in a Game and Media Technology programme.
-					I enjoy learning new technologies and tools and just working on stuff in general.
-				</p>
-				<p>
-					I started making games about 9 years ago, by learning Unity.
+					My name is Bogdan.
+					I started making games about {yearsMakingGames} years ago, by learning Unity.
 					I found out that I like this so much that I could make games for the
 					rest of my life. Since then, I have been to several events and
 					started many small projects of my own and even released one game.
