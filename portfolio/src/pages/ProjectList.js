@@ -22,7 +22,7 @@ const RELEASED_GAMES = [
                 That ended up being promoted to its own package, that is also showcased in the Tools section of my portfolio.<br />
                 I have also contributed to the main gameplay mechanic of this game, combining babies. The system is modular and allows for any combination of babies, all of them affecting the visuals and the gameplay effects stacking on top of eachother.
             </div>,
-        image: "./img/Shake the Baby/splash.png",
+        image: "./img/Shake the Baby/splash.jpeg",
         screenshotPath: "./img/Shake the Baby/",
         widget: <iframe src="https://store.steampowered.com/widget/3182600/" frameborder="0" width="646" height="190"></iframe>
     },
@@ -42,7 +42,7 @@ const RELEASED_GAMES = [
                 In the following months, I worked on this project along with my colleague most of the day, eventually releasing it in June of that year.<br />
                 From this project, I gained experience in drawing, sprite integration and layer management, QA, sound manipulation and save/load systems. We integrated the steam interface and achievement API in the game.<br />
             </div>,
-        image: "./img/The Handbook/thehandbook.png",
+        image: "./img/The Handbook/thehandbook.jpeg",
         screenshotPath: "./img/The Handbook/",
         widget: <iframe src="https://store.steampowered.com/widget/1637520/" frameborder="0" width="646" height="190"></iframe>,
     }
@@ -59,7 +59,7 @@ const LONG_PROJECTS = [
                 Players explore a cartoony hex map, build structures and recruit units to form synergistic armies. The game focuses on short, engaging turns and strategic unit compositions.<br />
                 Key resources are collected to produce buildings and units, while leaders guide armies through various encounters. Encounters occur on procedurally generated battle maps, spanning multiple world turns. The primary objective is to defeat your opponent by eliminating their leaders.
             </div>,
-        image: "./img/Cats/splash.png",
+        image: "./img/Cats/splash.jpeg",
         screenshotPath: "./img/Cats/",
         widget: <Link onClick={() => {window.open(Pdf, '_blank', 'noopener,noreferrer')}}>
             <button className={classes.button}>Open Thesis Pdf</button>
@@ -82,7 +82,7 @@ const LONG_PROJECTS = [
                 The scope turned out to be pretty large for a game jam, but we managed to get the game done and add as much polish as possible.<br />
                 We worked on the game for a couple more days after to polish it further and be able to release it on itch.<br />
             </div>,
-        image: "./img/The Sip of Life/splash.png",
+        image: "./img/The Sip of Life/splash.jpeg",
         screenshotPath: "./img/The Sip of Life/",
         widget: <iframe frameborder="0" src="https://itch.io/embed/1728415?bg_color=1c1c1c&amp;fg_color=00e45f&amp;link_color=88e7f6&amp;border_color=258484" width="552" height="167"><a href="https://zeyt8.itch.io/the-sip-of-life">The Sip of Life by Zeyt8, TheDarkVoice, blueTimber</a></iframe>,
     }
@@ -104,7 +104,7 @@ const GAME_JAMS = [
                 By doing this I have also coordinated with the artist to create the necessary parts for the character graphic generation.<br />
                 On top of this, I was also in charge of audio and involved in the design of the game and UI.
             </div>,
-        image: "./img/RecruitmentHell/1.png",
+        image: "./img/RecruitmentHell/1.jpeg",
         screenshotPath: "./img/RecruitmentHell/",
         widget: <iframe frameborder="0" src="https://itch.io/embed/4249682?linkback=true&amp;bg_color=000000&amp;fg_color=f70000&amp;link_color=f70000&amp;border_color=720606" width="552" height="167"><a href="https://zeyt8.itch.io/recruitment-hell">Recruitment Hell by Zeyt8</a></iframe>
     },
@@ -122,7 +122,7 @@ const GAME_JAMS = [
                 After that came the most challenging part, creating a system that would easily allow us to script all of the different interactions between the characters and the bubbles.<br />
                 In the end I managed to create a generic enough system that allowed us to easily change the character's behaviour and even impact other characters.<br />
             </div>,
-        image: "./img/I am noun/1.png",
+        image: "./img/I am noun/1.jpeg",
         screenshotPath: "./img/I am noun/",
         widget: <iframe frameborder="0" src="https://itch.io/embed/3272614?linkback=true" width="552" height="167"><a href="https://zeyt8.itch.io/bubbles">I am (noun) by Zeyt8, TheDarkVoice, TheGreatJoebama, blueTimber</a></iframe>
     },
@@ -138,7 +138,7 @@ const GAME_JAMS = [
                 Most of the time has been spent on the baby types. We developed a system where you can easily program new baby modules and combine them.<br />
                 I made the character controller, most of the VFX of the babies and the general high level system of the game.
             </div>,
-        image: "./img/DontShakeTheBabies/1.png",
+        image: "./img/DontShakeTheBabies/1.jpeg",
         screenshotPath: "./img/DontShakeTheBabies/",
         widget: <iframe frameborder="0" src="https://itch.io/embed/2496630" width="552" height="167"><a href="https://zeyt8.itch.io/dont-shake-the-babies">Don't shake the babies by Zeyt8, blueTimber, TheDarkVoice</a></iframe>
     },
@@ -161,7 +161,7 @@ const GAME_JAMS = [
                 I can also say I did some problem solving regarding IKs. We had a lot of components that had to be moved with the mouse during the levels and main menu and I had to make sure they were always in the right place.<br />
                 The other thing I did was materials. It was the first time we used realistic PBR materials in a game jam and I really focused on them. I did learn a lot about the process and how everyting works.<br />
             </div>,
-        image: "./img/Only2Percent/6.png",
+        image: "./img/Only2Percent/6.jpeg",
         screenshotPath: "./img/Only2Percent/",
         widget: <iframe frameborder="0" src="https://itch.io/embed/2142308?bg_color=2f2f2f&amp;fg_color=ffffff&amp;link_color=fa5c5c&amp;border_color=28da1d" width="552" height="167"><a href="https://zeyt8.itch.io/chalk-and-cheese">Only 2% of People Can Finish This?! by Zeyt8, blueTimber, Andrei Tache, TheDarkVoice</a></iframe>,
     },
@@ -187,7 +187,7 @@ const GAME_JAMS = [
                 This allowed us to add new features and mechanics very easily and we ran into almost no bugs once we put everything together.<br />
                 The experience was great and I am delighted that I was part of this project.
             </div>,
-        image: "./img/Root Rot/1.png",
+        image: "./img/Root Rot/1.jpeg",
         screenshotPath: "./img/Root Rot/",
         widget: <iframe frameborder="0" src="https://itch.io/embed/1910343?bg_color=e9d996&amp;fg_color=282828&amp;link_color=af060f&amp;border_color=b84d4d" width="552" height="167"><a href="https://zeyt8.itch.io/root-rot">Root Rot by Zeyt8, blueTimber</a></iframe>,
     },
@@ -213,7 +213,7 @@ const GAME_JAMS = [
                 machines to procedural meshes and animation.<br />
                 I was in charge of the level design of the reworked level we made after the jam.
             </div>,
-        image: "./img/Snailz/8.png",
+        image: "./img/Snailz/8.jpeg",
         screenshotPath: "./img/Snailz/",
         widget: <iframe frameborder="0" src="https://itch.io/embed/1510265?bg_color=346c30&amp;fg_color=98e081&amp;link_color=98e081&amp;border_color=4c4877" width="552" height="167"><a href="https://zeyt8.itch.io/snails-in-peril">Snails in Peril by Zeyt8, TheDarkVoice, blueTimber</a></iframe>,
     },
@@ -238,7 +238,7 @@ const GAME_JAMS = [
                 of most of the programming. In that week, I recreated the linux interface, directory system, photo viewer
                 and audio player inside the game. I also took care of the level creation and asset integration.
             </div>,
-        image: "./img/Privacy/1.png",
+        image: "./img/Privacy/1.jpeg",
         screenshotPath: "./img/Privacy/",
         widget: <iframe frameborder="0" src="https://itch.io/embed/757885?bg_color=141414&amp;fg_color=149414&amp;link_color=649568&amp;border_color=434343" width="552" height="167"><a href="https://zeyt8.itch.io/privacy">Privacy by Zeyt8, edemerzel, TheDarkVoice</a></iframe>,
     },
@@ -261,7 +261,7 @@ const GAME_JAMS = [
                 I had the task of making the modules and player movement. I also worked on the level design and art.<br />
                 The other participants loved our game and we got the second most votes for the best game.
             </div>,
-        image: "./img/Module Wreck/1.png",
+        image: "./img/Module Wreck/1.jpeg",
         screenshotPath: "./img/Module Wreck/",
         widget: <iframe frameborder="0" src="https://itch.io/embed/1403873?bg_color=d1d1d1&amp;fg_color=222222&amp;link_color=2a15dc&amp;border_color=535353" width="552" height="167"><a href="https://zeyt8.itch.io/module-wreck">Module Wreck by Zeyt8, TheDarkVoice</a></iframe>,
     },
@@ -286,7 +286,7 @@ const GAME_JAMS = [
                 The audience was in tears from laughing when we were playing the game and we got praise saying that we
                 nailed making a game that is bad on purpose.
             </div>,
-        image: "./img/Jocul cu Ursi/1.png",
+        image: "./img/Jocul cu Ursi/1.jpeg",
         screenshotPath: "./img/Jocul cu Ursi/",
         widget: <iframe frameborder="0" src="https://itch.io/embed/1412392?bg_color=20ffc1&amp;fg_color=222222&amp;link_color=fa5c5c&amp;border_color=35b894" width="552" height="167"><a href="https://zeyt8.itch.io/jocul-cuursi">Jocul cu Ursi by Zeyt8, TheDarkVoice</a></iframe>,
     },
@@ -315,7 +315,7 @@ const GAME_JAMS = [
                 game into Unity, as I was unfamiliar with their home made engine.
                 In the end both projects were finished on time.
             </div>,
-        image: "./img/NEET Rush/1.png",
+        image: "./img/NEET Rush/1.jpeg",
         screenshotPath: "./img/NEET Rush/",
         widget: <iframe frameborder="0" src="https://itch.io/embed/1404209" width="552" height="167"><a href="https://zeyt8.itch.io/neet-rush">NEET Rush by Zeyt8, TheDarkVoice</a></iframe>,
     }
@@ -333,7 +333,7 @@ const OTHER_PROJECTS = [
                 To solve the animation performance issues, and Unity's lack of support for skinned meshes in DOTS, I have implemented a custom vertex animator. I am baking frames from the character animations and interpolating between them in a vertex shader.
                 <b>Development</b><br />
             </div>,
-        image: "./img/Surge of the Legion/1.png",
+        image: "./img/Surge of the Legion/1.jpeg",
         screenshotPath: "./img/Surge of the Legion/",
     },
     {
@@ -356,7 +356,7 @@ const OTHER_PROJECTS = [
                 I also worked on the melee combat with another teammate.<br />
                 Most of the animations are procedural. Things related to animations, lights, shaders and the scene itself were done by me aswell and it has been a great learning experience.
             </div>,
-        image: "./img/Cue Clash/4.png",
+        image: "./img/Cue Clash/4.jpeg",
         screenshotPath: "./img/Cue Clash/",
         widget: <iframe frameborder="0" src="https://itch.io/embed/2116748?bg_color=5AE689&amp;fg_color=222222&amp;link_color=222222&amp;border_color=c78b5f" width="552" height="167"><a href="https://zeyt8.itch.io/cue-clash">Cue Clash by Zeyt8, zsradu</a></iframe>,
     },
@@ -380,7 +380,7 @@ const OTHER_PROJECTS = [
                 make a saving system, parse player input, work with multiple coordinates systems.<br />
                 The game is not 100% finished, but it is playable with the default pieces.
             </div>,
-        image: "./img/Chess++/1.png",
+        image: "./img/Chess++/1.jpeg",
         screenshotPath: "./img/Chess++/",
         widget: <iframe frameborder="0" src="https://itch.io/embed/1505339" width="552" height="167"><a href="https://zeyt8.itch.io/chess">Chess++ by Zeyt8</a></iframe>,
     },
@@ -424,7 +424,7 @@ const OTHER_PROJECTS = [
                 get the father to a high places from where to fall upon the boss.</li>
                 </ul>
             </div>,
-        image: "./img/Techtonic/3.png",
+        image: "./img/Techtonic/3.jpeg",
         screenshotPath: "./img/Techtonic/",
         widget: <iframe frameborder="0" src="https://itch.io/embed/993873" width="552" height="167"><a href="https://zeyt8.itch.io/techtonic">Techtonic by Zeyt8</a></iframe>,
     },
@@ -448,7 +448,7 @@ const OTHER_PROJECTS = [
                 From this game I found that a simple, but focused design can easily make a fun game. From time to time I
                 come back to play it and I enjoy it every time.
             </div>,
-        image: "./img/Attack on Bastille/1.png",
+        image: "./img/Attack on Bastille/1.jpeg",
         screenshotPath: "./img/Attack on Bastille/",
         widget: <iframe frameborder="0" src="https://itch.io/embed/1418624" width="552" height="167"><a href="https://zeyt8.itch.io/attack-on-bastille">Attack on Bastille by Zeyt8</a></iframe>,
     }
@@ -474,7 +474,7 @@ const TOOLS = [
                     <li>Add a blackboard with variables</li>
                 </ul>
             </div>,
-        image: "./img/LevelScripting/1.png",
+        image: "./img/LevelScripting/1.jpeg",
         screenshotPath: "./img/LevelScripting/",
         widget: <a href="https://github.com/Ivories-Studios/Level-Scripting" target="_blank" rel="noopener noreferrer">
             <button className={classes.button}>Go to GitHub Repo</button>
@@ -507,7 +507,7 @@ const TOOLS = [
                     <li>Bloom post-processing created with a grid texture in areas of high luminosity, that slowly rotates. I am using mutiple passes of a Gaussian Blur before sampling the luminosity.</li>
                 </ul>
             </div>,
-        image: "./img/StylizedRendering/1.png",
+        image: "./img/StylizedRendering/1.jpeg",
         screenshotPath: "./img/StylizedRendering/",
     }
 ]
@@ -539,7 +539,7 @@ const ART = [
             <div>
                 Some models, animations, and VFX I made for a game that I dropped.
             </div>,
-        image: "./img/Electrodwarfs/BasicDwarf.png",
+        image: "./img/Electrodwarfs/BasicDwarf.jpeg",
         screenshotPath: "./img/Electrodwarfs/",
     },
     {
@@ -551,7 +551,7 @@ const ART = [
                 Animations have been done using the Vicon Motion Capture system and retargeted for UE Metahumans. Facial animations have been done using an IPhone and LiveLink.<br />
                 The final animations have been assembled and rendered in UE5.
             </div>,
-        image: "./img/OlafsPromise/1.png",
+        image: "./img/OlafsPromise/1.jpeg",
         screenshotPath: "./img/OlafsPromise/",
         ytLink: <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/SXQy7OY2Awg?si=qZl2cDkiklyHvhbX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>,
     }
