@@ -533,6 +533,16 @@ const HARDWARE = [
 
 const ART = [
     {
+        title: "Electrodwarfs",
+        tags: ["Unity"],
+        description:
+            <div>
+                Some models, animations, and VFX I made for a game that I dropped.
+            </div>,
+        image: "./img/Electrodwarfs/BasicDwarf.png",
+        screenshotPath: "./img/Electrodwarfs/",
+    },
+    {
         title: "Olaf's Promise",
         tags: ["UE5"],
         description: 

@@ -38,7 +38,13 @@ function ArtExpandedView({ project }) {
                 <div className={classes.topSection}>
                     {mediaData.map((item) => (
                         <div className={classes.imageContainer}>
-                            <img className={classes.image} src={item.url} />
+                            {item.video ? (
+                                <video autoPlay loop muted playsInline className={classes.image}>
+                                    <source src={item.url} type={`video/${item.url.split('.').pop()}`} />
+                                </video>
+                            ) : (
+                                <img className={classes.image} src={item.url} />
+                            )}
                         </div>
                     ))}
                 </div>
