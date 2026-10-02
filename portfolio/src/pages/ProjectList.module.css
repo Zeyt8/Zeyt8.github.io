@@ -12,3 +12,16 @@
 .button:hover {
     background-color: #333;
 }
+
+.imageContainer {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 5px;
+    margin: 5px 0;
+}
+
+.image {
+    height: auto;
+    max-height: 300px;
+    object-fit: scale-down;
+}

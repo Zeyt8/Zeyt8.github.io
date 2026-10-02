@@ -456,6 +456,39 @@ const OTHER_PROJECTS = [
 
 const TOOLS = [
     {
+        title: "Visual Graph Scripting (v2)",
+        tags: ["Unity"],
+        description:
+            <div>
+                <b>About</b><br/>
+                General framework to create visual graph scripting tools that are automatically converted to runtime data. The editor frontend uses the Unity GraphToolkit API. The framework is structured to allow users to easily create their own nodes on top of the already existing ones.
+                <br/>
+                The framework includes commonly used nodes and can be used as is, for general scripting graphs, or specialized for other tools. I have created another package using it for scripting dialogue trees.
+                <br/>
+                <b>Features</b><br/>
+                General Graph Scripting<br/>
+                <div className={classes.imageContainer}>
+                    <img className={classes.image} src="./img/VisualGraphs/1.jpeg" />
+                </div>
+                Full Variable Support, Including Scene References<br/>
+                <div className={classes.imageContainer}>
+                    <img className={classes.image} src="./img/VisualGraphs/2.jpeg" />
+                    <img className={classes.image} src="./img/VisualGraphs/6.jpeg" />
+                    <img className={classes.image} src="./img/VisualGraphs/3.jpeg" />
+                </div>
+                Fully Generic Nodes<br/>
+                <div className={classes.imageContainer}>
+                    <img className={classes.image} src="./img/VisualGraphs/4.jpeg" />
+                    <img className={classes.image} src="./img/VisualGraphs/5.jpeg" />
+                </div>
+                Dialogue Tree Graph with Full Scripting Support<br/>
+                <div className={classes.imageContainer}>
+                    <img className={classes.image} src="./img/VisualGraphs/7.jpeg" />
+                </div>
+            </div>,
+        image: "./img/VisualGraphs/1.jpeg"
+    },
+    {
         title: "Level Scripting",
         tags: ["Unity"],
         description:
@@ -537,7 +570,7 @@ const ART = [
         tags: ["Unity"],
         description:
             <div>
-                Some models, animations, and VFX I made for a game that I dropped.
+                Some models, animations, and VFX I made for a game that I stopped working on.
             </div>,
         image: "./img/Electrodwarfs/BasicDwarf.jpeg",
         screenshotPath: "./img/Electrodwarfs/",

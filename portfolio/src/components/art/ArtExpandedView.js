@@ -30,13 +30,11 @@ function ArtExpandedView({ project }) {
 
     return (
         <div className={classes.expandedView}>
-            {project.ytLink ?
-                <div className={classes.topSection}>
-                    {project.ytLink}
-                </div>
-                :
-                <div className={classes.topSection}>
-                    {mediaData.map((item) => (
+            <div className={classes.topSection}>
+                {project.ytLink ?
+                    project.ytLink
+                    :
+                    mediaData.map((item) => (
                         <div className={classes.imageContainer}>
                             {item.video ? (
                                 <video autoPlay loop muted playsInline className={classes.image}>
@@ -46,9 +44,9 @@ function ArtExpandedView({ project }) {
                                 <img className={classes.image} src={item.url} />
                             )}
                         </div>
-                    ))}
-                </div>
-            }
+                    ))
+                }
+            </div>
             <div className={classes.description}>
                 {project.description}
             </div>
