@@ -31,7 +31,7 @@ function Navigation(props) {
 				<a href="https://github.com/Zeyt8">
 					<FontAwesomeIcon icon={faGithubSquare} className={classes.lighter} />
 				</a>
-				<a href="https://www.linkedin.com/in/bogdan-foca-520a3113a/">
+				<a href="https://www.linkedin.com/in/f-bogdan/">
 					<FontAwesomeIcon icon={faLinkedin} className={classes.lighter} />
 				</a>
 				<a href="https://zeyt8.itch.io/">
