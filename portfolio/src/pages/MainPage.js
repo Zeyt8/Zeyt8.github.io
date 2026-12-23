@@ -2,9 +2,7 @@ import { useState, useEffect } from "react";
 
 import Navigation from "../components/general/Navigation";
 import Banner from "../components/general/Banner";
-import Home from "../components/home/Home";
 import AboutMe from "../components/about-me/AboutMe";
-import Work from "../components/work/Work";
 import { RELEASED_GAMES, LONG_PROJECTS, GAME_JAMS, OTHER_PROJECTS, TOOLS, HARDWARE, ART } from "./ProjectList"
 import ProjectCollection from "../components/projects/ProjectCollection";
 import Footer from "../components/general/Footer";
@@ -17,9 +15,7 @@ function MainPage() {
     const [activeCategory, setActiveCategory] = useState("about");
 
     const categories = [
-        /*{ id: "home", name: "Home", component: <Home /> },*/
         { id: "about", name: "About Me", component: <AboutMe /> },
-        /*{ id: "work", name: "Work Experience", component: <Work /> },*/
         { id: "game-releases", name: "Game Releases", component: <ProjectCollection data={RELEASED_GAMES} expandedView={ProjectExpandedView} /> },
         { id: "long-term-projects", name: "Long Projects", component: <ProjectCollection data={LONG_PROJECTS} expandedView={ProjectExpandedView} /> },
         { id: "game-jams", name: "Game Jams", component: <ProjectCollection data={GAME_JAMS} expandedView={ProjectExpandedView} /> },

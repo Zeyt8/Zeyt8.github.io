@@ -12,7 +12,7 @@ const RELEASED_GAMES = [
                 <b>About the Game</b><br />
                 This is a satirical boomer-shooter, focused around the idea of combining different effects to create a customizable weapon. Gameplay shifts from level traversal and exploration to fast paced arena combat and back.<br />
                 <b>Development</b><br />
-                There are 2 main things than I have done for this game:<br />
+                I worked on the game's core gameplay mechanics, level design and implementation, VFX, and two important editor tools:<br />
                 1. Custom animator<br />
                 Insipred by the old doom games, all of our enemies are flat sprites that are always facing the player. Each animation has a low amount of frame and 8 directions.<br />
                 While Unity's animator system would allow for this, it would be too cumbersome and time consuming to set-up all of the animations, so I built a custom solution for this.
@@ -35,7 +35,7 @@ const RELEASED_GAMES = [
                 A medieval fantasy RPG set on an island under peculiar circumstances. You find a magical book on the ground and it falls upon you to save the small town.<br />
                 A game that focuses on exploration, giving you ample rewards for finding characters and completing their quests. You follow the narrative arc to uncover more of the mysteries of the island, while constantly fighting enemies in the world by wielding an arsenal of spells.<br />
                 <b>Development</b><br />
-                My biggest project yet. It is a video game that started as a game for Global Game Jam 2021. The theme was "Lost and found". I had the role of a programmer and the only artist and sound manager.<br />
+                My biggest project as of that time. It is a video game that started as a game for Global Game Jam 2021. The theme was "Lost and found". I had the role of a programmer and the only artist and sound manager.<br />
                 Due to a missunderstanding we were only 2 people in the team, both programmers. We came up with the basic ideea for the game quickly. I thought of choosing cardboard cutouts as our arstyle since that would let me draw the art even though I do not have much exeprience in drawing.<br />
                 The game jam took 5 days during which we worked day and night, getting about 4 hours of sleep everyday, just to get by. During the game jam we managed to do the dialogue system, the spells and the first area, much more than we imagined.<br />
                 We overwhelmingly won the popular vote at the end of the event and after receiving positive feedback from the other participants we decided to make a fully-fledged game.<br />
@@ -222,7 +222,7 @@ const GAME_JAMS = [
         tags: ["Unity"],
         description:
             <div>
-                <b>Jam de casă</b><br />
+                <b>Jam de Casă</b><br />
                 <b>About the Game</b><br />
                 You play as a 36 year old hacker. Your task is to infiltrate your target's computer and collect information
                 based on the task on hand.<br />
@@ -231,7 +231,7 @@ const GAME_JAMS = [
                 You navigate on a computer, through its folders, looking through the files. Your time is limited though, so you
                 have to be fast.<br />
                 <b>Development</b><br />
-                This project was part of the event "Jam de casă". We had 1 week to make a game based on the theme "You only
+                This project was part of the event "Jam de Casă". We had 1 week to make a game based on the theme "You only
                 have 5 minutes". The staff of the event played these games on a stream and all donations were donated to
                 COVID19 help.<br />
                 We made a computer based on Manjaro that you can navigate through to find files and clues. I was in charge
@@ -330,7 +330,7 @@ const OTHER_PROJECTS = [
                 <b>About the Game</b><br />
                 This game is more on the simulation side, than the game one. The goal was to be able to simulate the movement of at least 5000 units.<br />
                 To achieve this goal we have used the DOTS framework from Unity. I implemented most of the gameplay features, and general game architecture. It has been a very good experience to learn how ECS works.<br />
-                To solve the animation performance issues, and Unity's lack of support for skinned meshes in DOTS, I have implemented a custom vertex animator. I am baking frames from the character animations and interpolating between them in a vertex shader.
+                To solve the animation performance issues, and Unity's lack of support for skinned meshes in DOTS, I have implemented a custom vertex animator. I am baking frames from the character animations and interpolating between them in a vertex shader.<br />
                 <b>Development</b><br />
             </div>,
         image: "./img/Surge of the Legion/1.jpeg",
@@ -489,32 +489,7 @@ const TOOLS = [
         image: "./img/VisualGraphs/1.jpeg"
     },
     {
-        title: "Level Scripting",
-        tags: ["Unity"],
-        description:
-            <div>
-                Visual graph level scripting tools.<br />
-                Current features:<br />
-                <ul>
-                    <li>Basic dialogue system with an exposed dialogue view interface</li>
-                    <li>Scene references to be used in the scripting</li>
-                    <li>Support for creating custom nodes</li>
-                    <li>Global game events</li>
-                </ul>
-                Planned features:<br />
-                <ul>
-                    <li>Rework game events to use scriptable objects</li>
-                    <li>Add a blackboard with variables</li>
-                </ul>
-            </div>,
-        image: "./img/LevelScripting/1.jpeg",
-        screenshotPath: "./img/LevelScripting/",
-        widget: <a href="https://github.com/Ivories-Studios/Level-Scripting" target="_blank" rel="noopener noreferrer">
-            <button className={classes.button}>Go to GitHub Repo</button>
-        </a>
-    },
-    {
-        title: "Stlylized Rendering",
+        title: "Stylized Rendering",
         tags: ["Unity"],
         description:
             <div>
@@ -542,6 +517,23 @@ const TOOLS = [
             </div>,
         image: "./img/StylizedRendering/1.jpeg",
         screenshotPath: "./img/StylizedRendering/",
+    },
+    {
+        title: "Level Scripting",
+        tags: ["Unity"],
+        description:
+            <div>
+                Visual graph level scripting tools.<br />
+                Current features:<br />
+                <ul>
+                    <li>Basic dialogue system with an exposed dialogue view interface</li>
+                    <li>Scene references to be used in the scripting</li>
+                    <li>Support for creating custom nodes</li>
+                    <li>Global game events</li>
+                </ul>
+            </div>,
+        image: "./img/LevelScripting/1.jpeg",
+        screenshotPath: "./img/LevelScripting/"
     }
 ]
 
